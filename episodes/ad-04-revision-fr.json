@@ -1,0 +1,140 @@
+{
+  "title": "WordNest · Révision",
+  "format": "landscape",
+  "lang": "fr",
+  "badge": "WordNest",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Quels mots réviser aujourd'hui ? WordNest le sait !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Révise au bon moment",
+      "screen": {
+        "video": "trailer/fr-review.mp4"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il te dit quoi revoir, et quand… juste avant que tu oublies.",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et ma série : un jour ! Record du monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Ta série du jour 🔥",
+      "screen": {
+        "video": "trailer/fr-stats.mp4"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy… c'est ton premier jour.",
+      "voice": {
+        "style": "disgusted"
+      },
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "shocked"
+      },
+      "sfxCue": "dun"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Pas devant tout le monde !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Télécharge WordNest, c'est gratuit sur Google Play !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Révise au bon moment",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit sur Google Play"
+      }
+    }
+  ],
+  "logo": true
+}

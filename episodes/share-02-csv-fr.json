@@ -1,0 +1,225 @@
+{
+  "title": "Ton paquet, mon paquet",
+  "lang": "fr",
+  "badge": "WordNest · Partage",
+  "cast": [
+    "voky",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "voky": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Voky ! Ton paquet de mots est trop bien ! Je le veux !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "42 mots… sans rien taper !",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "voky": "neutral"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "Facile ! Exporter en CSV… et je te l'envoie !",
+      "voice": {
+        "style": "educational"
+      },
+      "clock": "14:20",
+      "app": {
+        "screen": "chat",
+        "text": "Voky",
+        "avatar": "🤓",
+        "messages": [
+          {
+            "from": "Voky",
+            "text": "Mon paquet de Londres 👇"
+          },
+          {
+            "from": "Voky",
+            "file": "Londres en 42 mots.csv",
+            "arrive": true
+          }
+        ],
+        "tapAt": 1.6
+      },
+      "act": {
+        "voky": "nod"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dans WordNest : Importer… et Importer !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "import",
+        "file": "Londres en 42 mots.csv",
+        "words": [
+          [
+            "bridge",
+            "le pont"
+          ],
+          [
+            "river",
+            "la rivière"
+          ],
+          [
+            "street",
+            "la rue"
+          ],
+          [
+            "map",
+            "le plan"
+          ],
+          [
+            "museum",
+            "le musée"
+          ]
+        ],
+        "count": 42,
+        "deck": "Londres en 42 mots",
+        "tap": "import",
+        "tapAt": 1.8
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "QUARANTE-DEUX mots ! Et je n'ai rien tapé !",
+      "voice": {
+        "style": "shouting"
+      },
+      "app": {
+        "screen": "decks",
+        "decks": [
+          {
+            "name": "Londres en 42 mots",
+            "count": 42,
+            "fresh": true
+          },
+          {
+            "name": "Voyage à Londres",
+            "count": 6
+          }
+        ],
+        "saved": "42 mots importés",
+        "tapAt": 0.2
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh",
+        "voky": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi aussi, j'ai un paquet ! Un seul mot : HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "voky": "🤦"
+      },
+      "moods": {
+        "flashy": "happy",
+        "voky": "shocked",
+        "wordy": "laugh"
+      },
+      "beat": 0.7
+    },
+    {
+      "speaker": "voky",
+      "text": "Exporter en CSV : ton ami importe tout ton paquet en quelques secondes. Lien en bio !",
+      "voice": {
+        "style": "educational"
+      },
+      "end": true,
+      "moods": {
+        "voky": "happy"
+      },
+      "endText": {
+        "line": "Partage ton paquet en CSV",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

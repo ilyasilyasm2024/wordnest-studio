@@ -1,0 +1,290 @@
+{
+  "title": "Wordy dit oui à tout",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 4",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Aujourd'hui, je visite TOUT Londres !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy dit oui à tout !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Super ! En anglais, pour dire « oui », c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Yes",
+        "tr": "Oui",
+        "image": "yes"
+      },
+      "say_en": "Yes!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Yes ! Yes ! YES !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Yes",
+        "tr": "Oui",
+        "image": "yes"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Wordy ! Tu veux une glace ?!",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "happy",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Yes !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Tu veux… des brocolis ?!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Yes ! … Attends… NON !",
+      "voice": {
+        "style": "disgusted"
+      },
+      "at": "Attends…",
+      "camera": "punch",
+      "sfxCue": "dun",
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh",
+        "flashy": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors dis-le en anglais, hihi :",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "laugh",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "No",
+        "tr": "Non",
+        "image": "no"
+      },
+      "say_en": "No!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "No ! No, no, NOOO !",
+      "voice": {
+        "style": "disgusted"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "No",
+        "tr": "Non",
+        "image": "no"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et quand tu es d'accord, tu dis :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "OK",
+        "tr": "D’accord",
+        "image": "ok"
+      },
+      "say_en": "OK!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "OK ! Glace : OK. Brocolis : no !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "nod"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "OK",
+        "tr": "D’accord",
+        "image": "ok"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et… un hamburger ?",
+      "voice": {
+        "style": "hopeful"
+      },
+      "pause": 0.2,
+      "moods": {
+        "flashy": "think",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "YES !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump",
+        "nesty": "hop",
+        "flashy": "jump"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh",
+        "flashy": "laugh"
+      },
+      "beat": 0.8
+    },
+    {
+      "speaker": "nesty",
+      "text": "Yes, no, OK… et tous les mots pour saluer : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

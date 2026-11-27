@@ -1,0 +1,179 @@
+{
+  "title": "Ça marche !",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Hello ! A coffee, please ! Thank you !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Elle a appris l'anglais… avec ses notifs !",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Waouh ! Tu as appris ça où ?!",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "nesty": "jump"
+      },
+      "moods": {
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dans mes notifications ! Regarde : Hello, bonjour…",
+      "voice": {
+        "style": "joyful"
+      },
+      "clock": "8:00",
+      "notif": {
+        "title": "Hello",
+        "text": "Bonjour"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Coffee, le café…",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "10:00",
+      "notif": {
+        "title": "Coffee",
+        "text": "le café"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Please, s'il te plaît !",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "12:00",
+      "notif": {
+        "title": "Please",
+        "text": "s'il te plaît"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un mot à la fois… toute la journée. Génial !",
+      "voice": {
+        "style": "joyful"
+      },
+      "showPhone": true,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi aussi je veux une notif… HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "notif": {
+        "title": "Hamburger",
+        "text": "Hamburger 🍔"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 0.8
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tes mots, partout, tout le temps. WordNest, lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots, partout, tout le temps",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

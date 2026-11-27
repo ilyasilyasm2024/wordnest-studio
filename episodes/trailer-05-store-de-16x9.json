@@ -1,0 +1,293 @@
+{
+  "title": "WordNest, der Trailer",
+  "format": "landscape",
+  "lang": "de",
+  "badge": "WordNest",
+  "logo": true,
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "de-DE-Klaus:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "de-DE-Mia:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty, ich will Englisch sprechen, aber das ist sooo schwer!",
+      "voice": {
+        "style": "sad"
+      },
+      "title": "Lerne Englisch",
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ganz einfach! Mit WordNest macht Lernen Spaß!",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Lerne Englisch mit WordNest",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "wave": "nesty"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Schau mal! Jedes Wort hat seine Karte, mit einem schönen Bild.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Karten mit Bildern",
+      "screen": {
+        "video": "store-de/flash.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wow, die Kleider! Hab ich ganz allein gefunden, hihi!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dann ein kleines Quiz. Flat, was heißt das?",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Teste dich im Quiz",
+      "screen": {
+        "video": "store-de/qcm.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Die Wohnung! Viel zu leicht!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Jetzt schreib das Wort auf Englisch.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Schreib die Wörter",
+      "screen": {
+        "video": "store-de/write.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ich schreibe animal, ganz leicht! Und es ist richtig!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Und das Paare-Spiel: verbinde jedes Wort mit seiner Übersetzung.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Ordne die Paare zu",
+      "screen": {
+        "video": "store-de/match.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tomato, die Tomate! Apple, der Apfel! Ich bin so schnell!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "spin"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Aber Nesty, wie sagt man Gurke auf Englisch?",
+      "voice": {
+        "style": "confused"
+      },
+      "title": "Die KI übersetzt für dich",
+      "screen": {
+        "video": "store-de/ai.mp4"
+      },
+      "moods": {
+        "wordy": "neutral",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tipp das Wort ein, und die KI gibt dir die Übersetzung und Beispiele!",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cucumber! Das klingt so lustig, hihi!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Und das Beste: Die Wörter kommen zu dir, sogar außerhalb der App!",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Wörter, die von allein kommen",
+      "screen": {
+        "video": "store-de/notif.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Schau mal! Cheese, der Käse! Auf meinem Startbildschirm!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Den ganzen Tag, alle dreißig Minuten oder jede Stunde. Wie du willst!",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Und du siehst jeden Tag deine Fortschritte.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Verfolge deine Fortschritte",
+      "screen": {
+        "video": "store-de/stats.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ich habe neunundachtzig Prozent! Ich bin ein Champion!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Lade WordNest kostenlos bei Google Play herunter!",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Lerne Englisch mit Bildern",
+        "badge": "gp-badge-de.png",
+        "cta": "Kostenlos bei Google Play"
+      }
+    }
+  ]
+}

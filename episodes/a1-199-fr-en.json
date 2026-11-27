@@ -1,0 +1,221 @@
+{
+  "title": "Le premier e-mail de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 199",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie veut écrire un e-mail ! Je lui montre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Mamie envoie un e-mail !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un e-mail, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Email",
+        "tr": "l’e-mail (m)",
+        "image": "email"
+      },
+      "say_en": "Email!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Email ! Mamie écrit : « Cher Wordy »… avec une seule plume, très lentement !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Email",
+        "tr": "l’e-mail (m)",
+        "image": "email"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Maintenant, clique pour envoyer. Envoyer, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Send",
+        "tr": "envoyer",
+        "image": "send"
+      },
+      "say_en": "Send!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Send ! Mamie appuie sur send… dix fois ! Dix e-mails identiques !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Send",
+        "tr": "envoyer",
+        "image": "send"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Elle veut voir ton site. Le site web, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Website",
+        "tr": "le site web",
+        "image": "website"
+      },
+      "say_en": "Website!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Website ! Le website de ma chaîne ! Mamie, abonne-toi !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Website",
+        "tr": "le site web",
+        "image": "website"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon website préféré ? « Hamburger point com » ! Livraison en dix minutes !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Email, Send, Website… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

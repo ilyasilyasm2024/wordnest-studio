@@ -1,0 +1,270 @@
+{
+  "title": "Wordy se fait une amie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 5",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! À Londres, je veux me faire une nouvelle amie !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy se fait une amie !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors d'abord, dis ton nom. « Le nom », en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Name",
+        "tr": "le nom",
+        "image": "name"
+      },
+      "say_en": "Name!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Facile ! My name is Wordy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Name",
+        "tr": "le nom",
+        "image": "name"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Regarde, un oiseau ! Hi ! My name is Wordy !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "happy",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "MY NAME IS WORDY !",
+      "voice": {
+        "style": "shouting"
+      },
+      "camera": "punch",
+      "focus": "chirpy",
+      "sfxCue": "boing",
+      "act": {
+        "chirpy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "chirpy": "shocked"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Quoi ?! Qui crie ?! … Moi, c'est Chirpy.",
+      "moods": {
+        "chirpy": "neutral",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Quand tu rencontres quelqu'un, c'est « meet » !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Meet",
+        "tr": "rencontrer",
+        "image": "meet"
+      },
+      "say_en": "Meet!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et « nice », ça veut dire « sympa ». Tous ensemble :",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Nice",
+        "tr": "sympa",
+        "image": "nice"
+      },
+      "say_en": "Nice to meet you!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nice to meet you, Chirpy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "wave": "wordy",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "chirpy": "happy"
+      },
+      "card": {
+        "en": "Nice",
+        "tr": "sympa",
+        "image": "nice"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Nice to meet you… Bonne nuit.",
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "My name is HAMBURGER ! Nice to meet you !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0
+    },
+    {
+      "speaker": "nesty",
+      "text": "Name, meet, nice… tous les mots pour saluer : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "title": "L'IA propose, tu choisis",
+  "lang": "fr",
+  "badge": "WordNest · IA",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Je crée un paquet… le fast-food !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "L'IA propose… et toi, tu choisis !",
+      "clock": "19:20",
+      "app": {
+        "screen": "deck",
+        "typing": true,
+        "text": "fast-food",
+        "count": 5
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Générer ! Burger, fries, ketchup…",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "deck",
+        "words": [
+          [
+            "burger",
+            "le burger"
+          ],
+          [
+            "fries",
+            "les frites"
+          ],
+          [
+            "ketchup",
+            "le ketchup"
+          ],
+          [
+            "salad",
+            "la salade"
+          ],
+          [
+            "milkshake",
+            "le milkshake"
+          ]
+        ],
+        "reveal": true,
+        "tap": "generate",
+        "tapAt": 0.4,
+        "text": "fast-food",
+        "count": 5
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hé ! Pourquoi il y a de la SALADE ?!",
+      "voice": {
+        "style": "shouting"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "app": {
+        "screen": "deck",
+        "words": [
+          [
+            "burger",
+            "le burger"
+          ],
+          [
+            "fries",
+            "les frites"
+          ],
+          [
+            "ketchup",
+            "le ketchup"
+          ],
+          [
+            "salad",
+            "la salade"
+          ],
+          [
+            "milkshake",
+            "le milkshake"
+          ]
+        ],
+        "text": "fast-food",
+        "count": 5
+      },
+      "act": {
+        "flashy": "shake"
+      },
+      "moods": {
+        "flashy": "shocked",
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pas de souci : tu vérifies chaque mot, et tu retires ceux que tu veux.",
+      "voice": {
+        "style": "happy"
+      },
+      "app": {
+        "screen": "deck",
+        "words": [
+          [
+            "burger",
+            "le burger"
+          ],
+          [
+            "fries",
+            "les frites"
+          ],
+          [
+            "ketchup",
+            "le ketchup"
+          ],
+          [
+            "salad",
+            "la salade"
+          ],
+          [
+            "milkshake",
+            "le milkshake"
+          ]
+        ],
+        "text": "fast-food",
+        "count": 5
+      },
+      "moods": {
+        "nesty": "happy",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Retirer ! Bye bye, la salade !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "deck",
+        "words": [
+          [
+            "burger",
+            "le burger"
+          ],
+          [
+            "fries",
+            "les frites"
+          ],
+          [
+            "ketchup",
+            "le ketchup"
+          ],
+          [
+            "salad",
+            "la salade"
+          ],
+          [
+            "milkshake",
+            "le milkshake"
+          ]
+        ],
+        "removed": [
+          "salad"
+        ],
+        "tap": "remove",
+        "tapAt": 0.4,
+        "text": "fast-food",
+        "count": 5
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et on enregistre ! Quatre mots… sans salade !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "deck",
+        "words": [
+          [
+            "burger",
+            "le burger"
+          ],
+          [
+            "fries",
+            "les frites"
+          ],
+          [
+            "ketchup",
+            "le ketchup"
+          ],
+          [
+            "salad",
+            "la salade"
+          ],
+          [
+            "milkshake",
+            "le milkshake"
+          ]
+        ],
+        "removed": [
+          "salad"
+        ],
+        "tap": "save",
+        "tapAt": 0.3,
+        "saved": "4 mots enregistrés",
+        "text": "fast-food",
+        "count": 5
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Flashy… tu sais que les frites, c'est des pommes de terre ?",
+      "voice": {
+        "style": "happy"
+      },
+      "moods": {
+        "nesty": "laugh",
+        "flashy": "neutral"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "QUOI ?! Des LÉGUMES ?!",
+      "voice": {
+        "style": "shouting"
+      },
+      "act": {
+        "flashy": "faint"
+      },
+      "moods": {
+        "flashy": "shocked",
+        "wordy": "laugh"
+      },
+      "beat": 0.8
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'IA propose, toi tu choisis. WordNest, lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "L'IA propose, tu choisis",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

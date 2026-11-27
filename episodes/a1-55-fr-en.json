@@ -1,0 +1,223 @@
+{
+  "title": "Les saisons",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 55",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Quelle est ta saison préférée ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Quelle est ta saison préférée ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Moi, le printemps, avec les fleurs. Le printemps, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Spring",
+        "tr": "le printemps",
+        "image": "spring"
+      },
+      "say_en": "Spring!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Spring ! Les fleurs… atchoum ! J'ai le rhume des foins !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Spring",
+        "tr": "le printemps",
+        "image": "spring"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'été, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Summer",
+        "tr": "l’été (m)",
+        "image": "summer"
+      },
+      "say_en": "Summer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Summer ! La plage ! Ma saison préférée !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Summer",
+        "tr": "l’été (m)",
+        "image": "summer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et l'automne, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Autumn",
+        "tr": "l’automne (m)",
+        "image": "autumn"
+      },
+      "say_en": "Autumn!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Autumn… je saute dans les feuilles ! Crac, crac !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Autumn",
+        "tr": "l’automne (m)",
+        "image": "autumn"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ma saison préférée ? La saison… des HAMBURGERS ! Toute l'année !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Spring, summer, autumn… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

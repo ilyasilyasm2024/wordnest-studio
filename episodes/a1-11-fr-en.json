@@ -1,0 +1,220 @@
+{
+  "title": "Tous ces gens à Londres",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 11",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Regarde tous ces gens dans les rues de Londres !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Tous ces gens à Londres !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les gens, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "People",
+        "tr": "les gens",
+        "image": "people"
+      },
+      "say_en": "People!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "People ! Plein de people ! Et ils courent tous !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "People",
+        "tr": "les gens",
+        "image": "people"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un homme, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Man",
+        "tr": "l’homme (m)",
+        "image": "man"
+      },
+      "say_en": "Man!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Man ! Un man avec un très, très grand chapeau !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Man",
+        "tr": "l’homme (m)",
+        "image": "man"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et une femme, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Woman",
+        "tr": "la femme",
+        "image": "woman"
+      },
+      "say_en": "Woman!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Woman ! Une woman avec un parapluie… et il fait grand soleil !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Woman",
+        "tr": "la femme",
+        "image": "woman"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hé, people ! Qui veut un HAMBURGER ? Deux pour le prix d'un !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Man, woman, people… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "title": "Wordy appelle sa famille",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 8",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce soir, j'appelle ma famille ! Allô ? Allôôô ?",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy appelle sa famille !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Super ! En anglais, « la famille », c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Family",
+        "tr": "la famille",
+        "image": "family"
+      },
+      "say_en": "Family!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Family ! Ma maman, mon papa… et moi, la star !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Family",
+        "tr": "la famille",
+        "image": "family"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et « la mère », c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Mother",
+        "tr": "la mère",
+        "image": "mother"
+      },
+      "say_en": "Mother!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mother ! Coucou, mother ! Je suis à Londres !",
+      "voice": {
+        "style": "excited"
+      },
+      "wave": "wordy",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Mother",
+        "tr": "la mère",
+        "image": "mother"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et « le père », c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Father",
+        "tr": "le père",
+        "image": "father"
+      },
+      "say_en": "Father!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Father ? … Il dort. Il ronfle au téléphone !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "at": "ronfle",
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Father",
+        "tr": "le père",
+        "image": "father"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Allô ? Ici FATHER ! Euh… non. Ici HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0
+    },
+    {
+      "speaker": "nesty",
+      "text": "Family, mother, father… tous les mots de la famille : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "title": "Le voisin bruyant",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 12",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mon voisin d'hôtel fait du bruit toute la nuit !",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "wave": "wordy",
+      "hook": "Le voisin bruyant !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un voisin, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Neighbour",
+        "tr": "le voisin",
+        "image": "neighbour"
+      },
+      "say_en": "Neighbour!"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Bonjour, neighbour ! Je fais de la trompette à minuit !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Flashy ?! C'est toi, mon neighbour ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "wordy": "shocked",
+        "flashy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une personne, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Person",
+        "tr": "la personne",
+        "image": "person"
+      },
+      "say_en": "Person!",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Flashy, tu es une person très… très bruyante !",
+      "voice": {
+        "style": "disgusted"
+      },
+      "moods": {
+        "wordy": "sad",
+        "flashy": "laugh"
+      },
+      "card": {
+        "en": "Person",
+        "tr": "la personne",
+        "image": "person"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mais c'est aussi ton ami. Un ami, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Friend",
+        "tr": "l’ami (m)",
+        "image": "friend"
+      },
+      "say_en": "Friend!",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Friend ! Best friend ! On partage un HAMBURGER à minuit ?",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Neighbour, person, friend… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

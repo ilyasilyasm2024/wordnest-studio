@@ -1,0 +1,220 @@
+{
+  "title": "Le défilé de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 119",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Grande idée pour ma chaîne : un défilé de mode !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy organise un défilé !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut des vêtements. Les vêtements, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Clothes",
+        "tr": "les vêtements",
+        "image": "clothes"
+      },
+      "say_en": "Clothes!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Clothes ! J'ouvre mon armoire… elle est vide !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Clothes",
+        "tr": "les vêtements",
+        "image": "clothes"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "J'ai une chemise pour toi. La chemise, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Shirt",
+        "tr": "la chemise",
+        "image": "shirt"
+      },
+      "say_en": "Shirt!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Shirt ! Une shirt avec des boutons ! Très chic !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Shirt",
+        "tr": "la chemise",
+        "image": "shirt"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un pantalon. Le pantalon, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Trousers",
+        "tr": "le pantalon",
+        "image": "trousers"
+      },
+      "say_en": "Trousers!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Trousers… mais j'ai deux toutes petites jambes ! Il est trop long !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Trousers",
+        "tr": "le pantalon",
+        "image": "trousers"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un défilé ? Je veux défiler ! Avec un costume… de HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Clothes, shirt, trousers… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

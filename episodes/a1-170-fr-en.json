@@ -1,0 +1,217 @@
+{
+  "title": "En route pour la colonie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 170",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Les vacances commencent ! On part en colonie !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy part en colonie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu vas trouver un nouveau passe-temps. Le passe-temps, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hobby",
+        "tr": "le passe-temps",
+        "image": "hobby"
+      },
+      "say_en": "Hobby!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hobby ! Mon hobby, c'est… les mots ! Et maintenant, je veux en trouver un autre !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Hobby",
+        "tr": "le passe-temps",
+        "image": "hobby"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le plus important, c'est l'amusement. L'amusement, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fun",
+        "tr": "l’amusement (m)",
+        "image": "fun"
+      },
+      "say_en": "Fun!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fun ! Beaucoup de fun ! Pas de devoirs, pas de réunions !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Fun",
+        "tr": "l’amusement (m)",
+        "image": "fun"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et surtout, détends-toi. Se détendre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Relax",
+        "tr": "se détendre",
+        "image": "relax"
+      },
+      "say_en": "Relax!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Relax… aaah… je me relax dans le hamac… Relax…",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Relax",
+        "tr": "se détendre",
+        "image": "relax"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Se détendre ? Je suis… un champion du monde… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Relax",
+        "tr": "se détendre",
+        "image": "relax"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hobby, Fun, Relax… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

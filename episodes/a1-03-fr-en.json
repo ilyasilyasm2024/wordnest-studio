@@ -1,0 +1,301 @@
+{
+  "title": "Wordy à l'hôtel",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 3",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Un vrai hôtel à Londres ! Trop classe !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy à l'hôtel !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "voky",
+      "text": "Welcome !",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "pop"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Welcome",
+        "tr": "Bienvenue",
+        "image": "welcome"
+      },
+      "say_en": "Welcome!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "« Welcome », ça veut dire « Bienvenue » ! Sympa, non ?",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Welcome",
+        "tr": "Bienvenue",
+        "image": "welcome"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Merci ! Bon. Une chambre. Vite. DONNE !",
+      "voice": {
+        "style": "determined"
+      },
+      "sfx": "ding",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "voky": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy ! Pour demander gentiment, on dit :",
+      "voice": {
+        "style": "disgusted"
+      },
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "neutral",
+        "voky": "neutral"
+      },
+      "card": {
+        "en": "Please",
+        "tr": "S’il te plaît",
+        "image": "please"
+      },
+      "say_en": "Please!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Please ! Please ! Pleeease !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy",
+        "voky": "happy"
+      },
+      "card": {
+        "en": "Please",
+        "tr": "S’il te plaît",
+        "image": "please"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Youpi, j'ai la clé ! Je danse !",
+      "voice": {
+        "style": "joyful"
+      },
+      "at": "danse",
+      "act": {
+        "wordy": "dance",
+        "voky": "faint"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "voky": "shocked",
+        "nesty": "neutral"
+      },
+      "pos": {
+        "wordy": "right"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Voky ! Ça va ?!",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "act": {
+        "voky": "shake"
+      },
+      "pos": {
+        "wordy": "far-right"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Quand tu fais une bêtise, tu dis :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Sorry",
+        "tr": "Pardon",
+        "image": "sorry"
+      },
+      "say_en": "Sorry!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sorry ! Sorry, Voky ! Sorryyy !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Sorry",
+        "tr": "Pardon",
+        "image": "sorry"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "… Welcome.",
+      "pause": 0.4,
+      "voice": {
+        "style": "educational"
+      },
+      "exit": {
+        "voky": "slide"
+      },
+      "moods": {
+        "voky": "sleepy",
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Sorry ! Please ! Welcome ! Un HAMBURGER, please !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0
+    },
+    {
+      "speaker": "nesty",
+      "text": "Please, sorry, welcome… Les mots polis, c'est dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

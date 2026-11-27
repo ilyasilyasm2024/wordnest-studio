@@ -1,0 +1,218 @@
+{
+  "title": "Un dimanche de pluie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "feelings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 207",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty… il pleut… on ne peut pas sortir… et Chirpy est toujours triste…",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On s'ennuie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu t'ennuies ? Qui s'ennuie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bored",
+        "tr": "qui s’ennuie",
+        "image": "bored"
+      },
+      "say_en": "Bored!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Bored… I'm so bored… je compte les gouttes : une, deux…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Bored",
+        "tr": "qui s’ennuie",
+        "image": "bored"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ce n'est pas la journée qui est ennuyeuse ? Ennuyeux, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Boring",
+        "tr": "ennuyeux",
+        "image": "boring"
+      },
+      "say_en": "Boring!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Boring ! Ce dimanche est boring ! Très, très boring !",
+      "voice": {
+        "style": "sad"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Boring",
+        "tr": "ennuyeux",
+        "image": "boring"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et en plus, tu es fatigué. Fatigué, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Tired",
+        "tr": "fatigué",
+        "image": "tired"
+      },
+      "say_en": "Tired!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tired… on n'a pas dormi à cause de l'orage… Bâillement…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sleepy",
+        "nesty": "sleepy"
+      },
+      "card": {
+        "en": "Tired",
+        "tr": "fatigué",
+        "image": "tired"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je ne m'ennuie jamais : je cherche mon oreiller hamburger… partout !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bored, Boring, Tired… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

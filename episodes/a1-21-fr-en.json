@@ -1,0 +1,225 @@
+{
+  "title": "Le cousin ado",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 21",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mon cousin arrive aussi ! Il a quinze ans !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le cousin ado de Wordy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un cousin, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cousin",
+        "tr": "le cousin"
+      },
+      "say_en": "Cousin!"
+    },
+    {
+      "speaker": "voky",
+      "text": "Salut. Laisse-moi, je regarde une vidéo.",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "slide"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "sleepy",
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Cousin",
+        "tr": "le cousin"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "À quinze ans, c'est un ado. Un adolescent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Teenager",
+        "tr": "l’adolescent (m)"
+      },
+      "say_en": "Teenager!",
+      "moods": {
+        "nesty": "laugh",
+        "voky": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Teenager ! Mon cousin teenager ne lève jamais les yeux de son téléphone !",
+      "voice": {
+        "style": "disgusted"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Teenager",
+        "tr": "l’adolescent (m)"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et son papa, c'est ton oncle :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Uncle",
+        "tr": "l’oncle (m)"
+      },
+      "say_en": "Uncle!",
+      "exit": {
+        "voky": "slide"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Uncle ! Mon uncle fait les blagues les plus nulles du monde !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Uncle",
+        "tr": "l’oncle (m)"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ma blague : qu'est-ce qui est rond et qui rigole ? Un HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo ! Tu connais tous les mots de la famille. Ils sont dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

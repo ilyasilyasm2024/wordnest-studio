@@ -1,0 +1,185 @@
+{
+  "title": "Pas le temps",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Apprendre l'anglais ? J'ai PAS LE TEMPS !",
+      "voice": {
+        "style": "shouting"
+      },
+      "hook": "Pas le temps d'apprendre l'anglais ?",
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu as… cinq secondes ?",
+      "voice": {
+        "style": "happy"
+      },
+      "camera": "zoom",
+      "moods": {
+        "nesty": "think",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Euh… cinq secondes… oui ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je cours… Run, courir ! Hop !",
+      "voice": {
+        "style": "excited"
+      },
+      "scene": "park",
+      "transition": "wipe",
+      "clock": "7:30",
+      "notif": {
+        "title": "Run",
+        "text": "courir"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je fais la queue… Wait, attendre !",
+      "voice": {
+        "style": "joyful"
+      },
+      "scene": "city",
+      "transition": "wipe",
+      "clock": "12:40",
+      "notif": {
+        "title": "Wait",
+        "text": "attendre"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Au lit… Sleep, dormir… hihi !",
+      "voice": {
+        "style": "happy"
+      },
+      "scene": "night",
+      "transition": "wipe",
+      "clock": "22:10",
+      "notif": {
+        "title": "Sleep",
+        "text": "dormir"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu choisis le rythme : toutes les trente minutes, toutes les heures… comme tu veux !",
+      "voice": {
+        "style": "joyful"
+      },
+      "showPhone": true,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Trois mots… et zéro minute perdue ! Youpiii !",
+      "voice": {
+        "style": "excited"
+      },
+      "showPhone": true,
+      "fx": "confetti",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un mot, cinq secondes. Les notifications WordNest, lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Cinq secondes, un mot",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

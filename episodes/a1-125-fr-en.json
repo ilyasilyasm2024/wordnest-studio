@@ -1,0 +1,214 @@
+{
+  "title": "Les couleurs de l'arc-en-ciel",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 125",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On continue l'arc-en-ciel ! Moi, je suis de quelle couleur ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Les couleurs de l'arc-en-ciel !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu es bleu ! Bleu, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Blue",
+        "tr": "bleu",
+        "image": "blue"
+      },
+      "say_en": "Blue!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Blue ! Je suis un oiseau blue ! Comme le ciel !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Blue",
+        "tr": "bleu",
+        "image": "blue"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'herbe est verte. Vert, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Green",
+        "tr": "vert",
+        "image": "green"
+      },
+      "say_en": "Green!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Green ! L'herbe est green, les arbres sont green !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Green",
+        "tr": "vert",
+        "image": "green"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le soleil est jaune. Jaune, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Yellow",
+        "tr": "jaune",
+        "image": "yellow"
+      },
+      "say_en": "Yellow!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Yellow ! Comme… les frites de Flashy ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Yellow",
+        "tr": "jaune",
+        "image": "yellow"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, je suis vert… comme l'herbe… alors je dors dans l'herbe… personne ne me voit… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Yellow",
+        "tr": "jaune",
+        "image": "yellow"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Blue, green, yellow… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

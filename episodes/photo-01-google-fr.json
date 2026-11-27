@@ -1,0 +1,227 @@
+{
+  "title": "Mets une image !",
+  "lang": "fr",
+  "badge": "WordNest · Images",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "park",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Umbrella… umbrella… c'est quoi déjà ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "hook": "Tu oublies tes mots ? Mets une image !",
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mets une image sur ta carte ! Touche : Chercher sur Google Images.",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "10:15",
+      "app": {
+        "screen": "picture",
+        "text": "umbrella",
+        "translation": "le parapluie",
+        "tap": "google",
+        "tapAt": 2.2
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oh, plein d'images ! Celle-là !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "images",
+        "text": "umbrella",
+        "grid": [
+          "umbrella",
+          "emoji:☂️",
+          "emoji:🌂",
+          "rain",
+          "emoji:☔",
+          "emoji:⛱️"
+        ],
+        "picked": 0,
+        "tap": "pick",
+        "tapAt": 1.2
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Utiliser cette image… et hop, sur ma carte !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "picture",
+        "text": "umbrella",
+        "translation": "le parapluie",
+        "picture": "umbrella",
+        "tap": "useImage",
+        "tapAt": 0.4
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Il pleut ! Umbrella, le parapluie ! Je l'ai VU dans ma tête !",
+      "voice": {
+        "style": "excited"
+      },
+      "fx": "rain",
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Donne ! Moi, je cherche… HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "app": {
+        "screen": "images",
+        "text": "hamburger",
+        "grid": [
+          "emoji:🍔",
+          "emoji:🍔",
+          "emoji:🍔",
+          "emoji:🍔",
+          "emoji:🍔",
+          "emoji:🍔"
+        ]
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Flashy… on ne lèche pas l'écran !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "react": {
+        "flashy": "😋"
+      },
+      "moods": {
+        "nesty": "shocked",
+        "flashy": "laugh"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une image sur chaque mot : tu la vois, tu le retiens. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Une image, et le mot reste",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

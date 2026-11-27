@@ -1,0 +1,275 @@
+{
+  "title": "Wordy sous la pluie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 6",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Il pleut ENCORE ! Je suis toute mouillée !",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Wordy sous la pluie !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "fx": "rain"
+    },
+    {
+      "speaker": "voky",
+      "text": "Hi, Wordy ! How are you ?",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "slide"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "think"
+      },
+      "fx": "rain"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nesty… il a dit quoi, là ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "fx": "rain"
+    },
+    {
+      "speaker": "nesty",
+      "text": "« How are you ? », c'est « Ça va ? ». Si ça va, tu dis :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Fine",
+        "tr": "bien",
+        "image": "fine"
+      },
+      "say_en": "Fine!",
+      "fx": "rain"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et pour dire merci, en version courte :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Thanks",
+        "tr": "Merci",
+        "image": "thanks"
+      },
+      "say_en": "Thanks!",
+      "fx": "rain"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fine, thanks ! … Enfin… fine, MOUILLÉE, thanks !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "at": "Enfin…",
+      "act": {
+        "wordy": "shiver"
+      },
+      "exit": {
+        "voky": "slide"
+      },
+      "moods": {
+        "wordy": "sad",
+        "voky": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Thanks",
+        "tr": "Merci",
+        "image": "thanks"
+      },
+      "fx": "rain"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le soleil ! Et un arc-en-ciel ! Oh !",
+      "voice": {
+        "style": "excited"
+      },
+      "fx": "sparkles",
+      "act": {
+        "wordy": "flap"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Exactement ! En anglais aussi, la surprise, c'est :",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Oh",
+        "tr": "Oh",
+        "image": "oh"
+      },
+      "say_en": "Oh!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "J'adore ce mot ! Oh ! Oh ! OH !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Oh",
+        "tr": "Oh",
+        "image": "oh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "How are you ? Fine, thanks ! Oh… un HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0
+    },
+    {
+      "speaker": "nesty",
+      "text": "Fine, thanks, oh… tous les mots pour saluer : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

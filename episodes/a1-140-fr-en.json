@@ -1,0 +1,217 @@
+{
+  "title": "Le gros dictionnaire",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 140",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On a anglais tous les jours ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un livre géant !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oui, c'est un cours d'anglais. Le cours, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Course",
+        "tr": "le cours",
+        "image": "course"
+      },
+      "say_en": "Course!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Course ! Un course de trois mois ! Super !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Course",
+        "tr": "le cours",
+        "image": "course"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Chaque jour, des nouveaux mots. Le mot, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Word",
+        "tr": "le mot",
+        "image": "word"
+      },
+      "say_en": "Word!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Word ! Comme mon nom : Wordy ! Je suis fait de words !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Word",
+        "tr": "le mot",
+        "image": "word"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et pour chercher un mot, il y a le dictionnaire. Le dictionnaire, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dictionary",
+        "tr": "le dictionnaire",
+        "image": "dictionary"
+      },
+      "say_en": "Dictionary!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dictionary… il est énorme ! Il pèse plus lourd que moi ! Aidez-moi !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Dictionary",
+        "tr": "le dictionnaire",
+        "image": "dictionary"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Un dictionnaire… c'est un très bon oreiller… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Dictionary",
+        "tr": "le dictionnaire",
+        "image": "dictionary"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Course, Word, Dictionary… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

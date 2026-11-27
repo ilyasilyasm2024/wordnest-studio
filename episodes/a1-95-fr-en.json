@@ -1,0 +1,217 @@
+{
+  "title": "Les sorties en ville",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "city",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 95",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! L'indice suivant est caché… là où on sort le soir !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Restaurant ou cinéma ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Au restaurant ? Le restaurant, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Restaurant",
+        "tr": "le restaurant",
+        "image": "restaurant"
+      },
+      "say_en": "Restaurant!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Restaurant… non, pas d'indice sous les assiettes !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Restaurant",
+        "tr": "le restaurant",
+        "image": "restaurant"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Au cinéma ? Le cinéma, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cinema",
+        "tr": "le cinéma",
+        "image": "cinema"
+      },
+      "say_en": "Cinema!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cinema ! Il y a un film sur… une chasse au trésor ! C'est un signe !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Cinema",
+        "tr": "le cinéma",
+        "image": "cinema"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ou au théâtre ! Le théâtre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Theatre",
+        "tr": "le théâtre",
+        "image": "theatre"
+      },
+      "say_en": "Theatre!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Theatre ! L'indice est sur la scène ! Je salue le public !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Theatre",
+        "tr": "le théâtre",
+        "image": "theatre"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Au restaurant, j'ai vérifié sous toutes les assiettes… et dans tous les HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Restaurant, cinema, theatre… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

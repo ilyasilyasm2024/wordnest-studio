@@ -1,0 +1,214 @@
+{
+  "title": "Les œufs de Chirpy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "food",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 66",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy prépare le petit déjeuner ! Chirpy ! Qui dort tout le temps !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Chirpy cuisine ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il fait cuire un œuf. Un œuf, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Egg",
+        "tr": "l’œuf (m)",
+        "image": "egg"
+      },
+      "say_en": "Egg!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Egg ! Un œuf… en dormant ? C'est possible ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Egg",
+        "tr": "l’œuf (m)",
+        "image": "egg"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un verre de lait. Le lait, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Milk",
+        "tr": "le lait",
+        "image": "milk"
+      },
+      "say_en": "Milk!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Milk ! Avec du chocolat, s'il te plaît !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Milk",
+        "tr": "le lait",
+        "image": "milk"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et du fromage, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cheese",
+        "tr": "le fromage",
+        "image": "cheese"
+      },
+      "say_en": "Cheese!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cheese ! Comme pour les photos ! Cheese ! Clic !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Cheese",
+        "tr": "le fromage",
+        "image": "cheese"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Un œuf… du lait… du fromage… et maintenant… je retourne au lit… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Cheese",
+        "tr": "le fromage",
+        "image": "cheese"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Egg, milk, cheese… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

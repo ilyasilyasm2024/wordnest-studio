@@ -1,0 +1,217 @@
+{
+  "title": "La grande maison",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "home",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 103",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On visite une maison ! Elle est immense !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Une maison avec jardin !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une maison, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "House",
+        "tr": "la maison",
+        "image": "house"
+      },
+      "say_en": "House!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "House ! Une très grande house !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "House",
+        "tr": "la maison",
+        "image": "house"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Avec un jardin. Le jardin, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Garden",
+        "tr": "le jardin",
+        "image": "garden"
+      },
+      "say_en": "Garden!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Garden ! Avec des fleurs et un arbre pour mon nid !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Garden",
+        "tr": "le jardin",
+        "image": "garden"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Regarde la porte d'entrée. La porte, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Door",
+        "tr": "la porte",
+        "image": "door"
+      },
+      "say_en": "Door!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Door… toc toc ! Elle est trop grande ! Je ne peux pas l'ouvrir !",
+      "voice": {
+        "style": "sad"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Door",
+        "tr": "la porte",
+        "image": "door"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Une grande maison… c'est beaucoup de ménage… Moi, je préfère… un petit nid… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Door",
+        "tr": "la porte",
+        "image": "door"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "House, garden, door… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

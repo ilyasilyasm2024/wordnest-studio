@@ -1,0 +1,214 @@
+{
+  "title": "Le retour à vélo",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 89",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On est rentrés ! Je prends mon vélo pour aller voir Mamie !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Enfin à la maison !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le vélo, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bike",
+        "tr": "le vélo",
+        "image": "bike"
+      },
+      "say_en": "Bike!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Bike ! Bike, c'est plus court que bicycle !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Bike",
+        "tr": "le vélo",
+        "image": "bike"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Rendre visite à Mamie, c'est bien. Visiter, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Visit",
+        "tr": "visiter",
+        "image": "visit"
+      },
+      "say_en": "Visit!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Visit ! Je visit Mamie avec des cadeaux du monde entier !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Visit",
+        "tr": "visiter",
+        "image": "visit"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Doucement, tu es fatigué ! Lent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Slow",
+        "tr": "lent",
+        "image": "slow"
+      },
+      "say_en": "Slow!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Slow… très slow… comme un escargot… zzz…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Slow",
+        "tr": "lent",
+        "image": "slow"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Lent ? Enfin quelqu'un à ma vitesse ! Bienvenue au club, Wordy… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Slow",
+        "tr": "lent",
+        "image": "slow"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bike, visit, slow… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "WordNest · 5 jeux",
+  "format": "landscape",
+  "lang": "fr",
+  "badge": "WordNest",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Réviser, c'est ennuyeux ? Pas ici !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Apprends en jouant",
+      "screen": {
+        "video": "trailer/fr-choice.mp4"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Cinq jeux : cartes, QCM, écriture, écoute et paires !",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "5 façons de s'entraîner",
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Orange… c'est le kilomètre ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "screen": {
+        "image": "trailer/fr-choice-wrong.png"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Raté ! Mais l'appli te montre la bonne réponse, avec un exemple.",
+      "voice": {
+        "style": "happy"
+      },
+      "title": "Tu apprends de tes erreurs",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Télécharge WordNest, c'est gratuit sur Google Play !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprends en jouant",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit sur Google Play"
+      }
+    }
+  ],
+  "logo": true
+}

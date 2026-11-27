@@ -1,0 +1,211 @@
+{
+  "title": "Le policier du parc",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "city",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 93",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je suis perdu ! L'indice dit : l'endroit préféré de Mamie !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy est perdu !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un endroit, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Place",
+        "tr": "l’endroit (m)",
+        "image": "place"
+      },
+      "say_en": "Place!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Place… son place préféré… le parc !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Place",
+        "tr": "l’endroit (m)",
+        "image": "place"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oui ! Le parc, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Park",
+        "tr": "le parc",
+        "image": "park"
+      },
+      "say_en": "Park!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Park ! Mais il est immense, ce park !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Park",
+        "tr": "le parc",
+        "image": "park"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Demande à la police ! La police, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Police",
+        "tr": "la police",
+        "image": "police"
+      },
+      "say_en": "Police!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Police ! Monsieur l'agent, vous avez vu un trésor ?",
+      "voice": {
+        "style": "hopeful"
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Police",
+        "tr": "la police",
+        "image": "police"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Le policier… dort sur le banc… comme moi… Il est très sympa… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Police",
+        "tr": "la police",
+        "image": "police"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Place, park, police… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

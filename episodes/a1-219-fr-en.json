@@ -1,0 +1,221 @@
+{
+  "title": "Le vent souffle",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "describing",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 219",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le vent souffle très fort cette nuit ! Notre nid !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Une tempête sur le nid !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le vent est fort ! Fort, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Strong",
+        "tr": "fort",
+        "image": "strong"
+      },
+      "say_en": "Strong!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Strong ! Very strong ! Je tiens le nid avec mes pattes !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Strong",
+        "tr": "fort",
+        "image": "strong"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est dur de tenir ! Dur, difficile, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hard",
+        "tr": "dur",
+        "image": "hard"
+      },
+      "say_en": "Hard!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hard… c'est hard ! Mais je ne lâche pas !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Hard",
+        "tr": "dur",
+        "image": "hard"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ouf, le vent s'arrête. Et la lune est pleine ! Plein, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Full",
+        "tr": "plein",
+        "image": "full"
+      },
+      "say_en": "Full!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Full ! A full moon ! Notre nid est sauvé ! Il est très strong, lui aussi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Full",
+        "tr": "plein",
+        "image": "full"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon nid hamburger s'est envolé… Il est chez les voisins… avec le fromage !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Strong, Hard, Full… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

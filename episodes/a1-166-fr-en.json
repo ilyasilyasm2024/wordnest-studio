@@ -1,0 +1,220 @@
+{
+  "title": "La grande idée de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "work",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 166",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! J'ai une idée géniale : vendre des cartes de mots !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy lance son entreprise !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu veux faire des affaires ! Les affaires, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Business",
+        "tr": "les affaires",
+        "image": "business"
+      },
+      "say_en": "Business!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Business ! Je suis un oiseau de business !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Business",
+        "tr": "les affaires",
+        "image": "business"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il te faut un projet clair. Le projet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Project",
+        "tr": "le projet",
+        "image": "project"
+      },
+      "say_en": "Project!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Project : une carte par mot, avec une image ! Comme WordNest !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Project",
+        "tr": "le projet",
+        "image": "project"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un plan, étape par étape. Le plan, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Plan",
+        "tr": "le plan",
+        "image": "plan"
+      },
+      "say_en": "Plan!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Plan : un, faire les cartes. Deux, les vendre. Trois… acheter mon micro !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Plan",
+        "tr": "le plan",
+        "image": "plan"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon plan : un, vendre tes cartes. Deux, acheter des HAMBURGERS. Trois… encore des HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Business, Project, Plan… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

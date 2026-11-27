@@ -1,0 +1,1880 @@
+{
+  "title": "Se présenter en anglais",
+  "format": "dialogue",
+  "lang": "fr",
+  "badge": "Dialogue 1",
+  "cast": [
+    "wordy",
+    "chirpy"
+  ],
+  "scene": "classroom",
+  "pos": {
+    "wordy": 620,
+    "chirpy": 1720
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Mon premier jour au cours d'anglais… et je ne connais personne !",
+      "voice": {
+        "style": "fearful"
+      },
+      "board": "English class · Day 1",
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Bon. Courage, Wordy. Tu peux le faire !",
+      "voice": {
+        "style": "determined"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oh ! Quelqu'un arrive…",
+      "voice": {
+        "style": "hopeful"
+      },
+      "enter": {
+        "nesty": "slide"
+      },
+      "pos": {
+        "nesty": 1250
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dialogue un : se présenter en anglais !",
+      "voice": {
+        "style": "joyful"
+      },
+      "banner": "Dialogue 1\nSe présenter en anglais",
+      "chapter": "1 · Le dialogue",
+      "sfx": "ding",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello! My name is Wordy. And you? What's your name?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "excited"
+      },
+      "tr": "Bonjour ! Je m'appelle Wordy. Et toi, comment tu t'appelles ?",
+      "wave": "wordy",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hi, Wordy! My name is Nesty. Nice to meet you.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "Salut Wordy ! Je m'appelle Nesty. Enchanté.",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nice to meet you too. Are you English?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "Enchantée. Tu es anglais ?",
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Yes, I'm English. And you? Where are you from?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "Oui, je suis anglais. Et toi, tu viens d'où ?",
+      "act": {
+        "nesty": "nod"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm from France. I live in Paris.",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Je viens de France. J'habite à Paris.",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oh, it's a big city! How old are you?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "excited"
+      },
+      "tr": "Oh, c'est une grande ville ! Quel âge as-tu ?",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm twenty. And you?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "J'ai vingt ans. Et toi ?",
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "I'm nineteen. You speak English very well!",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "J'ai dix-neuf ans. Tu parles très bien anglais !",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "laugh"
+      },
+      "react": {
+        "wordy": "😊"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thank you very much! I speak French… and a little English too.",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "embarrassed"
+      },
+      "tr": "Merci beaucoup ! Je parle français… et un peu anglais aussi.",
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oh, that's good. This is my friend, Chirpy.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "Oh, c'est bien. Voici mon ami, Chirpy.",
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello, Chirpy! How are you?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "excited"
+      },
+      "tr": "Bonjour Chirpy ! Ça va ?",
+      "wave": "wordy",
+      "react": {
+        "chirpy": "💤"
+      },
+      "moods": {
+        "wordy": "think",
+        "chirpy": "sleepy"
+      },
+      "beat": 1.4
+    },
+    {
+      "speaker": "nesty",
+      "text": "Er… he's fine, thanks. OK, the class is starting. See you later!",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "embarrassed"
+      },
+      "tr": "Euh… il va bien, merci. Bon, le cours commence. À plus tard !",
+      "react": {
+        "nesty": "😅"
+      },
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Goodbye! See you soon!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Au revoir ! À tout à l'heure !",
+      "wave": "wordy",
+      "sfxEnd": "ding",
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Hello?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "confused"
+      },
+      "tr": "Bonjour ?",
+      "sfx": "dun",
+      "pause": 0.3,
+      "act": {
+        "chirpy": "jump"
+      },
+      "moods": {
+        "chirpy": "shocked",
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bienvenue au grand quiz ! Et toi aussi, à la maison, tu joues !",
+      "voice": {
+        "style": "excited"
+      },
+      "scene": "studio",
+      "transition": "wipe",
+      "banner": "Partie 2\nLe grand quiz !",
+      "chapter": "2 · Le quiz",
+      "sfx": "ding",
+      "fx": "confetti",
+      "pos": {
+        "wordy": 290,
+        "nesty": 1650,
+        "chirpy": 1240
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Flashy est prêt ! Je réponds à TOUT !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": 700
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question one! Look at her. What's her name?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "What's her name?",
+        "tr": "Comment elle s'appelle ?",
+        "options": [
+          "Wordy",
+          "Nesty",
+          "Hamburger"
+        ],
+        "answer": 0,
+        "n": 1
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hamburger ! Elle s'appelle Hamburger !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "What's her name?",
+        "tr": "Comment elle s'appelle ?",
+        "options": [
+          "Wordy",
+          "Nesty",
+          "Hamburger"
+        ],
+        "answer": 0,
+        "n": 1,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "My name is Wordy!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Je m'appelle Wordy !",
+      "quiz": {
+        "q": "What's her name?",
+        "tr": "Comment elle s'appelle ?",
+        "options": [
+          "Wordy",
+          "Nesty",
+          "Hamburger"
+        ],
+        "answer": 0,
+        "n": 1,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question two! Where is Wordy from?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "Where is Wordy from?",
+        "tr": "D'où vient Wordy ?",
+        "options": [
+          "England",
+          "France",
+          "Morocco"
+        ],
+        "answer": 1,
+        "n": 2
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "England ! Euh… non ?",
+      "voice": {
+        "style": "confused"
+      },
+      "quiz": {
+        "q": "Where is Wordy from?",
+        "tr": "D'où vient Wordy ?",
+        "options": [
+          "England",
+          "France",
+          "Morocco"
+        ],
+        "answer": 1,
+        "n": 2,
+        "pick": 0
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm from France!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Je viens de France !",
+      "quiz": {
+        "q": "Where is Wordy from?",
+        "tr": "D'où vient Wordy ?",
+        "options": [
+          "England",
+          "France",
+          "Morocco"
+        ],
+        "answer": 1,
+        "n": 2,
+        "pick": 0,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question three! Where does she live?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "Where does she live?",
+        "tr": "Où habite-t-elle ?",
+        "options": [
+          "London",
+          "Paris",
+          "In a hamburger"
+        ],
+        "answer": 1,
+        "n": 3
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Dans un hamburger ! Miam !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "Where does she live?",
+        "tr": "Où habite-t-elle ?",
+        "options": [
+          "London",
+          "Paris",
+          "In a hamburger"
+        ],
+        "answer": 1,
+        "n": 3,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I live in Paris!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "J'habite à Paris !",
+      "quiz": {
+        "q": "Where does she live?",
+        "tr": "Où habite-t-elle ?",
+        "options": [
+          "London",
+          "Paris",
+          "In a hamburger"
+        ],
+        "answer": 1,
+        "n": 3,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question four! How old…",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "How old is Wordy?",
+        "tr": "Quel âge a Wordy ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "a hundred"
+        ],
+        "answer": 1,
+        "n": 4
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "A hundred ! Elle a cent ans !",
+      "voice": {
+        "style": "excited"
+      },
+      "interrupt": "old…",
+      "quiz": {
+        "q": "How old is Wordy?",
+        "tr": "Quel âge a Wordy ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "a hundred"
+        ],
+        "answer": 1,
+        "n": 4,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "shocked"
+      },
+      "react": {
+        "wordy": "😱"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Flashy ! Je n'ai pas fini !",
+      "voice": {
+        "style": "angry"
+      },
+      "quiz": {
+        "q": "How old is Wordy?",
+        "tr": "Quel âge a Wordy ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "a hundred"
+        ],
+        "answer": 1,
+        "n": 4,
+        "pick": 2
+      },
+      "act": {
+        "nesty": "shake"
+      },
+      "moods": {
+        "nesty": "shocked",
+        "flashy": "sad"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "How old is Wordy?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "How old is Wordy?",
+        "tr": "Quel âge a Wordy ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "a hundred"
+        ],
+        "answer": 1,
+        "n": 4,
+        "pick": 2
+      },
+      "countdown": 5,
+      "beat": 5,
+      "moods": {
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm twenty! Not a hundred!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "J'ai vingt ans ! Pas cent !",
+      "quiz": {
+        "q": "How old is Wordy?",
+        "tr": "Quel âge a Wordy ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "a hundred"
+        ],
+        "answer": 1,
+        "n": 4,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question five! And me? How old am I?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "How old is Nesty?",
+        "tr": "Quel âge a Nesty ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "five"
+        ],
+        "answer": 0,
+        "n": 5
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Five ! Il est tout petit !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "How old is Nesty?",
+        "tr": "Quel âge a Nesty ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "five"
+        ],
+        "answer": 0,
+        "n": 5,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "You're nineteen!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Tu as dix-neuf ans !",
+      "quiz": {
+        "q": "How old is Nesty?",
+        "tr": "Quel âge a Nesty ?",
+        "options": [
+          "nineteen",
+          "twenty",
+          "five"
+        ],
+        "answer": 0,
+        "n": 5,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question six! What languages does Wordy speak?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "What languages does Wordy speak?",
+        "tr": "Quelles langues parle Wordy ?",
+        "options": [
+          "French and a little English",
+          "Arabic",
+          "Bird language"
+        ],
+        "answer": 0,
+        "n": 6
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Le langage des oiseaux ! Cui-cui !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "What languages does Wordy speak?",
+        "tr": "Quelles langues parle Wordy ?",
+        "options": [
+          "French and a little English",
+          "Arabic",
+          "Bird language"
+        ],
+        "answer": 0,
+        "n": 6,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I speak French and a little English!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Je parle français et un peu anglais !",
+      "quiz": {
+        "q": "What languages does Wordy speak?",
+        "tr": "Quelles langues parle Wordy ?",
+        "options": [
+          "French and a little English",
+          "Arabic",
+          "Bird language"
+        ],
+        "answer": 0,
+        "n": 6,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question seven! Who is Chirpy?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "Who is Chirpy?",
+        "tr": "Qui est Chirpy ?",
+        "options": [
+          "Nesty's friend",
+          "the teacher",
+          "a pillow"
+        ],
+        "answer": 0,
+        "n": 7
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un oreiller ! Il dort tout le temps !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "Who is Chirpy?",
+        "tr": "Qui est Chirpy ?",
+        "options": [
+          "Nesty's friend",
+          "the teacher",
+          "a pillow"
+        ],
+        "answer": 0,
+        "n": 7,
+        "pick": 2
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Chirpy is my friend!",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Chirpy est mon ami !",
+      "quiz": {
+        "q": "Who is Chirpy?",
+        "tr": "Qui est Chirpy ?",
+        "options": [
+          "Nesty's friend",
+          "the teacher",
+          "a pillow"
+        ],
+        "answer": 0,
+        "n": 7,
+        "pick": 2,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "nesty": "hop"
+      },
+      "moods": {
+        "nesty": "happy",
+        "flashy": "sad"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Question eight! How do you say enchanté in English?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "« Enchanté » in English?",
+        "tr": "Comment dit-on « Enchanté » ?",
+        "options": [
+          "Nice to meet you",
+          "Good night",
+          "See you later"
+        ],
+        "answer": 0,
+        "n": 8
+      },
+      "countdown": 5,
+      "beat": 5,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Good night ! … Non ?",
+      "voice": {
+        "style": "confused"
+      },
+      "quiz": {
+        "q": "« Enchanté » in English?",
+        "tr": "Comment dit-on « Enchanté » ?",
+        "options": [
+          "Nice to meet you",
+          "Good night",
+          "See you later"
+        ],
+        "answer": 0,
+        "n": 8,
+        "pick": 1
+      },
+      "sfxEnd": "fail",
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nice to meet you!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "Enchantée !",
+      "quiz": {
+        "q": "« Enchanté » in English?",
+        "tr": "Comment dit-on « Enchanté » ?",
+        "options": [
+          "Nice to meet you",
+          "Good night",
+          "See you later"
+        ],
+        "answer": 0,
+        "n": 8,
+        "pick": 1,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "sad",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dernière question !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "« À plus tard » in English?",
+        "tr": "Comment dit-on « À plus tard » ?",
+        "options": [
+          "Hello",
+          "See you later",
+          "Thank you"
+        ],
+        "answer": 1,
+        "n": 9
+      },
+      "sfx": "dun",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think",
+        "flashy": "think"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "How do you say à plus tard in English?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "quiz": {
+        "q": "« À plus tard » in English?",
+        "tr": "Comment dit-on « À plus tard » ?",
+        "options": [
+          "Hello",
+          "See you later",
+          "Thank you"
+        ],
+        "answer": 1,
+        "n": 9
+      },
+      "countdown": 5,
+      "beat": 5
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ham… hambur…",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "« À plus tard » in English?",
+        "tr": "Comment dit-on « À plus tard » ?",
+        "options": [
+          "Hello",
+          "See you later",
+          "Thank you"
+        ],
+        "answer": 1,
+        "n": 9
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "See you later!",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "tr": "À plus tard !",
+      "interrupt": "hambur…",
+      "quiz": {
+        "q": "« À plus tard » in English?",
+        "tr": "Comment dit-on « À plus tard » ?",
+        "options": [
+          "Hello",
+          "See you later",
+          "Thank you"
+        ],
+        "answer": 1,
+        "n": 9,
+        "reveal": true
+      },
+      "sfxEnd": "ding",
+      "act": {
+        "chirpy": "jump"
+      },
+      "moods": {
+        "chirpy": "happy",
+        "wordy": "shocked",
+        "nesty": "shocked",
+        "flashy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo, Chirpy ! Tu as gagné !",
+      "voice": {
+        "style": "excited"
+      },
+      "quiz": {
+        "q": "« À plus tard » in English?",
+        "tr": "Comment dit-on « À plus tard » ?",
+        "options": [
+          "Hello",
+          "See you later",
+          "Thank you"
+        ],
+        "answer": 1,
+        "n": 9,
+        "reveal": true
+      },
+      "fx": "confetti",
+      "react": {
+        "chirpy": "💤"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "laugh",
+        "chirpy": "sleepy",
+        "flashy": "sad"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et toi, à la maison ? Combien de bonnes réponses ? Écris ton score en commentaire !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "happy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, j'ai zéro ! Mais je suis le plus RAPIDE !",
+      "voice": {
+        "style": "joyful"
+      },
+      "exit": {
+        "flashy": "fly"
+      },
+      "sfxEnd": "whoosh",
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Maintenant, à toi de parler ! Écoute, puis répète à voix haute.",
+      "voice": {
+        "style": "happy"
+      },
+      "scene": "classroom",
+      "transition": "iris",
+      "banner": "Partie 3\nÀ toi de parler !",
+      "chapter": "3 · Révision",
+      "sfx": "ding",
+      "pos": {
+        "wordy": 420,
+        "nesty": 1360,
+        "chirpy": 1790
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "My name is Nesty.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "My name is…",
+        "tr": "Je m'appelle…",
+        "image": "name"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "My name is Wordy!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "My name is…",
+        "tr": "Je m'appelle…",
+        "image": "name"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Nice to meet you.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "Nice to meet you",
+        "tr": "Enchanté(e)",
+        "image": "meet"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nice to eat you!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "excited"
+      },
+      "tr": "Enchantée de te… manger !",
+      "card": {
+        "en": "Nice to meet you",
+        "tr": "Enchanté(e)",
+        "image": "meet"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "😱"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Meet, Wordy ! Pas eat ! Je ne suis pas un hamburger !",
+      "voice": {
+        "style": "shouting"
+      },
+      "card": {
+        "en": "Nice to meet you",
+        "tr": "Enchanté(e)",
+        "image": "meet"
+      },
+      "act": {
+        "nesty": "shake"
+      },
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oops! Nice to meet you!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "embarrassed"
+      },
+      "tr": "Oups ! Enchantée !",
+      "card": {
+        "en": "Nice to meet you",
+        "tr": "Enchanté(e)",
+        "image": "meet"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Where are you from?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "Where are you from?",
+        "tr": "Tu viens d'où ?",
+        "image": "country"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Where are you from?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "Where are you from?",
+        "tr": "Tu viens d'où ?",
+        "image": "country"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "I'm from France.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "I'm from France",
+        "tr": "Je viens de France",
+        "emoji": "🇫🇷"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm from France!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "I'm from France",
+        "tr": "Je viens de France",
+        "emoji": "🇫🇷"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "I live in Paris.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "I live in Paris",
+        "tr": "J'habite à Paris",
+        "image": "live"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I live in Paris!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "I live in Paris",
+        "tr": "J'habite à Paris",
+        "image": "live"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "How old are you?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "How old are you?",
+        "tr": "Quel âge as-tu ?",
+        "image": "age"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "How old are you?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "How old are you?",
+        "tr": "Quel âge as-tu ?",
+        "image": "age"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "I'm twenty.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "I'm twenty",
+        "tr": "J'ai vingt ans",
+        "image": "twenty"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I'm twenty!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "I'm twenty",
+        "tr": "J'ai vingt ans",
+        "image": "twenty"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "I speak French.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "I speak French",
+        "tr": "Je parle français",
+        "image": "speak"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "I speak French!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "I speak French",
+        "tr": "Je parle français",
+        "image": "speak"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "A little English.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "a little English",
+        "tr": "un peu anglais",
+        "image": "little"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "A little English!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "a little English",
+        "tr": "un peu anglais",
+        "image": "little"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "This is my friend.",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "This is my friend",
+        "tr": "Voici mon ami(e)",
+        "image": "friend"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "This is my friend!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "This is my friend",
+        "tr": "Voici mon ami(e)",
+        "image": "friend"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "How are you?",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "How are you?",
+        "tr": "Ça va ?",
+        "image": "fine"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "How are you?",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "card": {
+        "en": "How are you?",
+        "tr": "Ça va ?",
+        "image": "fine"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "See you later!",
+      "voice": {
+        "voice": "en-US-Ethan:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "happy"
+      },
+      "card": {
+        "en": "See you later!",
+        "tr": "À plus tard !",
+        "image": "goodbye"
+      },
+      "countdown": 3.5,
+      "beat": 3.5,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "See you later, alligator!",
+      "voice": {
+        "voice": "en-US-Olivia:MAI-Voice-2",
+        "tempo": 1.0,
+        "style": "joyful"
+      },
+      "tr": "À plus tard, crocodile !",
+      "card": {
+        "en": "See you later!",
+        "tr": "À plus tard !",
+        "image": "goodbye"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo ! Maintenant, tu sais te présenter en anglais !",
+      "voice": {
+        "style": "joyful"
+      },
+      "fx": "stars",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et moi, j'ai un nouvel ami ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "hearts",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tous les mots de ce dialogue sont dans WordNest. C'est gratuit, le lien est dans la description !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprends l'anglais avec des images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien dans la description"
+      }
+    }
+  ]
+}

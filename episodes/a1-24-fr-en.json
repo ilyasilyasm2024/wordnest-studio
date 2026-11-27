@@ -1,0 +1,215 @@
+{
+  "title": "Chirpy compte les moutons",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "numbers",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 24",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy n'arrive pas à dormir… c'est une première !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Chirpy n'arrive pas à dormir !"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Je vais compter les moutons… en anglais.",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sept, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Seven",
+        "tr": "sept",
+        "image": "seven"
+      },
+      "say_en": "Seven!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Seven moutons… ils sautent la barrière…",
+      "moods": {
+        "chirpy": "sleepy"
+      },
+      "card": {
+        "en": "Seven",
+        "tr": "sept",
+        "image": "seven"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Huit, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Eight",
+        "tr": "huit",
+        "image": "eight"
+      },
+      "say_en": "Eight!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Eight… zzz…",
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Eight",
+        "tr": "huit",
+        "image": "eight"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et neuf, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Nine",
+        "tr": "neuf",
+        "image": "nine"
+      },
+      "say_en": "Nine!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Nine ! Dix ! Onze ! Douze ! HAMBURGER ! Tu dors, Chirpy ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "nesty": 150,
+        "chirpy": 390,
+        "flashy": 650,
+        "wordy": 930
+      },
+      "act": {
+        "flashy": "jump",
+        "chirpy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "chirpy": "shocked",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Seven, eight, nine… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "title": "Le chat noir et blanc",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 126",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Au secours ! Il y a un chat derrière le défilé !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un chat dans le parc !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "De quelle couleur ? Noir, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Black",
+        "tr": "noir",
+        "image": "black"
+      },
+      "say_en": "Black!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Black ! Un chat tout black ! Avec des yeux qui brillent !",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Black",
+        "tr": "noir",
+        "image": "black"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et ses pattes sont blanches. Blanc, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "White",
+        "tr": "blanc",
+        "image": "white"
+      },
+      "say_en": "White!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "White… des chaussettes white ! Il est mignon, en fait…",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "White",
+        "tr": "blanc",
+        "image": "white"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et il porte un chapeau marron ! Marron, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Brown",
+        "tr": "marron",
+        "image": "brown"
+      },
+      "say_en": "Brown!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Brown ! Un chapeau brown ? C'est mon hat ! C'est un mannequin du défilé !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Brown",
+        "tr": "marron",
+        "image": "brown"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un chat mannequin ? Il veut défiler… ou manger mes HAMBURGERS ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Black, white, brown… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

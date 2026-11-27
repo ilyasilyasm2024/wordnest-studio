@@ -1,0 +1,212 @@
+{
+  "title": "Gauche ou droite ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "city",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 98",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Après l'est… l'indice dit : l'ouest !",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "À gauche ou à droite ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'ouest, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "West",
+        "tr": "l’ouest (m)",
+        "image": "west"
+      },
+      "say_en": "West!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "West ! Comme les cowboys du Far West ! Yiha !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "West",
+        "tr": "l’ouest (m)",
+        "image": "west"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Au carrefour, tourne à gauche. Gauche, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Left",
+        "tr": "gauche",
+        "image": "left"
+      },
+      "say_en": "Left!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Left ! … Euh, c'est quelle aile, la gauche ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Left",
+        "tr": "gauche",
+        "image": "left"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pas celle-là ! L'autre ! La droite, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Right",
+        "tr": "droite",
+        "image": "right"
+      },
+      "say_en": "Right!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Right ! Et right, ça veut dire aussi : c'est juste ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Right",
+        "tr": "droite",
+        "image": "right"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, je tourne à gauche, puis à droite, puis à gauche… J'ai le tournis !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "West, left, right… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

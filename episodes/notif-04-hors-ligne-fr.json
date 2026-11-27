@@ -1,0 +1,172 @@
+{
+  "title": "Pas d'internet",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "airport",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Mode avion… pas d'internet… pas d'anglais. Snif.",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Pas d'internet ?",
+      "clock": "10:15",
+      "offline": true,
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hihi… regarde ton téléphone !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "QUOI ?! Plane… l'avion… SANS internet ?!",
+      "voice": {
+        "style": "shouting"
+      },
+      "notif": {
+        "title": "Plane",
+        "text": "l'avion"
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Eh oui ! Tes mots sont déjà dans ton téléphone. Même hors ligne !",
+      "voice": {
+        "style": "joyful"
+      },
+      "showPhone": true,
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cloud… le nuage ! Comme là, dehors !",
+      "voice": {
+        "style": "excited"
+      },
+      "scene": "sky",
+      "transition": "wipe",
+      "clock": "11:40",
+      "notif": {
+        "title": "Cloud",
+        "text": "le nuage"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mon téléphone est MAGIQUE !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "fx": "sparkles",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pas magique… WordNest !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "nesty": "laugh",
+        "wordy": "happy"
+      },
+      "react": {
+        "wordy": "😆"
+      },
+      "beat": 0.5
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les notifications de mots WordNest : gratuites, même hors ligne. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Même hors ligne, même en mode avion",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

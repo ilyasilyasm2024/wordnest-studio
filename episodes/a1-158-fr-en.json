@@ -1,0 +1,214 @@
+{
+  "title": "Pourquoi, pourquoi ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 4,
+  "badge": "Anglais A1 · Épisode 158",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! J'ai encore une question ! Et une autre ! Et une autre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Pourquoi, pourquoi ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu as le droit de demander. Demander, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Ask",
+        "tr": "demander",
+        "image": "ask"
+      },
+      "say_en": "Ask!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ask ! I ask : pourquoi le ciel est bleu ?",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Ask",
+        "tr": "demander",
+        "image": "ask"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il y a une raison scientifique. La raison, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Reason",
+        "tr": "la raison"
+      },
+      "say_en": "Reason!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Reason… et pourquoi la raison ? Et pourquoi pourquoi ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Reason",
+        "tr": "la raison"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Voilà un fait : le ciel est bleu grâce au soleil. Le fait, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fact",
+        "tr": "le fait"
+      },
+      "say_en": "Fact!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fact ! Un fait vrai ! Encore un, s'il te plaît !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Fact",
+        "tr": "le fait"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un fait : il est midi. Une raison : j'ai faim. Une question : on mange ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ask, Reason, Fact… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

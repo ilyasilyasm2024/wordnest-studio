@@ -1,0 +1,215 @@
+{
+  "title": "Le chat de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "nature",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 187",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Il y a un nuage tout blanc dans le pré… il bouge !",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Il y a un chat !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est un mouton ! Le mouton, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sheep",
+        "tr": "le mouton",
+        "image": "sheep"
+      },
+      "say_en": "Sheep!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sheep ! Un sheep tout doux ! Je dors dans sa laine !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Sheep",
+        "tr": "le mouton",
+        "image": "sheep"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Attention, voici le chat de Mamie. Le chat, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cat",
+        "tr": "le chat",
+        "image": "cat"
+      },
+      "say_en": "Cat!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cat ?! Au secours ! Encore un cat !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Cat",
+        "tr": "le chat",
+        "image": "cat"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il ne chasse que les souris. La souris, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Mouse",
+        "tr": "la souris",
+        "image": "mouse"
+      },
+      "say_en": "Mouse!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mouse… ouf ! Je ne suis pas une mouse ! Je suis un oiseau ! Ouf !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Mouse",
+        "tr": "la souris",
+        "image": "mouse"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, je dors avec le chat… on fait la sieste ensemble… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Mouse",
+        "tr": "la souris",
+        "image": "mouse"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sheep, Cat, Mouse… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

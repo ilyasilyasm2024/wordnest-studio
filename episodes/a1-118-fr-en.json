@@ -1,0 +1,217 @@
+{
+  "title": "La radio à l'hôpital",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "body",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 118",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le médecin m'envoie faire une radio de mon pied !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Une radio à l'hôpital !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "À l'hôpital. L'hôpital, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hospital",
+        "tr": "l’hôpital (m)",
+        "image": "hospital"
+      },
+      "say_en": "Hospital!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hospital ! C'est grand et tout blanc !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Hospital",
+        "tr": "l’hôpital (m)",
+        "image": "hospital"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bonne nouvelle : tout va bien ! La santé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Health",
+        "tr": "la santé",
+        "image": "health"
+      },
+      "say_en": "Health!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Health ! Ma health est parfaite !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Health",
+        "tr": "la santé",
+        "image": "health"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu es en bonne santé ! En bonne santé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Healthy",
+        "tr": "en bonne santé",
+        "image": "healthy"
+      },
+      "say_en": "Healthy!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Healthy ! Je suis healthy ! Je peux redanser ! Mais doucement !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Healthy",
+        "tr": "en bonne santé",
+        "image": "healthy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pour fêter ça : un HAMBURGER healthy ! Avec de la salade… beaucoup de salade !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hospital, health, healthy… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

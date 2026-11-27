@@ -1,0 +1,215 @@
+{
+  "title": "L'album de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 202",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie a sorti une vieille boîte du grenier !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Les vieilles photos de Mamie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est une vieille photographie. La photographie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Photograph",
+        "tr": "la photographie",
+        "image": "photograph"
+      },
+      "say_en": "Photograph!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Photograph ! Mamie jeune… elle avait des plumes violettes !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Photograph",
+        "tr": "la photographie",
+        "image": "photograph"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et à l'époque, ils écoutaient la radio. La radio, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Radio",
+        "tr": "la radio",
+        "image": "radio"
+      },
+      "say_en": "Radio!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Radio ! Elle marche encore ! Il y a de la musique ancienne !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Radio",
+        "tr": "la radio",
+        "image": "radio"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et une toute petite télé en noir et blanc. La télé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "TV",
+        "tr": "la télé",
+        "image": "tv"
+      },
+      "say_en": "TV!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "TV ! Une TV toute petite… et sans télécommande !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "TV",
+        "tr": "la télé",
+        "image": "tv"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "La vieille radio… sa musique est très douce… parfaite pour… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "TV",
+        "tr": "la télé",
+        "image": "tv"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Photograph, Radio, TV… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

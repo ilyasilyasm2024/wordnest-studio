@@ -1,0 +1,221 @@
+{
+  "title": "La première leçon",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 139",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je suis prêt pour la première leçon !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "La première leçon !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La leçon, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Lesson",
+        "tr": "la leçon",
+        "image": "lesson"
+      },
+      "say_en": "Lesson!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Lesson ! Lesson one ! C'est parti !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Lesson",
+        "tr": "la leçon",
+        "image": "lesson"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Prends une feuille de papier. Le papier, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Paper",
+        "tr": "le papier",
+        "image": "paper"
+      },
+      "say_en": "Paper!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Paper… oups, j'en ai fait un avion ! Vroum !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Paper",
+        "tr": "le papier",
+        "image": "paper"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy ! Ouvre ton livre à la page dix. La page, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Page",
+        "tr": "la page",
+        "image": "page"
+      },
+      "say_en": "Page!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Page ten ! Pardon, Madame ! Je suis sage !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Page",
+        "tr": "la page",
+        "image": "page"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Wordy, ton avion a atterri… dans mon sandwich !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Lesson, Paper, Page… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

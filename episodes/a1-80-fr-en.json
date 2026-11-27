@@ -1,0 +1,214 @@
+{
+  "title": "Les papiers du voyage",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 80",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "airport",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On arrive à l'aéroport ! J'ai tout ! Enfin… je crois !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Tu as ton passeport ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut un passeport. Le passeport, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Passport",
+        "tr": "le passeport",
+        "image": "passport"
+      },
+      "say_en": "Passport!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Passport… il est où ? Ah ! Dans ma plume !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Passport",
+        "tr": "le passeport",
+        "image": "passport"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le billet d'avion. Un billet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Ticket",
+        "tr": "le billet",
+        "image": "ticket"
+      },
+      "say_en": "Ticket!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ticket ! Le voilà ! Place numéro douze !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Ticket",
+        "tr": "le billet",
+        "image": "ticket"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et une carte, pour ne pas se perdre. Une carte, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Map",
+        "tr": "la carte",
+        "image": "map"
+      },
+      "say_en": "Map!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une map du monde ! On va partout ! Ici, ici et ici !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Map",
+        "tr": "la carte",
+        "image": "map"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "J'ai mon passeport, mon billet… et ma carte… des restaurants de HAMBURGERS !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Passport, ticket, map… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

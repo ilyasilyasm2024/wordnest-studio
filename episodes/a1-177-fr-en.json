@@ -1,0 +1,218 @@
+{
+  "title": "Le groupe de la colonie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 177",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce soir, autour du feu, il y a de la musique !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On monte un groupe !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La musique, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Music",
+        "tr": "la musique",
+        "image": "music"
+      },
+      "say_en": "Music!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Music ! J'adore la music ! On monte un groupe ?",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Music",
+        "tr": "la musique",
+        "image": "music"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Moi, je joue de la guitare. La guitare, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Guitar",
+        "tr": "la guitare",
+        "image": "guitar"
+      },
+      "say_en": "Guitar!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Guitar ! Tu joues de la guitar, Nesty ? Trop cool !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Guitar",
+        "tr": "la guitare",
+        "image": "guitar"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et toi, essaie le piano. Le piano, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Piano",
+        "tr": "le piano",
+        "image": "piano"
+      },
+      "say_en": "Piano!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Piano… je saute sur les touches ! Plink, plonk, plink !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Piano",
+        "tr": "le piano",
+        "image": "piano"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Jouez plus doucement… je dors… sur le piano… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Piano",
+        "tr": "le piano",
+        "image": "piano"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Music, Guitar, Piano… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

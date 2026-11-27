@@ -1,0 +1,196 @@
+{
+  "title": "Les mots impossibles",
+  "lang": "fr",
+  "badge": "WordNest · Images",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "night",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Tired… tired… je n'arrive JAMAIS à le retenir !",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Les mots difficiles ? Une image et c'est gravé !",
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Cherche une image… une image qui te fait rire !",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "22:40",
+      "app": {
+        "screen": "picture",
+        "text": "tired",
+        "translation": "fatigué",
+        "tap": "google",
+        "tapAt": 1.8
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Regarde, il bâille ! Hihi, celle-là !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "images",
+        "text": "tired",
+        "grid": [
+          "tired",
+          "emoji:🥱",
+          "emoji:😴",
+          "sleep",
+          "emoji:😪",
+          "bed"
+        ],
+        "picked": 1,
+        "tap": "pick",
+        "tapAt": 0.9
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Utiliser cette image ! Tired, fatigué !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "picture",
+        "text": "tired",
+        "translation": "fatigué",
+        "picture": "emoji:🥱",
+        "tap": "useImage",
+        "tapAt": 0.4
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi ? Je ne suis pas tired… zzz…",
+      "enter": {
+        "chirpy": "slide"
+      },
+      "pos": {
+        "chirpy": "center"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tired… comme Chirpy ! Celui-là, je ne l'oublie plus JAMAIS !",
+      "voice": {
+        "style": "shouting"
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "stars",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un mot difficile ? Choisis une image à toi, et c'est gravé. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Ton image, ton mot",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

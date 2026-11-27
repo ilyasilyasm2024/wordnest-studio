@@ -1,0 +1,218 @@
+{
+  "title": "La danse de la colonie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 179",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On prépare une danse pour la fête de la colonie !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Tout le monde danse !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Danser, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dance",
+        "tr": "danser",
+        "image": "dance"
+      },
+      "say_en": "Dance!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dance ! Let's dance ! Mais cette fois, pas trop ! Je pense à mon pied !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Dance",
+        "tr": "danser",
+        "image": "dance"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il y a un professeur de danse. Le danseur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dancer",
+        "tr": "le danseur",
+        "image": "dancer"
+      },
+      "say_en": "Dancer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dancer… c'est un flamant rose ! Il danse sur une seule patte !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Dancer",
+        "tr": "le danseur",
+        "image": "dancer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et nous, on fait un cours de danse. La danse, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dancing",
+        "tr": "la danse",
+        "image": "dancing"
+      },
+      "say_en": "Dancing!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dancing ! Je tourne sur une patte… et je tombe ! Encore !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Dancing",
+        "tr": "la danse",
+        "image": "dancing"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "La danse du HAMBURGER, version deux ! Plus de ketchup, plus de tournis !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dance, Dancer, Dancing… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

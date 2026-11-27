@@ -1,0 +1,225 @@
+{
+  "title": "Le dernier jour à Londres",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 50",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty… c'est dimanche. Notre dernier jour à Londres…",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le dernier jour à Londres…"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dimanche, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sunday",
+        "tr": "dimanche (m)",
+        "image": "sunday"
+      },
+      "say_en": "Sunday!",
+      "moods": {
+        "nesty": "sad"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sunday… le jour le plus triste des vacances !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Sunday",
+        "tr": "dimanche (m)",
+        "image": "sunday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est le dernier jour. Dernier, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Last",
+        "tr": "dernier",
+        "image": "last"
+      },
+      "say_en": "Last!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le last jour… Je ne veux pas partir !",
+      "voice": {
+        "style": "sad"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Last",
+        "tr": "dernier",
+        "image": "last"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On reviendra ! On choisit la date ? La date, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Date",
+        "tr": "la date",
+        "image": "date"
+      },
+      "say_en": "Date!",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oui ! Une date pour revenir ! Je la note tout de suite !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Date",
+        "tr": "la date",
+        "image": "date"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ma date préférée : le jour où on ouvre un nouveau restaurant de HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sunday, last, date… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

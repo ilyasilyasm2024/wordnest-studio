@@ -1,0 +1,189 @@
+{
+  "title": "Dans le bus",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Pfff… quarante minutes de bus. Je m'ennuie !",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Tu t'ennuies dans le bus ?",
+      "clock": "8:05",
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oh ! Une notif ! Bus… le bus ?!",
+      "voice": {
+        "style": "excited"
+      },
+      "notif": {
+        "title": "Bus",
+        "text": "le bus"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mon téléphone sait que je suis dans le bus ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "showPhone": true,
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hihi ! C'est WordNest : tes mots viennent à toi, partout !",
+      "voice": {
+        "style": "joyful"
+      },
+      "showPhone": true,
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Encore une ! Window… la fenêtre !",
+      "voice": {
+        "style": "joyful"
+      },
+      "clock": "8:20",
+      "notif": {
+        "title": "Window",
+        "text": "la fenêtre"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et Stop… l'arrêt ! STOP ! STOP !",
+      "voice": {
+        "style": "shouting"
+      },
+      "clock": "8:35",
+      "notif": {
+        "title": "Stop",
+        "text": "l'arrêt"
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oups… le bus s'est arrêté.",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "camera": "shake",
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "nesty",
+      "text": "Trois mots… sans même ouvrir l'appli !",
+      "voice": {
+        "style": "excited"
+      },
+      "showPhone": true,
+      "fx": "sparkles",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les notifications de mots WordNest : gratuites, même hors ligne. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots viennent à toi, partout",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

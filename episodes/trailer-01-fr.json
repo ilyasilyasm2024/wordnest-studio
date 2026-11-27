@@ -1,0 +1,211 @@
+{
+  "title": "Notifications de mots",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty… j'ai appris plein de mots anglais… et j'ai TOUT oublié !",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Tu oublies tes mots ?",
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Normal ! Pour retenir un mot, il faut le revoir souvent.",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors WordNest t'envoie tes mots… toute la journée !",
+      "voice": {
+        "style": "joyful"
+      },
+      "phone": {
+        "image": "trailer/notif-settings.png"
+      },
+      "pos": {
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Regarde, une notif ! Hello… c'est Bonjour !",
+      "voice": {
+        "style": "excited"
+      },
+      "scene": "park",
+      "transition": "wipe",
+      "notif": {
+        "title": "Hello",
+        "text": "Bonjour"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Encore une ! Thank you… Merci ! Facile !",
+      "voice": {
+        "style": "joyful"
+      },
+      "scene": "city",
+      "transition": "wipe",
+      "notif": {
+        "title": "Thank you",
+        "text": "Merci"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Même le soir ! Goodbye… Au revoir !",
+      "voice": {
+        "style": "happy"
+      },
+      "scene": "night",
+      "transition": "wipe",
+      "notif": {
+        "title": "Goodbye",
+        "text": "Au revoir"
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je n'oublie PLUS rien ! Merci, Nesty !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump",
+        "nesty": "hop"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et moi, je veux une notif HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "notif": {
+        "title": "Hamburger",
+        "text": "Hamburger 🍔"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 0.9
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les notifications de mots : gratuites, même hors ligne. WordNest, lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots, toute la journée",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "title": "Toute la classe",
+  "lang": "fr",
+  "badge": "WordNest · Partage",
+  "cast": [
+    "nesty",
+    "wordy",
+    "chirpy"
+  ],
+  "scene": "classroom",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "chirpy": "center",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "nesty",
+      "text": "Le paquet de la semaine ! Je l'envoie à toute la classe !",
+      "voice": {
+        "style": "happy"
+      },
+      "hook": "Un paquet pour toute la classe !",
+      "act": {
+        "nesty": "flap"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Il est là ! Importer… et voilà !",
+      "voice": {
+        "style": "excited"
+      },
+      "clock": "9:00",
+      "app": {
+        "screen": "chat",
+        "text": "Classe d'anglais",
+        "avatar": "🏫",
+        "messages": [
+          {
+            "from": "Nesty",
+            "text": "Le paquet de la semaine ! 📚"
+          },
+          {
+            "from": "Nesty",
+            "file": "Semaine 1.csv",
+            "arrive": true
+          }
+        ],
+        "tapAt": 0.4
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Douze mots ! Mais… il n'y a pas d'images ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "app": {
+        "screen": "decks",
+        "decks": [
+          {
+            "name": "Semaine 1",
+            "count": 12,
+            "fresh": true
+          },
+          {
+            "name": "Voyage à Londres",
+            "count": 6
+          }
+        ],
+        "saved": "12 mots importés",
+        "tapAt": 0.2
+      },
+      "moods": {
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le CSV, c'est les mots. Les images… tu choisis les tiennes !",
+      "voice": {
+        "style": "happy"
+      },
+      "app": {
+        "screen": "images",
+        "text": "apple",
+        "grid": [
+          "apple",
+          "emoji:🍎",
+          "emoji:🍏",
+          "fruit",
+          "emoji:🍐",
+          "emoji:🧺"
+        ],
+        "picked": 0,
+        "tap": "pick",
+        "tapAt": 2.4
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une pomme pour apple… c'est MON paquet maintenant !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "picture",
+        "text": "apple",
+        "translation": "la pomme",
+        "picture": "apple",
+        "tap": "useImage",
+        "tapAt": 0.4
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "sparkles",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, je préfère le PDF… sous mon oreiller. Zzz…",
+      "moods": {
+        "chirpy": "sleepy",
+        "nesty": "laugh",
+        "wordy": "laugh"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et moi, j'ai renommé le paquet : HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "beat": 0.7
+    },
+    {
+      "speaker": "nesty",
+      "text": "Exporte ton paquet en CSV, et chacun l'importe. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Un paquet pour toute la classe",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

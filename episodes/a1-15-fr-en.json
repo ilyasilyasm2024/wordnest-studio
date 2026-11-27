@@ -1,0 +1,234 @@
+{
+  "title": "Qui danse avec qui ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 15",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce soir, c'est la fête de l'école ! Il faut danser à deux !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Qui danse avec qui ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un partenaire, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Partner",
+        "tr": "le partenaire",
+        "image": "partner"
+      },
+      "say_en": "Partner!"
+    },
+    {
+      "speaker": "voky",
+      "text": "Wordy, tu veux être ma partner de danse ?",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "pop"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Partner",
+        "tr": "le partenaire",
+        "image": "partner"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "D'accord, Voky ! Mais je danse très, très mal !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "voky": "happy"
+      },
+      "card": {
+        "en": "Partner",
+        "tr": "le partenaire",
+        "image": "partner"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un petit ami, c'est un « boyfriend ». Mais Voky, c'est juste un ami de danse !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Boyfriend",
+        "tr": "le petit ami",
+        "image": "boyfriend"
+      },
+      "say_en": "Boyfriend!",
+      "moods": {
+        "nesty": "laugh",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et une petite amie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Girlfriend",
+        "tr": "la petite amie",
+        "image": "girlfriend"
+      },
+      "say_en": "Girlfriend!",
+      "exit": {
+        "voky": "slide"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Girlfriend ! Et toi, Nesty, tu as une girlfriend ?",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Girlfriend",
+        "tr": "la petite amie",
+        "image": "girlfriend"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, j'ai une girlfriend ! Elle s'appelle… HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Partner, boyfriend, girlfriend… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

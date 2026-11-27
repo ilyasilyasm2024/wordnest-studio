@@ -1,0 +1,213 @@
+{
+  "title": "Les habitudes de Chirpy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 46",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy dort encore ! Il est midi !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Chirpy dort encore ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "D'habitude, il dort jusqu'à midi. D'habitude, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Usually",
+        "tr": "d’habitude",
+        "image": "usually"
+      },
+      "say_en": "Usually!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Usually… d'habitude, moi je saute partout !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Usually",
+        "tr": "d’habitude",
+        "image": "usually"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il dort souvent. Souvent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Often",
+        "tr": "souvent",
+        "image": "often"
+      },
+      "say_en": "Often!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Often… très souvent ! Toute la journée !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Often",
+        "tr": "souvent",
+        "image": "often"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il se réveille une fois par jour. Une fois, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Once",
+        "tr": "une fois",
+        "image": "once"
+      },
+      "say_en": "Once!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Once ! Une seule fois ! Pour manger !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Once",
+        "tr": "une fois",
+        "image": "once"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Je me réveille une fois… je mange… et je redors… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Once",
+        "tr": "une fois",
+        "image": "once"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Usually, often, once… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

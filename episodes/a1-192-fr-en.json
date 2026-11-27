@@ -1,0 +1,221 @@
+{
+  "title": "À la plage",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "nature",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 192",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On est arrivés ! Du sable partout !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Tous à la plage !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La plage, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Beach",
+        "tr": "la plage",
+        "image": "beach"
+      },
+      "say_en": "Beach!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Beach ! Je fais un château de sable… un château pour oiseaux !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Beach",
+        "tr": "la plage",
+        "image": "beach"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et la mer est toute bleue. La mer, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sea",
+        "tr": "la mer",
+        "image": "sea"
+      },
+      "say_en": "Sea!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sea ! Je mets une patte dans la sea… elle est gelée ! Brrr !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Sea",
+        "tr": "la mer",
+        "image": "sea"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mais le sable est très chaud ! Chaud, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hot",
+        "tr": "chaud",
+        "image": "hot"
+      },
+      "say_en": "Hot!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hot ! Hot, hot, hot ! Ça brûle les pattes ! Aïe, aïe !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Hot",
+        "tr": "chaud",
+        "image": "hot"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, je suis sous le parasol… avec une serviette sur la tête… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Hot",
+        "tr": "chaud",
+        "image": "hot"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Beach, Sea, Hot… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "title": "Mamie a répondu !",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 14",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie a répondu à ma carte postale !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Mamie a répondu !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mamie, en anglais, c'est « grandmother ».",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Grandmother",
+        "tr": "la grand-mère",
+        "image": "grandmother"
+      },
+      "say_en": "Grandmother!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Grandmother ! Elle écrit : « Mange bien, ma chérie ! »",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Grandmother",
+        "tr": "la grand-mère",
+        "image": "grandmother"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et papi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Grandfather",
+        "tr": "le grand-père",
+        "image": "grandfather"
+      },
+      "say_en": "Grandfather!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Grandfather ! Il a écrit… trois pages sur ses tomates.",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Grandfather",
+        "tr": "le grand-père",
+        "image": "grandfather"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les deux, ce sont les grands-parents. Un grand-parent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Grandparent",
+        "tr": "le grand-parent",
+        "image": "grandparent"
+      },
+      "say_en": "Grandparent!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Grandparents ! Ils me manquent… un tout petit peu !",
+      "voice": {
+        "style": "happy"
+      },
+      "fx": "hearts",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Grandparent",
+        "tr": "le grand-parent",
+        "image": "grandparent"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mes grandparents m'envoient des HAMBURGERS par la poste !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Grandmother, grandfather… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

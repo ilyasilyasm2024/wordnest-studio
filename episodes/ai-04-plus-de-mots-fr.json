@@ -1,0 +1,262 @@
+{
+  "title": "Encore des mots !",
+  "lang": "fr",
+  "badge": "WordNest · IA",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "park",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "J'ai appris TOUS mes mots de cuisine ! Et maintenant ?",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Tu as fini ton paquet ?",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Demande d'autres mots à l'IA !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Générer d'autres mots… Oh ! Des nouveaux !",
+      "voice": {
+        "style": "excited"
+      },
+      "clock": "17:45",
+      "app": {
+        "screen": "add",
+        "words": [
+          [
+            "fork",
+            "la fourchette"
+          ],
+          [
+            "spoon",
+            "la cuillère"
+          ],
+          [
+            "pan",
+            "la poêle"
+          ],
+          [
+            "oven",
+            "le four"
+          ],
+          [
+            "knife",
+            "le couteau"
+          ]
+        ],
+        "reveal": true,
+        "tap": "more",
+        "tapAt": 0.6,
+        "deck": "Cuisine",
+        "text": "cuisine",
+        "count": 5,
+        "avoiding": 12
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Attends… il sait ce que je connais déjà ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "app": {
+        "screen": "add",
+        "words": [
+          [
+            "fork",
+            "la fourchette"
+          ],
+          [
+            "spoon",
+            "la cuillère"
+          ],
+          [
+            "pan",
+            "la poêle"
+          ],
+          [
+            "oven",
+            "le four"
+          ],
+          [
+            "knife",
+            "le couteau"
+          ]
+        ],
+        "deck": "Cuisine",
+        "text": "cuisine",
+        "count": 5,
+        "avoiding": 12
+      },
+      "camera": "punch",
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oui ! Les mots que tu as déjà ne reviennent pas. Que du nouveau !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "add",
+        "words": [
+          [
+            "fork",
+            "la fourchette"
+          ],
+          [
+            "spoon",
+            "la cuillère"
+          ],
+          [
+            "pan",
+            "la poêle"
+          ],
+          [
+            "oven",
+            "le four"
+          ],
+          [
+            "knife",
+            "le couteau"
+          ]
+        ],
+        "deck": "Cuisine",
+        "text": "cuisine",
+        "count": 5,
+        "avoiding": 12
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ajouter ! Mon paquet grandit ! Youpiii !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "add",
+        "words": [
+          [
+            "fork",
+            "la fourchette"
+          ],
+          [
+            "spoon",
+            "la cuillère"
+          ],
+          [
+            "pan",
+            "la poêle"
+          ],
+          [
+            "oven",
+            "le four"
+          ],
+          [
+            "knife",
+            "le couteau"
+          ]
+        ],
+        "tap": "save",
+        "tapAt": 0.3,
+        "saved": "5 mots ajoutés à « Cuisine »",
+        "deck": "Cuisine",
+        "text": "cuisine",
+        "count": 5,
+        "avoiding": 12
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ton paquet grandit avec toi, grâce à l'IA de WordNest. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Toujours de nouveaux mots",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

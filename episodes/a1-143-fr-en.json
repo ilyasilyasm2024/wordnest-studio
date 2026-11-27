@@ -1,0 +1,215 @@
+{
+  "title": "La première phrase",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 143",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Aujourd'hui, j'écris ma première phrase en anglais !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Ma première phrase !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La phrase, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sentence",
+        "tr": "la phrase"
+      },
+      "say_en": "Sentence!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sentence ! Ma sentence : I am a blue bird !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Sentence",
+        "tr": "la phrase"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Fais attention à ton écriture. L'écriture, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Writing",
+        "tr": "l’écriture (f)",
+        "image": "writing"
+      },
+      "say_en": "Writing!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Writing… mon writing est tout tordu… on dirait des pattes d'oiseau ! Normal !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Writing",
+        "tr": "l’écriture (f)",
+        "image": "writing"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Maintenant, lis ta phrase. Lire, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Read",
+        "tr": "lire",
+        "image": "read"
+      },
+      "say_en": "Read!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Read ! I read : I am a blue bird ! Bravo, moi !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Read",
+        "tr": "lire",
+        "image": "read"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ma phrase à moi : I am a hungry bird ! Très vrai !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sentence, Writing, Read… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

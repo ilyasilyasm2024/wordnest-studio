@@ -1,0 +1,217 @@
+{
+  "title": "Big Ben est très vieux",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 39",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On est enfin devant Big Ben ! Il a quel âge ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Big Ben a quel âge ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Plus de cent cinquante ans ! Un an, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Year",
+        "tr": "l’année (f)",
+        "image": "year"
+      },
+      "say_en": "Year!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cent cinquante years ?! C'est plus vieux que Mamie !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "card": {
+        "en": "Year",
+        "tr": "l’année (f)",
+        "image": "year"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Cent ans, ça s'appelle un siècle. Un siècle, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Century",
+        "tr": "le siècle",
+        "image": "century"
+      },
+      "say_en": "Century!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Un century… Big Ben a plus d'un siècle ! Respect, Big Ben !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "wave": "wordy",
+      "card": {
+        "en": "Century",
+        "tr": "le siècle",
+        "image": "century"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le passé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Past",
+        "tr": "le passé",
+        "image": "past"
+      },
+      "say_en": "Past!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le past… Dans le passé, il n'y avait pas de téléphone ! Comment on faisait des vidéos ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Past",
+        "tr": "le passé",
+        "image": "past"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Dans le passé… il y avait des HAMBURGERS ? Non ?! Quelle horreur !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "shocked",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Year, century, past… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

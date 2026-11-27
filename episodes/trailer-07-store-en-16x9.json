@@ -1,0 +1,293 @@
+{
+  "title": "WordNest, the trailer",
+  "format": "landscape",
+  "lang": "en",
+  "badge": "WordNest",
+  "logo": true,
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "en-US-Ethan:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "en-US-Olivia:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty, I want to speak German, but it's way too hard!",
+      "voice": {
+        "style": "sad"
+      },
+      "title": "Learn German",
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Easy! With WordNest, learning is fun!",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Learn German with WordNest",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "wave": "nesty"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Look! Every word has its own card, with a cute picture.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Cards with pictures",
+      "screen": {
+        "video": "store-en/flash.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "So die Kleider means clothes! I found it all by myself, hihi!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Next, a little quiz. Die Wohnung, what does it mean?",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Test yourself with a quiz",
+      "screen": {
+        "video": "store-en/qcm.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "A flat! Way too easy!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Now, write the word in German.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Write the words",
+      "screen": {
+        "video": "store-en/write.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Easy, I write das Tier! And it's right!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "And the pairs game: match every word with its translation.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Match the pairs",
+      "screen": {
+        "video": "store-en/match.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Banana, orange, apple! I match them all! I'm super fast!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "spin"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "But Nesty, I need words for the kitchen!",
+      "voice": {
+        "style": "confused"
+      },
+      "title": "AI makes decks for you",
+      "screen": {
+        "video": "store-en/ai.mp4"
+      },
+      "moods": {
+        "wordy": "neutral",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Type a topic, and the AI makes a whole deck, with translations and examples!",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Der Kühlschrank, a refrigerator! That sounds so funny, hihi!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "And the best part: words come to you, even outside the app!",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Words that come to you",
+      "screen": {
+        "video": "store-en/notif.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wow, look at this! Das Gericht means a dish! On my home screen!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "All day long, every thirty minutes, or every hour. As you like!",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "And you can see your progress every day.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Track your progress",
+      "screen": {
+        "video": "store-en/stats.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Eighty-seven percent! I'm a champion!",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Download WordNest for free on Google Play!",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Learn German with pictures",
+        "badge": "gp-badge-en.png",
+        "cta": "Free on Google Play"
+      }
+    }
+  ]
+}

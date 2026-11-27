@@ -1,0 +1,219 @@
+{
+  "title": "La surprise de demain",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 43",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! C'est quand, la surprise ? Je ne peux plus attendre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "C'est quand, la surprise ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pas maintenant. Maintenant, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Now",
+        "tr": "maintenant",
+        "image": "now"
+      },
+      "say_en": "Now!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je veux la surprise now ! Tout de suite !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Now",
+        "tr": "maintenant",
+        "image": "now"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bientôt, Wordy. Bientôt, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Soon",
+        "tr": "bientôt",
+        "image": "soon"
+      },
+      "say_en": "Soon!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Soon… combien de bientôt ? Un petit bientôt ?",
+      "voice": {
+        "style": "hopeful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Soon",
+        "tr": "bientôt",
+        "image": "soon"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Plus tard ! Plus tard, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Later",
+        "tr": "plus tard",
+        "image": "later"
+      },
+      "say_en": "Later!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Later ?! C'est le mot le plus triste du monde !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Later",
+        "tr": "plus tard",
+        "image": "later"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "La surprise, c'est un bateau sur la Tamise ! Oups… je l'ai dit trop tôt !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "shocked",
+        "nesty": "shocked",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Now, soon, later… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

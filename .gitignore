@@ -1,0 +1,15 @@
+node_modules/
+.venv/
+.cache/
+voices/*.onnx
+voices/*.onnx.json
+out/
+wordnest-episodes/
+public/audio/
+.env
+__pycache__/
+public/gallery/*.png
+public/gallery/index.html
+public/trailer/
+public/store/
+public/store-*/

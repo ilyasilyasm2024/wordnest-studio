@@ -1,0 +1,215 @@
+{
+  "title": "Les blagues de Flashy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "feelings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 209",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy a souri ! Il veut entendre d'autres blagues !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Flashy raconte une blague !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il est intéressé ! Intéressé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Interested",
+        "tr": "intéressé",
+        "image": "interested"
+      },
+      "say_en": "Interested!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Interested ! Chirpy est interested ! Flashy, à toi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Interested",
+        "tr": "intéressé",
+        "image": "interested"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Flashy dit qu'il est très drôle. Drôle, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Funny",
+        "tr": "drôle",
+        "image": "funny"
+      },
+      "say_en": "Funny!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Funny ? Flashy, funny ? On va voir…",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Funny",
+        "tr": "drôle",
+        "image": "funny"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Espérons qu'elle est bonne. Espérer, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hope",
+        "tr": "espérer",
+        "image": "hope"
+      },
+      "say_en": "Hope!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hope… I hope… ce n'est pas une blague sur les hamburgers…",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Hope",
+        "tr": "espérer",
+        "image": "hope"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pourquoi le HAMBURGER est triste ? Parce qu'il a perdu… son pain ! Ha ha ha !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Interested, Funny, Hope… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

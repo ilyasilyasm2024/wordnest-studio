@@ -1,0 +1,212 @@
+{
+  "title": "Répète après moi",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 4,
+  "badge": "Anglais A1 · Épisode 153",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Comment on dit mon nom en anglais, lettre par lettre ?",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Répète après moi !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut l'épeler. Épeler, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Spell",
+        "tr": "épeler"
+      },
+      "say_en": "Spell!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Spell… W, O, R, D, Y ! Wordy !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Spell",
+        "tr": "épeler"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Très bien ! Répète encore. Répéter, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Repeat",
+        "tr": "répéter",
+        "image": "repeat"
+      },
+      "say_en": "Repeat!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Repeat… W, O, R, D, Y… W, O, R… je ne peux plus m'arrêter !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Repeat",
+        "tr": "répéter",
+        "image": "repeat"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Maintenant, explique ton nom. Expliquer, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Explain",
+        "tr": "expliquer",
+        "image": "explain"
+      },
+      "say_en": "Explain!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Explain : Wordy, c'est parce que j'adore les mots ! Words !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Explain",
+        "tr": "expliquer",
+        "image": "explain"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, mon nom, c'est C, H, I… zzz… je finirai demain…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Explain",
+        "tr": "expliquer",
+        "image": "explain"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Spell, Repeat, Explain… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

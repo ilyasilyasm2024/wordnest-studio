@@ -1,0 +1,218 @@
+{
+  "title": "Les résultats",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 159",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Les notes de l'examen sont arrivées ! J'ai peur !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Les résultats !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Voici ton résultat. Le résultat, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Result",
+        "tr": "le résultat"
+      },
+      "say_en": "Result!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Result… je ne peux pas regarder ! Dis-le-moi !",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Result",
+        "tr": "le résultat"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu as quatre-vingt-dix points ! Le point, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Point",
+        "tr": "le point"
+      },
+      "say_en": "Point!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ninety points ! Youpi ! Je suis le premier !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Point",
+        "tr": "le point"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mais il y a une règle : pas de danse en classe ! La règle, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Rule",
+        "tr": "la règle"
+      },
+      "say_en": "Rule!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Rule… d'accord… je danse dans ma tête, alors !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Rule",
+        "tr": "la règle"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, j'ai trois points… un point par HAMBURGER dessiné !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Result, Point, Rule… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

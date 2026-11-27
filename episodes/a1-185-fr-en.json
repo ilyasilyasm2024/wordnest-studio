@@ -1,0 +1,221 @@
+{
+  "title": "La ferme de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "nature",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 185",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie nous invite à sa ferme ! Il y a plein de bêtes !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Vacances à la ferme !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La ferme, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Farm",
+        "tr": "la ferme",
+        "image": "farm"
+      },
+      "say_en": "Farm!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Farm ! La farm de Mamie ! Ça sent… le foin ! Atchoum !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Farm",
+        "tr": "la ferme",
+        "image": "farm"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu vas voir beaucoup d'animaux. L'animal, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Animal",
+        "tr": "l’animal (m)",
+        "image": "animal"
+      },
+      "say_en": "Animal!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Animal ! Des animals partout… euh, des animals ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Animal",
+        "tr": "l’animal (m)",
+        "image": "animal"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On dit animals, oui ! Et voici le chien. Le chien, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dog",
+        "tr": "le chien",
+        "image": "dog"
+      },
+      "say_en": "Dog!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dog ! Un gros dog qui me lèche ! Beurk ! Il est gentil !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Dog",
+        "tr": "le chien",
+        "image": "dog"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Une ferme ? Où sont les vaches qui font… les HAMBURGERS ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Farm, Animal, Dog… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

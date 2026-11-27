@@ -1,0 +1,313 @@
+{
+  "title": "Wordy écrit à Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 7",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce soir, j'écris une carte postale à Mamie !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy écrit à Mamie !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bonne idée ! En anglais, une lettre commence par :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Dear",
+        "tr": "cher",
+        "image": "dear"
+      },
+      "say_en": "Dear!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dear Mamie ! Londres, c'est trop bien !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Dear",
+        "tr": "cher",
+        "image": "dear"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et pour « présenter » tes amis, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Introduce",
+        "tr": "présenter",
+        "image": "introduce"
+      },
+      "say_en": "Introduce!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mamie, let me introduce… VOKY !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "voky": "pop"
+      },
+      "pos": {
+        "nesty": 150,
+        "voky": 550,
+        "wordy": 930
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "happy",
+        "voky": "happy"
+      },
+      "card": {
+        "en": "Introduce",
+        "tr": "présenter",
+        "image": "introduce"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "Hello, Mamie !",
+      "voice": {
+        "style": "educational"
+      },
+      "moods": {
+        "voky": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Let me introduce… CHIRPY !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": 350
+      },
+      "moods": {
+        "wordy": "happy",
+        "chirpy": "sleepy"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Hi, Mamie… Bonne nuit.",
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "exit": {
+        "chirpy": "slide"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et let me introduce… FLASHY !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "YEAH ! HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": 680,
+        "voky": 410
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "voky": "shocked"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "Flashy ! On ne dit pas « yeah », on dit « yes » !",
+      "voice": {
+        "style": "educational"
+      },
+      "act": {
+        "voky": "shake"
+      },
+      "moods": {
+        "voky": "neutral",
+        "flashy": "sad"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "« Yeah », c'est « ouais ». Entre copains, c'est OK, hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "laugh",
+        "flashy": "happy"
+      },
+      "card": {
+        "en": "Yeah",
+        "tr": "Ouais",
+        "image": "yeah"
+      },
+      "say_en": "Yeah!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Alors tous ensemble, pour Mamie : YEAH !",
+      "voice": {
+        "style": "excited"
+      },
+      "at": "YEAH",
+      "act": {
+        "wordy": "jump",
+        "nesty": "hop",
+        "voky": "hop",
+        "flashy": "jump",
+        "chirpy": "hop"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh",
+        "voky": "laugh",
+        "flashy": "laugh",
+        "chirpy": "happy"
+      },
+      "beat": 0.9,
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "nesty": 130,
+        "chirpy": 330,
+        "voky": 540,
+        "flashy": 750,
+        "wordy": 950
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo ! Tu connais tous les mots pour saluer. Ils sont dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "title": "Mamie a un téléphone",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 197",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ça sonne ! Driiing ! C'est qui ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Mamie appelle Wordy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est ton téléphone. Le téléphone, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Phone",
+        "tr": "le téléphone",
+        "image": "phone"
+      },
+      "say_en": "Phone!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Phone ! Allô ? Mamie ? Tu as un phone, toi ?",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Phone",
+        "tr": "le téléphone",
+        "image": "phone"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Elle sait appeler maintenant ! Appeler, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Call",
+        "tr": "appeler",
+        "image": "call"
+      },
+      "say_en": "Call!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Call ! Mamie me call toutes les cinq minutes ! Coucou, Mamie !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Call",
+        "tr": "appeler",
+        "image": "call"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et elle envoie des messages. Le message, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Message",
+        "tr": "le message",
+        "image": "message"
+      },
+      "say_en": "Message!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Message : « Bisous », « bisous », « bisous »… cent messages ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Message",
+        "tr": "le message",
+        "image": "message"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, j'envoie un seul message par jour… à la pizzeria !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Phone, Call, Message… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

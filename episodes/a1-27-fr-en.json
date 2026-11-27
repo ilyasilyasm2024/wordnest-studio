@@ -1,0 +1,228 @@
+{
+  "title": "Quelle chambre ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "numbers",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 27",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je ne trouve plus ma chambre ! C'est la dix-huit !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy s'est perdue à l'hôtel !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "On cherche ! Seize, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sixteen",
+        "tr": "seize",
+        "image": "sixteen"
+      },
+      "say_en": "Sixteen!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Chambre sixteen… on dort, ici…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Sixteen",
+        "tr": "seize",
+        "image": "sixteen"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dix-sept, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Seventeen",
+        "tr": "dix-sept",
+        "image": "seventeen"
+      },
+      "say_en": "Seventeen!"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Chambre seventeen ! C'est la fête ! HAMBURGERS pour tout le monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "exit": {
+        "flashy": "fly"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et dix-huit, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Eighteen",
+        "tr": "dix-huit",
+        "image": "eighteen"
+      },
+      "say_en": "Eighteen!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Eighteen ! Ma chambre ! Enfin mon lit !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Eighteen",
+        "tr": "dix-huit",
+        "image": "eighteen"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Attends… la clé est restée dans la chambre…",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "card": {
+        "en": "Eighteen",
+        "tr": "dix-huit",
+        "image": "eighteen"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sixteen, seventeen, eighteen… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "title": "La course de natation",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 176",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Aujourd'hui, c'est la grande course à la piscine !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "La course de natation !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est un grand événement. L'événement, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Event",
+        "tr": "l’événement (m)",
+        "image": "event"
+      },
+      "say_en": "Event!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Event ! Avec des drapeaux et de la musique !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Event",
+        "tr": "l’événement (m)",
+        "image": "event"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Avant la course, tout le monde chante. Chanter, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sing",
+        "tr": "chanter",
+        "image": "sing"
+      },
+      "say_en": "Sing!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sing ! Je chante l'hymne de la colonie… un peu faux… cui cui !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Sing",
+        "tr": "chanter",
+        "image": "sing"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et maintenant, nage ! Nager, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Swim",
+        "tr": "nager",
+        "image": "swim"
+      },
+      "say_en": "Swim!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Swim ! I swim ! Je nage… comme un canard ! Deuxième !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Swim",
+        "tr": "nager",
+        "image": "swim"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, je suis premier ! J'ai nagé très vite… vers le stand de HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Event, Sing, Swim… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "title": "L'hiver prochain",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 56",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Il manque une saison : la saison de la neige !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Et l'hiver prochain ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'hiver ! L'hiver, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Winter",
+        "tr": "l’hiver (m)",
+        "image": "winter"
+      },
+      "say_en": "Winter!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Winter ! Je fais un bonhomme de neige ! Brrr !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Winter",
+        "tr": "l’hiver (m)",
+        "image": "winter"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'hiver prochain, on part à la montagne ? Prochain, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Next",
+        "tr": "prochain",
+        "image": "next"
+      },
+      "say_en": "Next!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Next winter, la montagne ! Je vais faire du ski !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Next",
+        "tr": "prochain",
+        "image": "next"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et plus tard, dans l'avenir ? L'avenir, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Future",
+        "tr": "l’avenir (m)",
+        "image": "future"
+      },
+      "say_en": "Future!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le future… je serai une star de la vidéo ! Un million d'abonnés !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Future",
+        "tr": "l’avenir (m)",
+        "image": "future"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Dans le futur, je vois… une boule de cristal… en forme de HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Winter, next, future… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

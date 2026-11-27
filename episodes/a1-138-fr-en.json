@@ -1,0 +1,214 @@
+{
+  "title": "Le crayon de Flashy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 138",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Euh… Madame ! La salle est toute décorée !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Miam, un crayon ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est notre salle de classe. La salle de classe, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Classroom",
+        "tr": "la salle de classe",
+        "image": "classroom"
+      },
+      "say_en": "Classroom!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Classroom ! Avec des cartes du monde et un squelette !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Classroom",
+        "tr": "la salle de classe",
+        "image": "classroom"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ouvrez vos livres. Le livre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Book",
+        "tr": "le livre",
+        "image": "book"
+      },
+      "say_en": "Book!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Book ! Mon book d'anglais, avec des images !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Book",
+        "tr": "le livre",
+        "image": "book"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et prenez un crayon. Le crayon, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pencil",
+        "tr": "le crayon",
+        "image": "pencil"
+      },
+      "say_en": "Pencil!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pencil… Flashy ! Pourquoi tu mâches ton pencil ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Pencil",
+        "tr": "le crayon",
+        "image": "pencil"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Il est jaune comme une frite ! Mais… ça n'a pas le goût de frite !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Classroom, Book, Pencil… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

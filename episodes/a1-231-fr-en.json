@@ -1,0 +1,216 @@
+{
+  "title": "Le grand prix",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "describing",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 231",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le jury annonce le gagnant ! Je ferme les yeux !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le grand prix !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le prix est un objet en or. L'objet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Object",
+        "tr": "l’objet (m)"
+      },
+      "say_en": "Object!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Object… un object en or… un petit nid en or ! Pour… nous !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Object",
+        "tr": "l’objet (m)"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le jury dit : un nid gentil. La sorte, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Kind",
+        "tr": "la sorte"
+      },
+      "say_en": "Kind!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Kind… le kind de nid qu'on aime : avec de l'amour !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Kind",
+        "tr": "la sorte"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et Flashy gagne un prix aussi, d'un autre type. Le type, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Type",
+        "tr": "le type"
+      },
+      "say_en": "Type!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Type ! Un prix d'un autre type : le prix du meilleur cuisinier !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Type",
+        "tr": "le type"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Le meilleur cuisinier ! Enfin ! Le HAMBURGER est reconnu !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Object, Kind, Type… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

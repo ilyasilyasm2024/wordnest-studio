@@ -1,0 +1,232 @@
+{
+  "title": "La fleur de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 18",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty… ma jolie fleur est toute triste. Elle est morte ?",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "wave": "wordy",
+      "hook": "La fleur de Wordy…"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mourir, en anglais, c'est « die ». Mais regarde bien…",
+      "voice": {
+        "style": "hopeful"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Die",
+        "tr": "mourir",
+        "image": "die"
+      },
+      "say_en": "Die!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Elle a juste soif ! Un peu d'eau… et hop !",
+      "voice": {
+        "style": "joyful"
+      },
+      "fx": "sparkles",
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Die",
+        "tr": "mourir",
+        "image": "die"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pour s'occuper des fleurs, il faut un adulte. Un adulte, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Adult",
+        "tr": "l’adulte (m)"
+      },
+      "say_en": "Adult!"
+    },
+    {
+      "speaker": "voky",
+      "text": "Moi, je suis un adult ! Voilà de l'engrais magique !",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "pop"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Adult",
+        "tr": "l’adulte (m)"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et regarde : un petit poussin vient de naître ! Né, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Born",
+        "tr": "né",
+        "image": "born"
+      },
+      "say_en": "Born!",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Born ! Il est born dans le jardin ! Coucou, bébé !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "hearts",
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Born",
+        "tr": "né",
+        "image": "born"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi aussi, je suis born… dans un HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "exit": {
+        "voky": "slide"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Born, adult, die… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "title": "La lettre de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "city",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 90",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Une lettre de Mamie ! Elle organise une chasse au trésor !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Une lettre de Mamie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Où ça ? Dans la grande ville ? La ville, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "City",
+        "tr": "la ville",
+        "image": "city"
+      },
+      "say_en": "City!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Non, pas la city ! Mamie habite dans une petite ville !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "City",
+        "tr": "la ville",
+        "image": "city"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une petite ville, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Town",
+        "tr": "la petite ville",
+        "image": "town"
+      },
+      "say_en": "Town!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Town ! Ou peut-être… un village !",
+      "voice": {
+        "style": "hopeful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Town",
+        "tr": "la petite ville",
+        "image": "town"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un village, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Village",
+        "tr": "le village",
+        "image": "village"
+      },
+      "say_en": "Village!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Village ! Comme en français ! On y va !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Village",
+        "tr": "le village",
+        "image": "village"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Une chasse au trésor ? J'espère que le trésor… c'est un HAMBURGER en or !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "City, town, village… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

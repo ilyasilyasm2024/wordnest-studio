@@ -1,0 +1,228 @@
+{
+  "title": "Debout, Nesty !",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 36",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Réveille-toi ! On va rater le bus pour Big Ben !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "sleepy"
+      },
+      "hook": "Debout, Nesty !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Calme-toi, Wordy. Le temps, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Time",
+        "tr": "le temps",
+        "image": "time"
+      },
+      "say_en": "Time!",
+      "moods": {
+        "nesty": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oui, time ! Mais on n'a plus le temps !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Time",
+        "tr": "le temps",
+        "image": "time"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Regarde l'horloge. Une horloge, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Clock",
+        "tr": "l’horloge (f)",
+        "image": "clock"
+      },
+      "say_en": "Clock!",
+      "moods": {
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "D'accord, clock ! Elle dit… sept heures ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Clock",
+        "tr": "l’horloge (f)",
+        "image": "clock"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pour une heure pile, on dit :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "O’clock",
+        "tr": "heure(s)",
+        "image": "oclock"
+      },
+      "say_en": "Seven o'clock!",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Seven o'clock ! Le bus part à huit heures… On a le temps ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "O’clock",
+        "tr": "heure(s)",
+        "image": "oclock"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Une heure d'avance ? Parfait ! J'ai le temps de manger… UN HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Time, clock, o'clock… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

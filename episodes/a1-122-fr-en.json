@@ -1,0 +1,221 @@
+{
+  "title": "Le look d'hiver",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 122",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Deuxième partie du défilé : le look d'hiver ! Brrr !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le look d'hiver !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut un pull. Le pull, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sweater",
+        "tr": "le pull",
+        "image": "sweater"
+      },
+      "say_en": "Sweater!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sweater ! Un sweater tout doux, en laine !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Sweater",
+        "tr": "le pull",
+        "image": "sweater"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un manteau par-dessus. Le manteau, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Coat",
+        "tr": "le manteau",
+        "image": "coat"
+      },
+      "say_en": "Coat!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Coat ! Un grand coat ! Je ressemble à une boule !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Coat",
+        "tr": "le manteau",
+        "image": "coat"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un chapeau. Le chapeau, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hat",
+        "tr": "le chapeau",
+        "image": "hat"
+      },
+      "say_en": "Hat!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hat… il est trop grand ! Je ne vois plus rien ! Où est la caméra ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Hat",
+        "tr": "le chapeau",
+        "image": "hat"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Attention, Wordy ! Tu vas tomber dans… mon assiette de HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sweater, coat, hat… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

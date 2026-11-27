@@ -1,0 +1,234 @@
+{
+  "title": "وردي تسافر إلى لندن",
+  "lang": "ar",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "الإنجليزية A1 · الحلقة 1",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+18%",
+      "prosodyPitch": "+12%"
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "+18%",
+      "prosodyPitch": "+15%"
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "ar-EG-ShakirNeural",
+      "rate": "+28%",
+      "prosodyPitch": "+35%"
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-JennyNeural",
+      "style": "cheerful",
+      "rate": "-10%"
+    }
+  },
+  "names": {
+    "nesty": "نستي",
+    "wordy": "وردي",
+    "flashy": "فلاشي"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "نستي! نستي! سأسافرُ إلى لندن!",
+      "hook": "وردي تسافر إلى لندن!",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "رائع يا وردي! ولكن… كم تعرفين من الإنجليزية؟",
+      "at": "رائع",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "امم… أعرفُ «هامبرغر».",
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "card": {
+        "en": "Hamburger",
+        "tr": "…فقط؟",
+        "emoji": "🍔",
+        "gag": true
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "… … وردي.",
+      "pause": 0.4,
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "happy"
+      },
+      "react": {
+        "wordy": "😋"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "حسنًا. ثلاثُ كلماتٍ لليوم. عندما تقابلين شخصًا، تقولين:",
+      "scene": "classroom",
+      "transition": "wipe",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Hello",
+        "tr": "مرحبًا",
+        "image": "hello"
+      },
+      "say_en": "Hello!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello!",
+      "wave": "wordy",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "sfxCue": "ding",
+      "card": {
+        "en": "Hello",
+        "tr": "مرحبًا",
+        "image": "hello"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "عندما يساعدكِ أحد:",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Thank you",
+        "tr": "شكرًا",
+        "image": "thank-you"
+      },
+      "say_en": "Thank you!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thank you! سهلٌ يا نستي، أعرفها من قبل!",
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Thank you",
+        "tr": "شكرًا",
+        "image": "thank-you"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "وعندما تغادرين:",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Goodbye",
+        "tr": "مع السلامة",
+        "image": "goodbye"
+      },
+      "say_en": "Goodbye!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "حسنًا! Hello!",
+      "scene": "airport",
+      "transition": "iris",
+      "wave": "wordy",
+      "act": {
+        "wordy": "flap"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "sfxCue": "dun"
+    },
+    {
+      "speaker": "flashy",
+      "text": "أعرف! أعرف! هامبرغر!",
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "sad",
+        "wordy": "laugh"
+      },
+      "act": {
+        "flashy": "jump",
+        "nesty": "faint"
+      },
+      "beat": 1.3
+    },
+    {
+      "speaker": "nesty",
+      "text": "تعلّم الإنجليزية مثل وردي… أو أفضل. WordNest، الرابط في الوصف!",
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "تعلّم الإنجليزية بالصور",
+        "badge": "gp-badge-ar.png",
+        "cta": "مجانًا · الرابط في الوصف"
+      }
+    }
+  ]
+}

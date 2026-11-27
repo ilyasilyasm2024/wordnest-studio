@@ -1,0 +1,215 @@
+{
+  "title": "Pourquoi l'avion ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 82",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "sky",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Attends… on est des oiseaux ! Pourquoi on prend l'avion ?",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On est des oiseaux !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bonne question ! Voler, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fly",
+        "tr": "voler",
+        "image": "fly"
+      },
+      "say_en": "Fly!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fly ! Je fly tout seul ! Regarde !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Fly",
+        "tr": "voler",
+        "image": "fly"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On change de pays. Un pays, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Country",
+        "tr": "le pays",
+        "image": "country"
+      },
+      "say_en": "Country!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Un country… je vole d'un country à l'autre ! Trop facile !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Country",
+        "tr": "le pays",
+        "image": "country"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et là-bas, on sera des visiteurs. Un visiteur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Visitor",
+        "tr": "le visiteur",
+        "image": "visitor"
+      },
+      "say_en": "Visitor!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Un visitor qui arrive… en volant ! Bonjour tout le monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Visitor",
+        "tr": "le visiteur",
+        "image": "visitor"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Voler, c'est fatigant ! Moi, je reprends l'avion… il y a un repas !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Fly, country, visitor… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

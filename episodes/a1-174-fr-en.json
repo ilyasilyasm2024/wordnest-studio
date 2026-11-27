@@ -1,0 +1,218 @@
+{
+  "title": "Le tennis de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 174",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Nouveau sport aujourd'hui ! Avec une raquette !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy joue au tennis !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est le tennis. Le tennis, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Tennis",
+        "tr": "le tennis",
+        "image": "tennis"
+      },
+      "say_en": "Tennis!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tennis ! La raquette est plus grande que moi !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Tennis",
+        "tr": "le tennis",
+        "image": "tennis"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ton adversaire est un grand joueur. Le joueur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Player",
+        "tr": "le joueur",
+        "image": "player"
+      },
+      "say_en": "Player!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Player… c'est Flashy ! Il renvoie toutes les balles !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Player",
+        "tr": "le joueur",
+        "image": "player"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il s'entraîne à la salle de sport. La salle de sport, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Gym",
+        "tr": "la salle de sport",
+        "image": "gym"
+      },
+      "say_en": "Gym!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Gym ? Flashy va à la gym ? Depuis quand ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Gym",
+        "tr": "la salle de sport",
+        "image": "gym"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Depuis toujours ! Je soulève… des HAMBURGERS ! Un, deux, un, deux !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tennis, Player, Gym… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

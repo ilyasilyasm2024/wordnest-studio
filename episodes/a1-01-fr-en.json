@@ -1,0 +1,295 @@
+{
+  "title": "Wordy s'envole pour Londres",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 1",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Nesty, Nesty ! Devine quoi ! Je pars à LONDRES ! Youpiii !",
+      "hook": "Wordy part à Londres !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      },
+      "wave": "wordy",
+      "voice": {
+        "style": "excited"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Quoi ?! Sérieux ? Génial, Wordy ! Euh… et ton anglais, ça donne quoi ?",
+      "at": "Génial,",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "voice": {
+        "style": "joyful"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hmmm… alors… je connais… « Hamburger » !",
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "card": {
+        "en": "Hamburger",
+        "tr": "…et c'est tout ?",
+        "emoji": "🍔",
+        "gag": true
+      },
+      "voice": {
+        "style": "embarrassed"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy… … Sérieusement ?!",
+      "pause": 0.4,
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "happy"
+      },
+      "react": {
+        "wordy": "😋"
+      },
+      "voice": {
+        "style": "disgusted"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Avec du ketchup ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "card": {
+        "en": "Hamburger",
+        "tr": "…et c'est tout ?",
+        "emoji": "🍔",
+        "gag": true
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bon… cours d'anglais d'urgence ! Quand tu rencontres quelqu'un, tu dis :",
+      "scene": "classroom",
+      "transition": "wipe",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Hello",
+        "tr": "Bonjour",
+        "image": "hello"
+      },
+      "say_en": "Hello!",
+      "voice": {
+        "style": "determined"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello ! Hellooo !",
+      "wave": "wordy",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "sfxCue": "ding",
+      "card": {
+        "en": "Hello",
+        "tr": "Bonjour",
+        "image": "hello"
+      },
+      "voice": {
+        "style": "joyful"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Super ! Et quand quelqu'un t'aide :",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Thank you",
+        "tr": "Merci",
+        "image": "thank-you"
+      },
+      "say_en": "Thank you!",
+      "voice": {
+        "style": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thank you ! Pfff, trop facile ! Je connais déjà !",
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Thank you",
+        "tr": "Merci",
+        "image": "thank-you"
+      },
+      "voice": {
+        "style": "joyful"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et quand tu pars :",
+      "point": "nesty",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "card": {
+        "en": "Goodbye",
+        "tr": "Au revoir",
+        "image": "goodbye"
+      },
+      "say_en": "Goodbye!",
+      "voice": {
+        "style": "hopeful"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "C'est bon, j'y vais ! Hello !",
+      "scene": "airport",
+      "transition": "iris",
+      "wave": "wordy",
+      "act": {
+        "wordy": "flap"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "shocked"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "sfxCue": "dun",
+      "voice": {
+        "style": "excited"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je sais ! Je sais ! HAMBURGER !",
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "sad",
+        "wordy": "laugh"
+      },
+      "act": {
+        "flashy": "jump",
+        "nesty": "faint"
+      },
+      "beat": 1.3,
+      "voice": {
+        "style": "excited"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Apprends l'anglais comme Wordy… non, plutôt mieux ! WordNest, lien en bio !",
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      },
+      "voice": {
+        "style": "joyful"
+      }
+    }
+  ]
+}

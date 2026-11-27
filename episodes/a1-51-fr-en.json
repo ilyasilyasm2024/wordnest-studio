@@ -1,0 +1,217 @@
+{
+  "title": "Retour à la maison",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 51",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "airport",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On prend l'avion ! Je vais faire le calendrier de mon année !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On rentre à la maison !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Commence par janvier. Janvier, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "January",
+        "tr": "janvier (m)",
+        "image": "january"
+      },
+      "say_en": "January!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "January : la neige et les bonnes résolutions !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "January",
+        "tr": "janvier (m)",
+        "image": "january"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Février, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "February",
+        "tr": "février (m)",
+        "image": "february"
+      },
+      "say_en": "February!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "February… le mois le plus court ! Vingt-huit jours !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "February",
+        "tr": "février (m)",
+        "image": "february"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et mars, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "March",
+        "tr": "mars (m)",
+        "image": "march"
+      },
+      "say_en": "March!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "March… comme marcher ? Je marche, je marche… dans l'avion !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "March",
+        "tr": "mars (m)",
+        "image": "march"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon calendrier : janvier, février, mars… HAMBURGER, HAMBURGER, HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "January, February, March… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

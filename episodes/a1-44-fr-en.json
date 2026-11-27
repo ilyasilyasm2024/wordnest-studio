@@ -1,0 +1,222 @@
+{
+  "title": "Le bateau sur la Tamise",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 44",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le bateau sur la Tamise ! Il part à quelle heure ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le bateau va partir !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "À neuf heures. On arrive tôt ! Tôt, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Early",
+        "tr": "tôt",
+        "image": "early"
+      },
+      "say_en": "Early!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Early ! Comme le coq ! Cocorico ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Early",
+        "tr": "tôt",
+        "image": "early"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mais Flashy n'est pas là… Il est en retard. En retard, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Late",
+        "tr": "tard",
+        "image": "late"
+      },
+      "say_en": "Late!",
+      "moods": {
+        "nesty": "sad"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Late ?! Comme l'escargot ! Le bateau va partir sans lui !",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Late",
+        "tr": "tard",
+        "image": "late"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Trop tard ! Le bateau est parti il y a une minute. Il y a, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Ago",
+        "tr": "il y a",
+        "image": "ago"
+      },
+      "say_en": "Ago!",
+      "moods": {
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une minute ago… Oh non, Flashy, encore ?!",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Ago",
+        "tr": "il y a",
+        "image": "ago"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pas de souci ! Je vole ! Et j'ai pris des HAMBURGERS pour le pique-nique !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Early, late, ago… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

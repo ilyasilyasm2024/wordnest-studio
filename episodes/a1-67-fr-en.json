@@ -1,0 +1,211 @@
+{
+  "title": "Le déjeuner",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "food",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 67",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Jour quatre ! Il est midi, on mange quoi ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Jour 4 : le déjeuner !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est l'heure du déjeuner. Le déjeuner, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Lunch",
+        "tr": "le déjeuner",
+        "image": "lunch"
+      },
+      "say_en": "Lunch!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Lunch ! Mon estomac dit : lunch, lunch, lunch !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Lunch",
+        "tr": "le déjeuner",
+        "image": "lunch"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un sandwich, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sandwich",
+        "tr": "le sandwich",
+        "image": "sandwich"
+      },
+      "say_en": "Sandwich!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sandwich ! Pareil en français ! Trop facile !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Sandwich",
+        "tr": "le sandwich",
+        "image": "sandwich"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ou une soupe, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Soup",
+        "tr": "la soupe",
+        "image": "soup"
+      },
+      "say_en": "Soup!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Soup ! Chaude, chaude ! Je souffle ! Fff !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Soup",
+        "tr": "la soupe",
+        "image": "soup"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un sandwich, c'est un pain avec quelque chose dedans… C'est presque un HAMBURGER ! Ça compte pas !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Lunch, sandwich, soup… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

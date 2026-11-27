@@ -1,0 +1,220 @@
+{
+  "title": "Quel étage ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "numbers",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 33",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Après la course, au lit ! Notre hôtel a dix étages. On est à quel étage ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy prend l'ascenseur !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Au quatrième. Quatrième, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fourth",
+        "tr": "quatrième",
+        "image": "fourth"
+      },
+      "say_en": "Fourth!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fourth ! J'appuie sur le bouton !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "card": {
+        "en": "Fourth",
+        "tr": "quatrième",
+        "image": "fourth"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oups, tu as appuyé sur le cinquième ! Cinquième, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fifth",
+        "tr": "cinquième",
+        "image": "fifth"
+      },
+      "say_en": "Fifth!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fifth ! Pas grave, on redescend à pied !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Fifth",
+        "tr": "cinquième",
+        "image": "fifth"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le nombre sur la porte de la chambre ? Un nombre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Number",
+        "tr": "le nombre",
+        "image": "number"
+      },
+      "say_en": "Number!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Number… quatre cent quatre ! Ou quatre cent cinq ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Number",
+        "tr": "le nombre",
+        "image": "number"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, ma chambre, c'est le numéro HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Fourth, fifth, number… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

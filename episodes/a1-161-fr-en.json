@@ -1,0 +1,220 @@
+{
+  "title": "Wordy dans le journal",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 161",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Regarde ! Je suis dans le journal de l'école !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy dans le journal !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il y a un article sur toi ! L'article, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Article",
+        "tr": "l’article (m)",
+        "image": "article"
+      },
+      "say_en": "Article!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Article ! « Wordy, le petit oiseau qui adore les mots » !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Article",
+        "tr": "l’article (m)",
+        "image": "article"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le directeur te donne un conseil. Le conseil, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Advice",
+        "tr": "le conseil",
+        "image": "advice"
+      },
+      "say_en": "Advice!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Advice : « Continue au collège » ! Le collège ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Advice",
+        "tr": "le conseil",
+        "image": "advice"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les grandes études après le lycée. L'établissement d'enseignement supérieur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "College",
+        "tr": "l’établissement d’enseignement supérieur (m)",
+        "image": "college"
+      },
+      "say_en": "College!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "College ! Moi, au college ! Avec un sac à dos géant !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "College",
+        "tr": "l’établissement d’enseignement supérieur (m)",
+        "image": "college"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Au college, il y a une cafétéria ? Alors moi aussi, j'y vais !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Article, Advice, College… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

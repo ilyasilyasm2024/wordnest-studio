@@ -1,0 +1,215 @@
+{
+  "title": "La nuit des étoiles",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "nature",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 196",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Regarde le ciel ! Il y en a des milliers !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un voyage dans l'espace ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Des étoiles ! L'étoile, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Star",
+        "tr": "l’étoile (f)",
+        "image": "star"
+      },
+      "say_en": "Star!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Star ! Twinkle, twinkle, little star ! Je connais la chanson !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Star",
+        "tr": "l’étoile (f)",
+        "image": "star"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Au-delà du ciel, c'est l'espace. L'espace, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Space",
+        "tr": "l’espace (m)",
+        "image": "space"
+      },
+      "say_en": "Space!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Space ! Un jour, je serai le premier oiseau dans l'espace !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Space",
+        "tr": "l’espace (m)",
+        "image": "space"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et toi, Nesty ? Moi, je rêve d'une petite île. L'île, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Island",
+        "tr": "l’île (f)",
+        "image": "island"
+      },
+      "say_en": "Island!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Island ! Une island avec des palmiers… et Mamie ! Bonne nuit, les étoiles !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Island",
+        "tr": "l’île (f)",
+        "image": "island"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Je compte les étoiles… une… deux… zzz… Toujours deux… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Island",
+        "tr": "l’île (f)",
+        "image": "island"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Star, Space, Island… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

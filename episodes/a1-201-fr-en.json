@@ -1,0 +1,221 @@
+{
+  "title": "Mamie en vidéo",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 201",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie veut passer dans une vidéo de ma chaîne !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Mamie dans une vidéo !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une vidéo, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Video",
+        "tr": "la vidéo",
+        "image": "video"
+      },
+      "say_en": "Video!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Video ! « Une journée avec Mamie » ! Ça va être génial !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Video",
+        "tr": "la vidéo",
+        "image": "video"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Prends la caméra. L'appareil photo, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Camera",
+        "tr": "l’appareil photo (m)",
+        "image": "camera"
+      },
+      "say_en": "Camera!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Camera ! Mamie regarde la camera de très près… on ne voit que son bec !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Camera",
+        "tr": "l’appareil photo (m)",
+        "image": "camera"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Fais aussi une photo pour la miniature. La photo, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Photo",
+        "tr": "la photo",
+        "image": "photo"
+      },
+      "say_en": "Photo!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Photo ! Souriez ! Cheese ! Clic !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Photo",
+        "tr": "la photo",
+        "image": "photo"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Cheese ? Il y a du fromage ? Dans un HAMBURGER, alors !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Video, Camera, Photo… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

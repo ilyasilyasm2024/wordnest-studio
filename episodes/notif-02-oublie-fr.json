@@ -1,0 +1,175 @@
+{
+  "title": "Wordy oublie tout",
+  "lang": "fr",
+  "badge": "WordNest · Notifications",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "park",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Apple… apple… c'est quoi déjà, APPLE ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "hook": "Tu oublies tes mots ?",
+      "clock": "8:00",
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Normal ! Le cerveau oublie… alors WordNest te le redit !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une notif ! Apple… la pomme ! Ah oui !",
+      "voice": {
+        "style": "excited"
+      },
+      "notif": {
+        "title": "Apple",
+        "text": "la pomme"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Encore apple ? La pomme ! Je sais, je sais !",
+      "voice": {
+        "style": "joyful"
+      },
+      "scene": "city",
+      "transition": "wipe",
+      "clock": "13:00",
+      "notif": {
+        "title": "Apple",
+        "text": "la pomme"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Attends… je sais avant la notif… LA POMME !",
+      "voice": {
+        "style": "shouting"
+      },
+      "scene": "night",
+      "transition": "wipe",
+      "clock": "21:00",
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo ! Maintenant, apple reste dans ta tête !",
+      "voice": {
+        "style": "joyful"
+      },
+      "notif": {
+        "title": "Apple",
+        "text": "la pomme"
+      },
+      "fx": "confetti",
+      "moods": {
+        "nesty": "laugh",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Apple… pomme… miam…",
+      "voice": {
+        "style": "hopeful"
+      },
+      "moods": {
+        "wordy": "sleepy",
+        "nesty": "laugh"
+      },
+      "react": {
+        "wordy": "🍎"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "nesty",
+      "text": "WordNest te redit tes mots… jusqu'à ce que tu les retiennes. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Il revient jusqu'à ce que tu le retiennes",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

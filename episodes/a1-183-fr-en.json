@@ -1,0 +1,217 @@
+{
+  "title": "Le dessin de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 183",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je veux envoyer un dessin de la colonie à Mamie !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un dessin pour Mamie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dessiner, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Draw",
+        "tr": "dessiner",
+        "image": "draw"
+      },
+      "say_en": "Draw!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Draw ! Je draw la colonie, la piscine, le feu de camp !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Draw",
+        "tr": "dessiner",
+        "image": "draw"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ajoute une photo aussi. L'image, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Picture",
+        "tr": "l’image (f)",
+        "image": "picture"
+      },
+      "say_en": "Picture!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Picture ! Une picture de nous tous ! Flashy a de la sauce sur le bec !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Picture",
+        "tr": "l’image (f)",
+        "image": "picture"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mamie adore découvrir d'autres cultures. La culture, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Culture",
+        "tr": "la culture",
+        "image": "culture"
+      },
+      "say_en": "Culture!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Culture ! J'ajoute la danse du flamant rose ! C'est la culture de la colonie !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Culture",
+        "tr": "la culture",
+        "image": "culture"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et dis à Mamie que ma culture à moi… c'est la culture du HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Draw, Picture, Culture… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

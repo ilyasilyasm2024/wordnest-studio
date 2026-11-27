@@ -1,0 +1,217 @@
+{
+  "title": "La maîtresse, c'est Nesty !",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 137",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ? Qu'est-ce que tu fais devant le tableau ?",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Nesty, la maîtresse ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Surprise ! Je suis la prof ! Le professeur, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Teacher",
+        "tr": "le professeur",
+        "image": "teacher"
+      },
+      "say_en": "Teacher!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Teacher ! Nesty est ma teacher ! Incroyable !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Teacher",
+        "tr": "le professeur",
+        "image": "teacher"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et toi, tu es mon élève. L'élève, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Student",
+        "tr": "l’élève (m)",
+        "image": "student"
+      },
+      "say_en": "Student!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Student ! Je suis un student très sérieux !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Student",
+        "tr": "l’élève (m)",
+        "image": "student"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bienvenue dans la classe ! La classe, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Class",
+        "tr": "la classe",
+        "image": "class"
+      },
+      "say_en": "Class!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Class ! Toute la class est là : Flashy, Chirpy… et moi !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Class",
+        "tr": "la classe",
+        "image": "class"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Présent… euh… je suis présent… mais je dors… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Class",
+        "tr": "la classe",
+        "image": "class"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Teacher, Student, Class… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

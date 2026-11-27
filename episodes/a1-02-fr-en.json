@@ -1,0 +1,292 @@
+{
+  "title": "Wordy arrive à Londres",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "greetings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 2",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty, regarde ! Je suis à LONDRES ! Youpiii !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Wordy arrive à Londres !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Génial ! Allez, dis bonjour aux Anglais !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello ! Hello ! Hellooo !",
+      "voice": {
+        "style": "joyful"
+      },
+      "wave": "wordy",
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "Hi !",
+      "voice": {
+        "style": "educational"
+      },
+      "enter": {
+        "voky": "slide"
+      },
+      "pos": {
+        "voky": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Hi",
+        "tr": "Salut",
+        "image": "hi"
+      },
+      "say_en": "Hi!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Quoi ?! C'est quoi, ce « Hi » ?",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think",
+        "voky": "neutral"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "card": {
+        "en": "Hi",
+        "tr": "Salut",
+        "image": "hi"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ça veut dire « Salut » ! C'est plus cool que Hello.",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Hi",
+        "tr": "Salut",
+        "image": "hi"
+      }
+    },
+    {
+      "speaker": "voky",
+      "text": "Bye !",
+      "voice": {
+        "style": "educational"
+      },
+      "exit": {
+        "voky": "slide"
+      },
+      "moods": {
+        "voky": "happy",
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Bye",
+        "tr": "Salut",
+        "image": "bye"
+      },
+      "say_en": "Bye!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Quoi ?! Il dit « Salut »… et il PART ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "camera": "punch",
+      "sfx": "dun",
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Bye",
+        "tr": "Salut",
+        "image": "bye"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hihi ! En français, « Salut », c'est les deux. En anglais : Hi quand tu arrives, Bye quand tu pars.",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "nesty": "laugh",
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Bye",
+        "tr": "Salut",
+        "image": "bye"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hey, hey, HEY !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "wordy": "shocked",
+        "nesty": "neutral"
+      },
+      "card": {
+        "en": "Hey",
+        "tr": "Hé",
+        "image": "hey"
+      },
+      "say_en": "Hey!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et « Hey », c'est « Hé ! ». Pour les copains, ou… pour les gens trop pressés.",
+      "voice": {
+        "style": "happy"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Hey",
+        "tr": "Hé",
+        "image": "hey"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hi ! Bye ! Hi ! Bye ! Euh… HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "flashy": "spin",
+        "nesty": "faint"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "beat": 1.2
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hi, bye, hey… et tous les mots pour saluer : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

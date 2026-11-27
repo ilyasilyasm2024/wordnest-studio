@@ -1,0 +1,215 @@
+{
+  "title": "Bus, taxi ou voiture ?",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 84",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Pour aller à l'hôtel, on prend quoi ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On prend quoi ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le bus ! Le bus, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bus",
+        "tr": "le bus",
+        "image": "bus"
+      },
+      "say_en": "Bus!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le bus… comme le bus de Big Ben ! Flashy va le rater !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Bus",
+        "tr": "le bus",
+        "image": "bus"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors un taxi. Taxi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Taxi",
+        "tr": "le taxi",
+        "image": "taxi"
+      },
+      "say_en": "Taxi!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Taxi ! Taxi ! Il ne s'arrête pas !",
+      "voice": {
+        "style": "excited"
+      },
+      "wave": "wordy",
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Taxi",
+        "tr": "le taxi",
+        "image": "taxi"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ou une voiture de location. Une voiture, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Car",
+        "tr": "la voiture",
+        "image": "car"
+      },
+      "say_en": "Car!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une car… Mais qui va conduire ? Pas moi, j'ai des ailes !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Car",
+        "tr": "la voiture",
+        "image": "car"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "J'ai trouvé ! On prend le camion… de HAMBURGERS ! Il va à l'hôtel !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bus, taxi, car… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

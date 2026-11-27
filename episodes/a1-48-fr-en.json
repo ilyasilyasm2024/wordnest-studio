@@ -1,0 +1,216 @@
+{
+  "title": "Le planning de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 48",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je fais le planning de la semaine prochaine !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le planning de la semaine !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Commence par lundi. Lundi, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Monday",
+        "tr": "lundi (m)",
+        "image": "monday"
+      },
+      "say_en": "Monday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Monday : le musée des jouets !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Monday",
+        "tr": "lundi (m)",
+        "image": "monday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mardi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Tuesday",
+        "tr": "mardi (m)",
+        "image": "tuesday"
+      },
+      "say_en": "Tuesday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tuesday : le zoo ! Je veux voir les pingouins !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Tuesday",
+        "tr": "mardi (m)",
+        "image": "tuesday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et mercredi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Wednesday",
+        "tr": "mercredi (m)",
+        "image": "wednesday"
+      },
+      "say_en": "Wednesday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wednesday… ça s'écrit avec un D qu'on ne dit pas ! Bizarre !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Wednesday",
+        "tr": "mercredi (m)",
+        "image": "wednesday"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon planning : lundi HAMBURGER, mardi HAMBURGER, mercredi… double HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Monday, Tuesday, Wednesday… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

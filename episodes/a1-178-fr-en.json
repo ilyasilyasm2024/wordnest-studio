@@ -1,0 +1,210 @@
+{
+  "title": "La chanson de Flashy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 178",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Notre groupe a besoin d'un nom !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Flashy chante !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le groupe, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Band",
+        "tr": "le groupe",
+        "image": "band"
+      },
+      "say_en": "Band!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Band… notre band s'appelle « Les Plumes Rock » !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Band",
+        "tr": "le groupe",
+        "image": "band"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut un chanteur. Le chanteur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Singer",
+        "tr": "le chanteur",
+        "image": "singer"
+      },
+      "say_en": "Singer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Singer… Flashy veut être le singer ! Oh là là…",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Singer",
+        "tr": "le chanteur",
+        "image": "singer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il a écrit une chanson. La chanson, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Song",
+        "tr": "la chanson",
+        "image": "song"
+      },
+      "say_en": "Song!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Song… elle s'appelle « Hamburger, mon amour »… Bien sûr !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Song",
+        "tr": "la chanson",
+        "image": "song"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hamburger, mon amour… tu es rond et tu es doux… oh, hamburger !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "spin"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Band, Singer, Song… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "title": "Chez le médecin",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "body",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 117",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty… en plus, j'ai chaud, et je tousse… Je suis malade ?",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy est malade ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Malade, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sick",
+        "tr": "malade",
+        "image": "sick"
+      },
+      "say_en": "Sick!",
+      "moods": {
+        "nesty": "sad"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sick… je suis sick… Snif…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Sick",
+        "tr": "malade",
+        "image": "sick"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On va voir le médecin. Le médecin, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Doctor",
+        "tr": "le médecin",
+        "image": "doctor"
+      },
+      "say_en": "Doctor!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Doctor… il va me faire une piqûre ? Non, non, non !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Doctor",
+        "tr": "le médecin",
+        "image": "doctor"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et l'infirmière est très gentille. Infirmier, infirmière, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Nurse",
+        "tr": "l’infirmier (m)",
+        "image": "nurse"
+      },
+      "say_en": "Nurse!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nurse… elle me donne un autocollant ! Je suis courageux !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Nurse",
+        "tr": "l’infirmier (m)",
+        "image": "nurse"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Docteur ! Moi aussi, je suis malade ! Le remède, c'est… un HAMBURGER, non ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sick, doctor, nurse… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

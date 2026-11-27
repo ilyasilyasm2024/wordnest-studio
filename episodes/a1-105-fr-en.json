@@ -1,0 +1,211 @@
+{
+  "title": "Le voisin du dessus",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "home",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 105",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mon appartement est super… mais le voisin joue de la trompette !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le voisin fait du bruit !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "En anglais américain, un appartement, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Apartment",
+        "tr": "l’appartement (m)",
+        "image": "apartment"
+      },
+      "say_en": "Apartment!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Apartment ! Et dans mon apartment, j'entends tout !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Apartment",
+        "tr": "l’appartement (m)",
+        "image": "apartment"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le voisin est en haut. En haut, à l'étage, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Upstairs",
+        "tr": "en haut",
+        "image": "upstairs"
+      },
+      "say_en": "Upstairs!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Il habite upstairs ! C'est le voisin à la trompette de minuit !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Upstairs",
+        "tr": "en haut",
+        "image": "upstairs"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et en bas, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Downstairs",
+        "tr": "en bas",
+        "image": "downstairs"
+      },
+      "say_en": "Downstairs!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Downstairs, c'est Chirpy ! Lui, il ne fait aucun bruit !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Downstairs",
+        "tr": "en bas",
+        "image": "downstairs"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Une trompette ? Quelle trompette ? Je n'entends rien… je dors… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Downstairs",
+        "tr": "en bas",
+        "image": "downstairs"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Apartment, upstairs, downstairs… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

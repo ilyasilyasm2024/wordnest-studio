@@ -1,0 +1,319 @@
+{
+  "title": "Un paquet en 2 secondes",
+  "lang": "fr",
+  "badge": "WordNest · IA",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "airport",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Demain je pars à Londres… et je connais ZÉRO mot de l'aéroport !",
+      "voice": {
+        "style": "fearful"
+      },
+      "hook": "Un paquet de mots… en 2 secondes ?",
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pas de panique ! Demande à l'IA de WordNest.",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "J'écris juste le thème… à l'aéroport ?",
+      "voice": {
+        "style": "confused"
+      },
+      "clock": "18:30",
+      "app": {
+        "screen": "deck",
+        "text": "à l'aéroport",
+        "typing": true,
+        "count": 10
+      },
+      "moods": {
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je clique sur Générer et… WAOUH !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "deck",
+        "text": "à l'aéroport",
+        "count": 10,
+        "words": [
+          [
+            "passport",
+            "le passeport"
+          ],
+          [
+            "ticket",
+            "le billet"
+          ],
+          [
+            "flight",
+            "le vol"
+          ],
+          [
+            "luggage",
+            "les bagages"
+          ],
+          [
+            "gate",
+            "la porte d'embarquement"
+          ],
+          [
+            "plane",
+            "l'avion"
+          ],
+          [
+            "seat",
+            "le siège"
+          ],
+          [
+            "departure",
+            "le départ"
+          ],
+          [
+            "arrival",
+            "l'arrivée"
+          ],
+          [
+            "customs",
+            "la douane"
+          ]
+        ],
+        "reveal": true,
+        "tap": "generate",
+        "tapAt": 0.9
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dix mots, avec la traduction. Tu vérifies, et c'est tout !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "deck",
+        "text": "à l'aéroport",
+        "count": 10,
+        "words": [
+          [
+            "passport",
+            "le passeport"
+          ],
+          [
+            "ticket",
+            "le billet"
+          ],
+          [
+            "flight",
+            "le vol"
+          ],
+          [
+            "luggage",
+            "les bagages"
+          ],
+          [
+            "gate",
+            "la porte d'embarquement"
+          ],
+          [
+            "plane",
+            "l'avion"
+          ],
+          [
+            "seat",
+            "le siège"
+          ],
+          [
+            "departure",
+            "le départ"
+          ],
+          [
+            "arrival",
+            "l'arrivée"
+          ],
+          [
+            "customs",
+            "la douane"
+          ]
+        ]
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Enregistrer ! Passport, ticket, flight… je suis PRÊTE !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "deck",
+        "text": "à l'aéroport",
+        "count": 10,
+        "words": [
+          [
+            "passport",
+            "le passeport"
+          ],
+          [
+            "ticket",
+            "le billet"
+          ],
+          [
+            "flight",
+            "le vol"
+          ],
+          [
+            "luggage",
+            "les bagages"
+          ],
+          [
+            "gate",
+            "la porte d'embarquement"
+          ],
+          [
+            "plane",
+            "l'avion"
+          ],
+          [
+            "seat",
+            "le siège"
+          ],
+          [
+            "departure",
+            "le départ"
+          ],
+          [
+            "arrival",
+            "l'arrivée"
+          ],
+          [
+            "customs",
+            "la douane"
+          ]
+        ],
+        "tap": "save",
+        "tapAt": 0.3,
+        "saved": "10 mots enregistrés"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, je tape juste : HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 0.8
+    },
+    {
+      "speaker": "nesty",
+      "text": "Créer un paquet avec l'IA : écris un thème, WordNest fait le reste. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Un thème, et l'IA crée ton paquet",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "title": "Les cartons",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "home",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 110",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Il reste un carton ! Qu'est-ce qu'il y a dedans ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Encore des cartons !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un carton, une boîte, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Box",
+        "tr": "la boîte",
+        "image": "box"
+      },
+      "say_en": "Box!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Box… elle bouge ! Il y a quelqu'un dans la box !",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Box",
+        "tr": "la boîte",
+        "image": "box"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est sale là-dedans ! Sale, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dirty",
+        "tr": "sale",
+        "image": "dirty"
+      },
+      "say_en": "Dirty!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dirty ! Plein de poussière ! Atchoum !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Dirty",
+        "tr": "sale",
+        "image": "dirty"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et c'est quoi, là ? Un lit ? Le lit, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bed",
+        "tr": "le lit",
+        "image": "bed"
+      },
+      "say_en": "Bed!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Un bed dans la box ?! Et quelqu'un dort dedans !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Bed",
+        "tr": "le lit",
+        "image": "bed"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Doucement… c'est mon lit… je déménage avec toi, Wordy… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Bed",
+        "tr": "le lit",
+        "image": "bed"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Box, dirty, bed… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

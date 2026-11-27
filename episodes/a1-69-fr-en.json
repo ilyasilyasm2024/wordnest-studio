@@ -1,0 +1,212 @@
+{
+  "title": "L'émission de cuisine",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "food",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 69",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Bonjour et bienvenue dans l'émission de cuisine de Wordy !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy fait la cuisine !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Faire la cuisine, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cooking",
+        "tr": "la cuisine",
+        "image": "cooking"
+      },
+      "say_en": "Cooking!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cooking with Wordy ! C'est le nom de l'émission !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Cooking",
+        "tr": "la cuisine",
+        "image": "cooking"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Aujourd'hui, du riz. Le riz, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Rice",
+        "tr": "le riz",
+        "image": "rice"
+      },
+      "say_en": "Rice!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Rice ! Oups… j'en ai mis partout !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Rice",
+        "tr": "le riz",
+        "image": "rice"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le plat, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dish",
+        "tr": "le plat",
+        "image": "dish"
+      },
+      "say_en": "Dish!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Voilà mon dish ! Riz… et encore du riz ! Bon appétit !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Dish",
+        "tr": "le plat",
+        "image": "dish"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je goûte… C'est bon ! Mais la prochaine émission… on fait un HAMBURGER ?",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Cooking, rice, dish… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

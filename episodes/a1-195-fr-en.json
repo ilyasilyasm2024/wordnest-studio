@@ -1,0 +1,217 @@
+{
+  "title": "Le camping sous la pluie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "nature",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 195",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On campe ce soir dans la forêt ! Mais… des gouttes ?",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Il pleut sur la tente !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Oh non, la pluie ! La pluie, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Rain",
+        "tr": "la pluie",
+        "image": "rain"
+      },
+      "say_en": "Rain!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Rain ! Plic, ploc ! La rain tombe sur la tente !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Rain",
+        "tr": "la pluie",
+        "image": "rain"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ça s'arrête ! On allume un feu. Le feu, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fire",
+        "tr": "le feu",
+        "image": "fire"
+      },
+      "say_en": "Fire!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fire ! Un fire de camp ! On grille des chamallows !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Fire",
+        "tr": "le feu",
+        "image": "fire"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Respire l'air de la forêt. L'air, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Air",
+        "tr": "l’air (m)",
+        "image": "air"
+      },
+      "say_en": "Air!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Air… l'air sent les pins et… les chamallows grillés ! Mmm !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Air",
+        "tr": "l’air (m)",
+        "image": "air"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Des chamallows ? Pff ! Moi, je fais griller… un HAMBURGER au feu de bois !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Rain, Fire, Air… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

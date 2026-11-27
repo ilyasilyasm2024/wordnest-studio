@@ -1,0 +1,217 @@
+{
+  "title": "Le vlog de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 42",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Salut tout le monde ! C'est le vlog de Wordy, à Londres !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le vlog de Wordy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Raconte hier. Hier, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Yesterday",
+        "tr": "hier",
+        "image": "yesterday"
+      },
+      "say_en": "Yesterday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Yesterday… on a vu Big Ben, et je n'ai pas dormi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Yesterday",
+        "tr": "hier",
+        "image": "yesterday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et aujourd'hui ? Aujourd'hui, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Today",
+        "tr": "aujourd’hui",
+        "image": "today"
+      },
+      "say_en": "Today!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Today… je fais une vidéo ! Avec toi, Nesty ! Dis bonjour !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "wave": "nesty",
+      "card": {
+        "en": "Today",
+        "tr": "aujourd’hui",
+        "image": "today"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et demain, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Tomorrow",
+        "tr": "demain",
+        "image": "tomorrow"
+      },
+      "say_en": "Tomorrow!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tomorrow… surprise ! Abonnez-vous ! Hihi !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Tomorrow",
+        "tr": "demain",
+        "image": "tomorrow"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Mon vlog à moi : hier, un HAMBURGER. Aujourd'hui, un HAMBURGER. Demain…",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Yesterday, today, tomorrow… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

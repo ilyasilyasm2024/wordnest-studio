@@ -1,0 +1,215 @@
+{
+  "title": "Le hamburger d'un mètre",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "numbers",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 35",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! J'ai perdu une chaussette ! Il me faut une nouvelle paire !",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un hamburger d'un mètre ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une paire, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pair",
+        "tr": "la paire",
+        "image": "pair"
+      },
+      "say_en": "Pair!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pair ! Une pair de chaussettes roses !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Pair",
+        "tr": "la paire",
+        "image": "pair"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un morceau de gâteau pour fêter ça ? Un morceau, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Piece",
+        "tr": "le morceau",
+        "image": "piece"
+      },
+      "say_en": "Piece!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Piece ! Un piece de gâteau au chocolat !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Piece",
+        "tr": "le morceau",
+        "image": "piece"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un mètre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Metre",
+        "tr": "le mètre",
+        "image": "metre"
+      },
+      "say_en": "Metre!"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un mètre ? Parfait ! Mon nouveau HAMBURGER mesure… un metre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Un metre de hamburger ?! Flashy, tu vas exploser !",
+      "voice": {
+        "style": "excited"
+      },
+      "camera": "punch",
+      "sfx": "dun",
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked",
+        "flashy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bravo ! Tu sais compter en anglais. Tous les mots sont dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

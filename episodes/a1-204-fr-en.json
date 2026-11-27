@@ -1,0 +1,217 @@
+{
+  "title": "La machine de Flashy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 204",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Regarde le journal ! On parle encore de nous !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "La machine à hamburgers !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le journal, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Newspaper",
+        "tr": "le journal",
+        "image": "newspaper"
+      },
+      "say_en": "Newspaper!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Newspaper ! Mais ce n'est pas moi… c'est Flashy à la une !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Newspaper",
+        "tr": "le journal",
+        "image": "newspaper"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il a inventé une machine ! La machine, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Machine",
+        "tr": "la machine",
+        "image": "machine"
+      },
+      "say_en": "Machine!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Machine… une machine à hamburgers ! Elle en fait un par seconde !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Machine",
+        "tr": "la machine",
+        "image": "machine"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il a même sa propre émission ! L'émission, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Programme",
+        "tr": "l’émission (f)",
+        "image": "programme"
+      },
+      "say_en": "Programme!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Programme : « La cuisine de Flashy » ! Tous les jours à midi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Programme",
+        "tr": "l’émission (f)",
+        "image": "programme"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Bienvenue dans mon émission ! Aujourd'hui, on cuisine… un HAMBURGER ! Et demain… aussi !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Newspaper, Machine, Programme… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

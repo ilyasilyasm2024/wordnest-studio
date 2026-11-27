@@ -1,0 +1,217 @@
+{
+  "title": "Les matières",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 4,
+  "badge": "Anglais A1 · Épisode 151",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Pour mon exposé, je dois chercher partout !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Les matières !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "En sciences, on étudie la nature. La science, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Science",
+        "tr": "la science",
+        "image": "science"
+      },
+      "say_en": "Science!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Science ! Les oiseaux chantent pour dire « c'est mon arbre » !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Science",
+        "tr": "la science",
+        "image": "science"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "En histoire, on étudie le passé. L'histoire, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "History",
+        "tr": "l’histoire (f)",
+        "image": "history"
+      },
+      "say_en": "History!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "History ! Les oiseaux descendent… des dinosaures ! Grrr !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "History",
+        "tr": "l’histoire (f)",
+        "image": "history"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et en géographie, les pays. La géographie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Geography",
+        "tr": "la géographie",
+        "image": "geography"
+      },
+      "say_en": "Geography!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Geography ! Comme notre tour du monde ! Il y a des oiseaux partout !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Geography",
+        "tr": "la géographie",
+        "image": "geography"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Wordy est un dinosaure ? Alors moi, je suis… un T-REX du HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Science, History, Geography… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

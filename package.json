@@ -1,0 +1,34 @@
+{
+  "name": "wordnest-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cartoon studio for the WordNest marketing series (Nesty & Wordy), built with Remotion.",
+  "type": "module",
+  "scripts": {
+    "dev": "remotion studio",
+    "voices": ".venv/bin/python tools/voices.py",
+    "render": "node tools/render.mjs",
+    "still": "node tools/still.mjs",
+    "coverage": "node tools/coverage.mjs",
+    "deck": "node tools/deck.mjs",
+    "gallery": "node tools/gallery.mjs",
+    "typecheck": "tsc --noEmit",
+    "verify": "tsc --noEmit && node tools/check-episodes.mjs",
+    "youtube": "node tools/youtube.mjs",
+    "social": "node tools/social.mjs",
+    "short-thumbs": "node tools/short-thumbs.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.537",
+    "@remotion/media-utils": "4.0.537",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.537"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}

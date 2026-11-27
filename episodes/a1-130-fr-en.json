@@ -1,0 +1,211 @@
+{
+  "title": "Flashy au marché",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "shopping",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 130",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Regarde, au marché ! Flashy a un stand !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Flashy vend au marché !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le marché, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Market",
+        "tr": "le marché",
+        "image": "market"
+      },
+      "say_en": "Market!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Market ! Avec des fruits, des fleurs… et Flashy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Market",
+        "tr": "le marché",
+        "image": "market"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il vend ses tee-shirts hamburger ! Vendre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sell",
+        "tr": "vendre",
+        "image": "sell"
+      },
+      "say_en": "Sell!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Flashy veut sell ses T-shirts hamburger ! Sell, sell, sell ! Pour gagner de l'argent !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Sell",
+        "tr": "vendre",
+        "image": "sell"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Demande combien ça coûte. Coûter, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cost",
+        "tr": "coûter",
+        "image": "cost"
+      },
+      "say_en": "Cost!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cost… Flashy, how much does it cost ?",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Cost",
+        "tr": "coûter",
+        "image": "cost"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pour toi, Wordy : un tee-shirt… contre trois HAMBURGERS ! C'est une affaire !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Market, sell, cost… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

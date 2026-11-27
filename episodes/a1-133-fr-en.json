@@ -1,0 +1,220 @@
+{
+  "title": "L'addition au café",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "shopping",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 133",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On fait une pause au café ! Un chocolat chaud, s'il vous plaît !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Qui paie l'addition ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Après, il faut payer. Payer, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pay",
+        "tr": "payer",
+        "image": "pay"
+      },
+      "say_en": "Pay!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pay… euh… c'est toi qui pay, Nesty ?",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Pay",
+        "tr": "payer",
+        "image": "pay"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Voici l'addition. L'addition, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bill",
+        "tr": "l’addition (f)",
+        "image": "bill"
+      },
+      "say_en": "Bill!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Bill… attends ! Il me reste des dollars de notre tour du monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Bill",
+        "tr": "l’addition (f)",
+        "image": "bill"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le dollar, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Dollar",
+        "tr": "le dollar",
+        "image": "dollar"
+      },
+      "say_en": "Dollar!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Dollar ! Un dollar américain ! Ça marche ici ? Non ? Oups !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Dollar",
+        "tr": "le dollar",
+        "image": "dollar"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pas de problème : je paie avec mes cinquante centimes ! Et je prends… un HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pay, bill, dollar… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "title": "Le nid à l'envers",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "describing",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 226",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Flashy a construit un nouveau nid… la tête en bas !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un nid à l'envers !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est l'opposé d'un nid normal ! Opposé, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Opposite",
+        "tr": "opposé",
+        "image": "opposite"
+      },
+      "say_en": "Opposite!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Opposite ! Le toit en bas, la porte en haut ! Tout est opposite !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Opposite",
+        "tr": "opposé",
+        "image": "opposite"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Comment c'est possible ? Possible, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Possible",
+        "tr": "possible",
+        "image": "possible"
+      },
+      "say_en": "Possible!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Possible ? Il dit que tout est possible avec du ketchup comme colle !",
+      "voice": {
+        "style": "confused"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Possible",
+        "tr": "possible",
+        "image": "possible"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tu es sûr que ça tient ? Sûr, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sure",
+        "tr": "sûr",
+        "image": "sure"
+      },
+      "say_en": "Sure!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sure ? Not sure… Attention, Flashy ! Il tombe !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Sure",
+        "tr": "sûr",
+        "image": "sure"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pas grave ! À l'envers, la chute… c'est une montée ! Aïe !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Opposite, Possible, Sure… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "WordNest · Images et exemples",
+  "format": "landscape",
+  "lang": "fr",
+  "badge": "WordNest",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Apprendre l'anglais avec des images ? Trop facile !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "L'anglais en images",
+      "screen": {
+        "video": "trailer/fr-flash.mp4"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Chaque mot a son image, un exemple et sa prononciation.",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Apple, la pomme ! I eat an apple every day !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et plus de neuf cents mots anglais, déjà rangés par thème.",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "900+ mots prêts à apprendre",
+      "screen": {
+        "video": "trailer/fr-decks.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Télécharge WordNest, c'est gratuit sur Google Play !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "L'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit sur Google Play"
+      }
+    }
+  ],
+  "logo": true
+}

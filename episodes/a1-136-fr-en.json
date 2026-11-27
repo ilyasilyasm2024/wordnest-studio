@@ -1,0 +1,217 @@
+{
+  "title": "Le premier jour d'école",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 136",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! C'est mon premier jour à l'école d'anglais ! J'ai un peu peur…",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy va à l'école !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ne t'inquiète pas ! L'école, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "School",
+        "tr": "l’école (f)",
+        "image": "school"
+      },
+      "say_en": "School!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "School ! Ma première school ! J'ai mon cartable tout neuf !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "School",
+        "tr": "l’école (f)",
+        "image": "school"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il te faut un stylo. Le stylo, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pen",
+        "tr": "le stylo",
+        "image": "pen"
+      },
+      "say_en": "Pen!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pen ! Un pen bleu… comme moi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Pen",
+        "tr": "le stylo",
+        "image": "pen"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et voici ton bureau. Le bureau, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Desk",
+        "tr": "le bureau",
+        "image": "desk"
+      },
+      "say_en": "Desk!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Desk ! Mon desk, au premier rang ! Je vais être le meilleur élève !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Desk",
+        "tr": "le bureau",
+        "image": "desk"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, je prends le bureau du fond… à côté de la cantine !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "School, Pen, Desk… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

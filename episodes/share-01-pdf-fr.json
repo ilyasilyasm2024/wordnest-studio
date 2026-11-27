@@ -1,0 +1,250 @@
+{
+  "title": "Un PDF pour Mamie",
+  "lang": "fr",
+  "badge": "WordNest · Partage",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "hotel",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Mamie veut apprendre l'anglais… mais elle n'a pas l'appli !",
+      "voice": {
+        "style": "sad"
+      },
+      "hook": "Partage tes mots en PDF !",
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Partage ton paquet en PDF ! Les mots, les images, tout !",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "17:05",
+      "app": {
+        "screen": "share",
+        "deck": "Voyage à Londres",
+        "tap": "pdf",
+        "tapAt": 1.3
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "C'est trop beau ! On dirait un vrai livre !",
+      "voice": {
+        "style": "excited"
+      },
+      "app": {
+        "screen": "pdf",
+        "deck": "Voyage à Londres",
+        "words": [
+          [
+            "passport",
+            "le passeport",
+            "passport"
+          ],
+          [
+            "ticket",
+            "le billet",
+            "ticket"
+          ],
+          [
+            "plane",
+            "l'avion",
+            "plane"
+          ],
+          [
+            "taxi",
+            "le taxi",
+            "taxi"
+          ],
+          [
+            "coffee",
+            "le café",
+            "coffee"
+          ],
+          [
+            "umbrella",
+            "le parapluie",
+            "umbrella"
+          ]
+        ],
+        "count": 6
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Envoyé à Mamie !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "chat",
+        "text": "Mamie",
+        "avatar": "👵",
+        "messages": [
+          {
+            "me": true,
+            "file": "Voyage à Londres.pdf",
+            "arrive": true
+          }
+        ],
+        "tapAt": 0.2
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mamie a répondu ! En ANGLAIS !",
+      "voice": {
+        "style": "shouting"
+      },
+      "scene": "night",
+      "transition": "wipe",
+      "clock": "21:30",
+      "app": {
+        "screen": "chat",
+        "text": "Mamie",
+        "avatar": "👵",
+        "messages": [
+          {
+            "me": true,
+            "file": "Voyage à Londres.pdf"
+          },
+          {
+            "from": "Mamie",
+            "text": "Hello ! Thank you ma chérie ! Je l'ai mis sur le frigo 😍",
+            "arrive": true
+          }
+        ],
+        "tapAt": 0.3
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "hearts",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et moi ? Tu peux m'imprimer un HAMBURGER ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "beat": 0.7
+    },
+    {
+      "speaker": "nesty",
+      "text": "Partager en PDF : tes mots et tes images, pour qui tu veux. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots en PDF, pour qui tu veux",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

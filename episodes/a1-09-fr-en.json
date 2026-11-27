@@ -1,0 +1,235 @@
+{
+  "title": "Chirpy dort comme un bébé",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 9",
+  "cast": [
+    "nesty",
+    "chirpy"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty, regarde Chirpy ! Il dort comme un bébé !",
+      "voice": {
+        "style": "excited"
+      },
+      "hook": "Chirpy dort comme un bébé !",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy",
+        "chirpy": "sleepy"
+      },
+      "pos": {
+        "wordy": "far-right"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un bébé, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Baby",
+        "tr": "le bébé",
+        "image": "baby"
+      },
+      "say_en": "Baby!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Mum… encore cinq minutes…",
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Baby",
+        "tr": "le bébé",
+        "image": "baby"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il rêve ! « Mum », c'est « maman », hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Mum",
+        "tr": "la maman",
+        "image": "mum"
+      },
+      "say_en": "Mum!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Dad… un câlin… zzz…",
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Mum",
+        "tr": "la maman",
+        "image": "mum"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et « dad », c'est « papa ».",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Dad",
+        "tr": "le papa",
+        "image": "dad"
+      },
+      "say_en": "Dad!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Trop mignon ! Mum, dad, baby… je retiens tout !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "fx": "hearts",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Dad",
+        "tr": "le papa",
+        "image": "dad"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Réveille-toi, baby ! C'est l'heure du HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "nesty": 150,
+        "chirpy": 390,
+        "flashy": 650,
+        "wordy": 930
+      },
+      "act": {
+        "flashy": "jump",
+        "chirpy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "chirpy": "shocked",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mum, dad, baby… tous les mots de la famille : dans WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ],
+  "pos": {
+    "nesty": 200,
+    "chirpy": 540
+  }
+}

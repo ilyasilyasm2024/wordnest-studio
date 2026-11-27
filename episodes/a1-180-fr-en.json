@@ -1,0 +1,217 @@
+{
+  "title": "La soirée cinéma",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "freetime",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 180",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce soir, c'est soirée cinéma en plein air !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Soirée cinéma !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "On regarde un film. Le film, en anglais britannique, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Film",
+        "tr": "le film",
+        "image": "film"
+      },
+      "say_en": "Film!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Film ! Avec du pop-corn ! Flashy, ne mange pas tout !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Film",
+        "tr": "le film",
+        "image": "film"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est l'histoire d'un pirate. L'histoire, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Story",
+        "tr": "l’histoire (f)",
+        "image": "story"
+      },
+      "say_en": "Story!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Story… un pirate cherche un trésor ! Comme Mamie et sa chasse au trésor !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Story",
+        "tr": "l’histoire (f)",
+        "image": "story"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et l'acteur est très célèbre. L'acteur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Actor",
+        "tr": "l’acteur (m)",
+        "image": "actor"
+      },
+      "say_en": "Actor!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Actor… il a un perroquet sur l'épaule ! Un oiseau acteur ! Moi aussi, je veux !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Actor",
+        "tr": "l’acteur (m)",
+        "image": "actor"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Le pop-corn ? Quel pop-corn ? Je n'ai rien vu… crunch, crunch…",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Film, Story, Actor… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

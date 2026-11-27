@@ -1,0 +1,217 @@
+{
+  "title": "Perdu au supermarché",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "shopping",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 129",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Ce magasin est immense ! Où sommes-nous ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Perdu au supermarché !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dans un supermarché ! Le supermarché, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Supermarket",
+        "tr": "le supermarché",
+        "image": "supermarket"
+      },
+      "say_en": "Supermarket!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Supermarket… c'est un labyrinthe ! Je suis perdu !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Supermarket",
+        "tr": "le supermarché",
+        "image": "supermarket"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il y a des milliers de produits. Le produit, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Product",
+        "tr": "le produit",
+        "image": "product"
+      },
+      "say_en": "Product!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Product… des products partout ! Des pâtes, du savon, des chaussettes !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Product",
+        "tr": "le produit",
+        "image": "product"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Regarde l'étiquette avec le prix. Le prix, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Price",
+        "tr": "le prix",
+        "image": "price"
+      },
+      "say_en": "Price!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Price… cent euros ?! Pour une boîte de chocolats ? Oh là là !",
+      "voice": {
+        "style": "fearful"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Price",
+        "tr": "le prix",
+        "image": "price"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Moi, je me suis perdu ici… il y a trois jours… mais il y a des lits au rayon maison… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Price",
+        "tr": "le prix",
+        "image": "price"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Supermarket, product, price… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

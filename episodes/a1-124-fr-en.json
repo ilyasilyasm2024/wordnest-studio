@@ -1,0 +1,218 @@
+{
+  "title": "La pluie sur le défilé",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 124",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le défilé est dans le parc… et il commence à pleuvoir !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Il pleut sur le défilé !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Vite, un parapluie ! Le parapluie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Umbrella",
+        "tr": "le parapluie",
+        "image": "umbrella"
+      },
+      "say_en": "Umbrella!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Umbrella ! On se cache tous sous l'umbrella !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Umbrella",
+        "tr": "le parapluie",
+        "image": "umbrella"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Après la pluie, il y a des couleurs dans le ciel. La couleur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Colour",
+        "tr": "la couleur",
+        "image": "colour"
+      },
+      "say_en": "Colour!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Colour ! Un arc-en-ciel ! Plein de colours !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Colour",
+        "tr": "la couleur",
+        "image": "colour"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "La première couleur, c'est le rouge. Rouge, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Red",
+        "tr": "rouge",
+        "image": "red"
+      },
+      "say_en": "Red!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Red ! Comme… le ketchup de Flashy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Red",
+        "tr": "rouge",
+        "image": "red"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Le ketchup, c'est ma couleur préférée ! Red, red, red !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Umbrella, colour, red… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

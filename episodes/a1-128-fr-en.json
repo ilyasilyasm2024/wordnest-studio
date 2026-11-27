@@ -1,0 +1,220 @@
+{
+  "title": "La tirelire de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "shopping",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 128",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Samedi, c'est l'anniversaire de Mamie ! Je dois lui acheter un cadeau !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Wordy casse sa tirelire !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors on va faire les courses. Les courses, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Shopping",
+        "tr": "les courses",
+        "image": "shopping"
+      },
+      "say_en": "Shopping!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Shopping ! J'adore le shopping ! Mais il faut de l'argent…",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Shopping",
+        "tr": "les courses",
+        "image": "shopping"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'argent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Money",
+        "tr": "l’argent (m)",
+        "image": "money"
+      },
+      "say_en": "Money!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Money ! Je casse ma tirelire ! Crac ! Trois pièces… et un bouton !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Money",
+        "tr": "l’argent (m)",
+        "image": "money"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ce n'est pas grave. On va dans un magasin. Le magasin, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Shop",
+        "tr": "le magasin",
+        "image": "shop"
+      },
+      "say_en": "Shop!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Shop ! Un petit shop avec plein de jolies choses ! Allons-y !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Shop",
+        "tr": "le magasin",
+        "image": "shop"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Un cadeau pour Mamie ? Facile : un HAMBURGER avec une bougie dessus !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Shopping, money, shop… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

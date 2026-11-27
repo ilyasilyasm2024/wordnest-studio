@@ -1,0 +1,228 @@
+{
+  "title": "Le club de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 16",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je crée un club : le club des oiseaux qui parlent anglais !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le club de Wordy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un groupe, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Group",
+        "tr": "le groupe",
+        "image": "group"
+      },
+      "say_en": "Group!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Group ! Notre group : toi, moi… et Chirpy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "chirpy": "sleepy"
+      },
+      "card": {
+        "en": "Group",
+        "tr": "le groupe",
+        "image": "group"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Chaque oiseau du club est un membre :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Member",
+        "tr": "le membre",
+        "image": "member"
+      },
+      "say_en": "Member!"
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Member… je suis member… bonne nuit, le club…",
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Member",
+        "tr": "le membre",
+        "image": "member"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et la vie, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Life",
+        "tr": "la vie",
+        "image": "life"
+      },
+      "say_en": "Life!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Life ! La life est belle avec des amis !",
+      "voice": {
+        "style": "joyful"
+      },
+      "fx": "confetti",
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Life",
+        "tr": "la vie",
+        "image": "life"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je veux être member ! Je paie… en HAMBURGERS !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "nesty": 150,
+        "chirpy": 390,
+        "flashy": 650,
+        "wordy": 930
+      },
+      "act": {
+        "flashy": "jump",
+        "chirpy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh",
+        "chirpy": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Group, member, life… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

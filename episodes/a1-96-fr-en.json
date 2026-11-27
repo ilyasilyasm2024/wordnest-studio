@@ -1,0 +1,216 @@
+{
+  "title": "Au musée",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "city",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 96",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! L'indice nous envoie au musée !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Silence au musée !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le musée, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Museum",
+        "tr": "le musée",
+        "image": "museum"
+      },
+      "say_en": "Museum!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Museum ! Avec des dinosaures ! Rooaar !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Museum",
+        "tr": "le musée",
+        "image": "museum"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ensuite, la bibliothèque. La bibliothèque, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Library",
+        "tr": "la bibliothèque",
+        "image": "library"
+      },
+      "say_en": "Library!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Library… pas librairie ! Les livres sont gratuits, à la library !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Library",
+        "tr": "la bibliothèque",
+        "image": "library"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le livre dit : va dehors ! Dehors, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Outside",
+        "tr": "dehors",
+        "image": "outside"
+      },
+      "say_en": "Outside!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Il est outside ! Le prochain indice est dehors !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Outside",
+        "tr": "dehors",
+        "image": "outside"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "La bibliothèque… c'est calme… c'est parfait pour dormir… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Outside",
+        "tr": "dehors",
+        "image": "outside"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Museum, library, outside… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

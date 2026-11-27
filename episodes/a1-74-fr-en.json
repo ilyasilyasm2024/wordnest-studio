@@ -1,0 +1,209 @@
+{
+  "title": "Les boissons des grands",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "food",
+  "part": 3,
+  "badge": "Anglais A1 · Épisode 74",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "hotel",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! J'ai très soif ! Le serveur a une liste de boissons !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "C'est pour les grands !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Avoir soif, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Thirsty",
+        "tr": "assoiffé",
+        "image": "thirsty"
+      },
+      "say_en": "Thirsty!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thirsty ! Je suis très thirsty !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Thirsty",
+        "tr": "assoiffé",
+        "image": "thirsty"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Sur la liste, il y a la bière. La bière, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Beer",
+        "tr": "la bière",
+        "image": "beer"
+      },
+      "say_en": "Beer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Beer… c'est pour les grands ! Pas pour les petits oiseaux !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Beer",
+        "tr": "la bière",
+        "image": "beer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le vin, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Wine",
+        "tr": "le vin",
+        "image": "wine"
+      },
+      "say_en": "Wine!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wine… aussi pour les grands ! Moi, je prends un jus d'orange !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Wine",
+        "tr": "le vin",
+        "image": "wine"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pour moi, un milkshake ! Ça va très bien… avec un HAM… avec rien ! Avec rien !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Thirsty, beer, wine… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

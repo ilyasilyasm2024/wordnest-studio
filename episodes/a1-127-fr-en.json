@@ -1,0 +1,221 @@
+{
+  "title": "Le grand défilé",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "clothes",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 127",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! C'est l'heure ! Le grand défilé commence ! Musique !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "C'est le grand défilé !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Chirpy ouvre le défilé en pyjama gris. Gris, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Grey",
+        "tr": "gris",
+        "image": "grey"
+      },
+      "say_en": "Grey!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Grey ! Il défile… en dormant ! Bravo, Chirpy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Grey",
+        "tr": "gris",
+        "image": "grey"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Moi, je porte une robe rose. Rose, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pink",
+        "tr": "rose",
+        "image": "pink"
+      },
+      "say_en": "Pink!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pink ! Tu es la reine du défilé, Nesty !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Pink",
+        "tr": "rose",
+        "image": "pink"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et toi, ton nœud papillon est violet. Violet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Purple",
+        "tr": "violet",
+        "image": "purple"
+      },
+      "say_en": "Purple!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Purple ! Le final ! Je salue le public ! Merci, merci !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Purple",
+        "tr": "violet",
+        "image": "purple"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et voici le dernier mannequin : moi, le HAMBURGER géant !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Grey, pink, purple… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

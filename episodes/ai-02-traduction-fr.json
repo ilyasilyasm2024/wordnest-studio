@@ -1,0 +1,181 @@
+{
+  "title": "Cucumber ?!",
+  "lang": "fr",
+  "badge": "WordNest · IA",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "scene": "city",
+  "holds": "wordy",
+  "pos": {
+    "nesty": "far-left",
+    "wordy": "far-right"
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Au menu : cucumber salad… C'est quoi, cucumber ?!",
+      "voice": {
+        "style": "confused"
+      },
+      "hook": "Un mot inconnu ? L'IA le traduit !",
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Ajoute-le dans WordNest !",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Je tape… cucumber…",
+      "voice": {
+        "style": "happy"
+      },
+      "clock": "12:30",
+      "app": {
+        "screen": "card",
+        "text": "cucumber",
+        "typing": true
+      },
+      "moods": {
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Suggérer la traduction… LE CONCOMBRE ?!",
+      "voice": {
+        "style": "shouting"
+      },
+      "app": {
+        "screen": "card",
+        "text": "cucumber",
+        "tap": "translation",
+        "tapAt": 0.4,
+        "suggestion": {
+          "title": "le concombre",
+          "example": "I like to eat a cucumber. — J'aime manger un concombre."
+        }
+      },
+      "camera": "punch",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une salade de concombre… beurk !",
+      "voice": {
+        "style": "disgusted"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "react": {
+        "wordy": "🥒"
+      },
+      "beat": 0.5
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hihi ! Un clic sur Utiliser, et la carte est prête !",
+      "voice": {
+        "style": "joyful"
+      },
+      "app": {
+        "screen": "card",
+        "text": "cucumber",
+        "tap": "use",
+        "tapAt": 0.5,
+        "suggestion": {
+          "title": "le concombre",
+          "example": "I like to eat a cucumber. — J'aime manger un concombre."
+        },
+        "used": true,
+        "translation": "le concombre",
+        "example": "I like to eat a cucumber."
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cucumber, le concombre. Je le retiens… mais je le mange pas !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'IA de WordNest traduit tes mots, avec des exemples. Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Un mot inconnu ? L'IA le traduit",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

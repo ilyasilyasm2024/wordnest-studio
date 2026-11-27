@@ -1,0 +1,213 @@
+{
+  "title": "Le sujet de l'exposé",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "school",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 150",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Je ne sais plus de quoi parle mon exposé !",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Quel est le sujet ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut un sujet clair. Le sujet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Topic",
+        "tr": "le sujet"
+      },
+      "say_en": "Topic!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Topic… mon topic, c'est les oiseaux ! Tous les oiseaux !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Topic",
+        "tr": "le sujet"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est pour quelle matière ? La matière, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Subject",
+        "tr": "la matière"
+      },
+      "say_en": "Subject!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Subject… le cours d'anglais ! Et un peu de sciences !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Subject",
+        "tr": "la matière"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Choisis une seule idée. L'idée, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Idea",
+        "tr": "l’idée (f)",
+        "image": "idea"
+      },
+      "say_en": "Idea!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Idea ! J'ai une idée ! Pourquoi les oiseaux chantent le matin !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Idea",
+        "tr": "l’idée (f)",
+        "image": "idea"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi aussi, j'ai une idée ! Pourquoi les HAMBURGERS sont ronds !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Topic, Subject, Idea… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

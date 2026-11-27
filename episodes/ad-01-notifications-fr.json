@@ -1,0 +1,138 @@
+{
+  "title": "WordNest · Notifications de mots",
+  "format": "landscape",
+  "lang": "fr",
+  "badge": "WordNest",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mon téléphone me parle anglais !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Tes mots viennent à toi",
+      "screen": {
+        "video": "trailer/fr-headsup-hold.mp4"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est WordNest : un mot arrive toute la journée, même hors ligne !",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Même téléphone verrouillé",
+      "screen": {
+        "image": "trailer/fr-lock.png"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Name, le nom… Nice, sympa… Je n'oublie plus RIEN !",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Tu n'oublies plus rien",
+      "screen": {
+        "image": "trailer/fr-shade-words.png"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "fx": "sparkles",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Toutes les deux minutes, trente minutes, une heure, deux heures… c'est toi qui choisis !",
+      "voice": {
+        "style": "happy"
+      },
+      "title": "Tu choisis le rythme",
+      "screen": {
+        "video": "trailer/fr-notif-choices.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Télécharge WordNest, c'est gratuit sur Google Play !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots, toute la journée",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit sur Google Play"
+      }
+    }
+  ],
+  "logo": true
+}

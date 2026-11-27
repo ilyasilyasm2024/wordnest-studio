@@ -1,0 +1,214 @@
+{
+  "title": "Les bouchons",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 85",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On est dans la voiture, et ça n'avance pas !",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Ça n'avance pas !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est la circulation. La circulation, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Traffic",
+        "tr": "la circulation",
+        "image": "traffic"
+      },
+      "say_en": "Traffic!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Traffic… beaucoup trop de traffic !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Traffic",
+        "tr": "la circulation",
+        "image": "traffic"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le conducteur est patient. Le conducteur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Driver",
+        "tr": "le conducteur",
+        "image": "driver"
+      },
+      "say_en": "Driver!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Le driver chante pour passer le temps ! La la la !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Driver",
+        "tr": "le conducteur",
+        "image": "driver"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Conduire, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Drive",
+        "tr": "conduire",
+        "image": "drive"
+      },
+      "say_en": "Drive!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Drive… Moi, je ne drive pas, je vole ! Je sors par la fenêtre !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Drive",
+        "tr": "conduire",
+        "image": "drive"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Les bouchons… c'est parfait… pour faire la sieste… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Drive",
+        "tr": "conduire",
+        "image": "drive"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Traffic, driver, drive… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "title": "WordNest، الإعلان",
+  "format": "landscape",
+  "lang": "ar",
+  "badge": "WordNest",
+  "logo": true,
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "ar-SA-HamedNeural",
+      "rate": "+18%",
+      "prosodyPitch": "+12%"
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "ar-SA-ZariyahNeural",
+      "rate": "+18%",
+      "prosodyPitch": "+15%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "نستي، أريد أن أتكلم الإنجليزية، لكنها صعبة جدًا!",
+      "title": "تعلّم الإنجليزية",
+      "moods": {
+        "wordy": "sad",
+        "nesty": "neutral"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "سهلة! مع WordNest نتعلّم ونحن نستمتع!",
+      "title": "تعلّم الإنجليزية مع WordNest",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      },
+      "wave": "nesty"
+    },
+    {
+      "speaker": "nesty",
+      "text": "انظري! لكل كلمة بطاقتها، مع صورة جميلة.",
+      "title": "بطاقات بالصور",
+      "screen": {
+        "video": "store-ar/flash.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "سهل: Clothes يعني ملابس! وجدتها وحدي!",
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "والآن اختبار صغير. Apartment، ماذا تعني؟",
+      "title": "اختبر نفسك",
+      "screen": {
+        "video": "store-ar/qcm.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "شقة! سهل جدًا!",
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "والآن اكتبي الكلمة بالإنجليزية.",
+      "title": "اكتب الكلمات",
+      "screen": {
+        "video": "store-ar/write.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "سهل، أكتب animal! والإجابة صحيحة!",
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "ولعبة الأزواج: صِلي كل كلمة بترجمتها.",
+      "title": "طابق الأزواج",
+      "screen": {
+        "video": "store-ar/match.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tomato يعني طماطم! Apple يعني تفاحة! أنا سريعة جدًا!",
+      "moods": {
+        "wordy": "laugh"
+      },
+      "act": {
+        "wordy": "spin"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "لكن يا نستي، كيف نقول خيار بالإنجليزية؟",
+      "title": "الذكاء الاصطناعي يترجم لك",
+      "screen": {
+        "video": "store-ar/ai.mp4"
+      },
+      "moods": {
+        "wordy": "neutral",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "اكتبي الكلمة، والذكاء الاصطناعي يعطيكِ الترجمة والأمثلة!",
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cucumber! صوتها مضحك جدًا!",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "والأفضل: الكلمات تأتي إليكِ، حتى خارج التطبيق!",
+      "title": "كلمة تصلك وحدها",
+      "screen": {
+        "video": "store-ar/notif.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "انظر! Onion يعني بصلة! على شاشتي الرئيسية!",
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "طوال اليوم، كل ثلاثين دقيقة، أو كل ساعة. كما تريدين!",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "وترين تقدّمك كل يوم.",
+      "title": "تابع تقدّمك",
+      "screen": {
+        "video": "store-ar/stats.mp4"
+      },
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "سبعة وثمانون بالمئة! أنا بطلة!",
+      "moods": {
+        "wordy": "happy"
+      },
+      "act": {
+        "wordy": "jump"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "حمّل WordNest مجانًا من Google Play!",
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "تعلّم الإنجليزية بالصور",
+        "badge": "gp-badge-ar.png",
+        "cta": "مجانًا على Google Play"
+      }
+    }
+  ]
+}

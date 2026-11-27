@@ -1,0 +1,222 @@
+{
+  "title": "Le bus de Big Ben",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 37",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Le bus pour Big Ben arrive quand ? Je suis prêt !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Le bus arrive quand ?!"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dans une heure. Une heure, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hour",
+        "tr": "l’heure (f)",
+        "image": "hour"
+      },
+      "say_en": "Hour!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une hour ?! C'est beaucoup trop long !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Hour",
+        "tr": "l’heure (f)",
+        "image": "hour"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pardon, je me trompe : dans une minute ! Minute, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Minute",
+        "tr": "la minute",
+        "image": "minute"
+      },
+      "say_en": "Minute!",
+      "moods": {
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une minute… c'est presque pareil en français ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Minute",
+        "tr": "la minute",
+        "image": "minute"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Attends un moment… Un moment, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Moment",
+        "tr": "le moment",
+        "image": "moment"
+      },
+      "say_en": "Moment!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Moment… écoute ! J'entends le bus ! Il arrive !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Moment",
+        "tr": "le moment",
+        "image": "moment"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Attendez-moi ! J'achetais un HAMBURGER… Oh non, le bus est parti !",
+      "voice": {
+        "style": "fearful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "shocked",
+        "nesty": "shocked",
+        "wordy": "sad"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Hour, minute, moment… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

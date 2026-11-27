@@ -1,0 +1,214 @@
+{
+  "title": "La fin de la semaine",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "time",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 49",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "classroom",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Et la fin de la semaine ? Je continue le planning !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Vivement vendredi !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Jeudi, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Thursday",
+        "tr": "jeudi (m)",
+        "image": "thursday"
+      },
+      "say_en": "Thursday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thursday : la piscine ! Je nage comme un canard !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Thursday",
+        "tr": "jeudi (m)",
+        "image": "thursday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Vendredi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Friday",
+        "tr": "vendredi (m)",
+        "image": "friday"
+      },
+      "say_en": "Friday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Friday ! Le jour préféré de tout le monde ! Hihi !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Friday",
+        "tr": "vendredi (m)",
+        "image": "friday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et samedi, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Saturday",
+        "tr": "samedi (m)",
+        "image": "saturday"
+      },
+      "say_en": "Saturday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Saturday : on dort jusqu'à midi… comme Chirpy !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Saturday",
+        "tr": "samedi (m)",
+        "image": "saturday"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Samedi… dimanche… lundi… Pour moi, tous les jours, c'est samedi…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Saturday",
+        "tr": "samedi (m)",
+        "image": "saturday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Thursday, Friday, Saturday… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

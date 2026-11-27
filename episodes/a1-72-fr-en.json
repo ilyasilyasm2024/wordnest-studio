@@ -1,0 +1,212 @@
+{
+  "title": "Le pique-nique",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "food",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 72",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On prépare le pique-nique ! Qu'est-ce qu'on prend à boire ?",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "On prépare le pique-nique !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Une boisson, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Drink",
+        "tr": "la boisson",
+        "image": "drink"
+      },
+      "say_en": "Drink!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Drink ! Un drink pour chacun !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Drink",
+        "tr": "la boisson",
+        "image": "drink"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On prend une bouteille. Une bouteille, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bottle",
+        "tr": "la bouteille",
+        "image": "bottle"
+      },
+      "say_en": "Bottle!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Une bottle d'eau ! Elle est lourde !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Bottle",
+        "tr": "la bouteille",
+        "image": "bottle"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et un verre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Glass",
+        "tr": "le verre",
+        "image": "glass"
+      },
+      "say_en": "Glass!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Glass… attention, ça se casse ! Je le tiens bien !",
+      "voice": {
+        "style": "fearful"
+      },
+      "moods": {
+        "wordy": "think",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Glass",
+        "tr": "le verre",
+        "image": "glass"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Moi, j'ai pris une bouteille, un verre… et une boîte… VIDE ! Pas de HAMBURGER dedans ! Promis !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh",
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Drink, bottle, glass… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

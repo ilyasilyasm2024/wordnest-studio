@@ -1,0 +1,292 @@
+{
+  "title": "WordNest, l'explication",
+  "format": "landscape",
+  "lang": "fr",
+  "badge": "WordNest",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "pos": {
+    "nesty": 260,
+    "wordy": 700
+  },
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Nesty ! Mon téléphone me parle anglais !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Tes mots viennent à toi",
+      "screen": {
+        "video": "trailer/fr-headsup-hold.mp4"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est WordNest ! Toute la journée, un mot arrive sur ton téléphone.",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Même sur l'écran verrouillé ?! « Name… le nom » !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Même téléphone verrouillé",
+      "screen": {
+        "image": "trailer/fr-lock.png"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Toutes les deux minutes, trente minutes, une heure, deux heures… c'est toi qui choisis !",
+      "voice": {
+        "style": "happy"
+      },
+      "title": "Tu choisis le rythme",
+      "screen": {
+        "video": "trailer/fr-notif-choices.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "think"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Name, le nom… Nice, sympa… Je n'oublie plus RIEN !",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "Tu n'oublies plus rien",
+      "screen": {
+        "image": "trailer/fr-shade-words.png"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "fx": "sparkles",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Et une notif HAMBURGER, c'est possible ?!",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "exit": {
+        "flashy": "fly"
+      },
+      "pos": {
+        "nesty": 200,
+        "flashy": 500,
+        "wordy": 800
+      },
+      "notif": {
+        "title": "Hamburger",
+        "text": "Hamburger 🍔"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 0.6
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et dans l'appli, c'est encore mieux !",
+      "voice": {
+        "style": "joyful"
+      },
+      "pos": {
+        "nesty": 260,
+        "wordy": 700
+      },
+      "title": "Et dans l'appli…",
+      "screen": {
+        "video": "trailer/fr-decks.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Regarde ! Des cartes avec des images, des exemples et la prononciation !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Images et exemples",
+      "screen": {
+        "video": "trailer/fr-flash.mp4"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et cinq façons de t'entraîner : cartes, QCM, écriture, écoute et paires !",
+      "voice": {
+        "style": "joyful"
+      },
+      "title": "5 façons de s'entraîner",
+      "screen": {
+        "video": "trailer/fr-choice.mp4"
+      },
+      "point": "nesty",
+      "moods": {
+        "nesty": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "WordNest te dit quoi réviser aujourd'hui, et t'aide avec tes mots difficiles.",
+      "voice": {
+        "style": "happy"
+      },
+      "title": "Quoi réviser, et quand",
+      "screen": {
+        "video": "trailer/fr-review.mp4"
+      },
+      "moods": {
+        "nesty": "happy",
+        "wordy": "neutral"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Et ma série : un jour ! Record du monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "title": "Ta série du jour 🔥",
+      "screen": {
+        "video": "trailer/fr-stats.mp4"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "neutral"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy… c'est ton premier jour.",
+      "voice": {
+        "style": "disgusted"
+      },
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "shocked"
+      },
+      "sfxCue": "dun"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Pas devant tout le monde !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Télécharge WordNest gratuitement sur Google Play !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Tes mots, toute la journée",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit sur Google Play"
+      }
+    }
+  ]
+}

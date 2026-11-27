@@ -1,0 +1,214 @@
+{
+  "title": "Le vieux téléphone de Mamie",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "tech",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 198",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Mamie a aussi un très vieux téléphone, avec une roue !",
+      "voice": {
+        "style": "confused"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un ordinateur pour Mamie !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est un vieux téléphone fixe. Le téléphone, c'est aussi :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Telephone",
+        "tr": "le téléphone",
+        "image": "telephone"
+      },
+      "say_en": "Telephone!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Telephone ! Le mot long pour phone ! Comme Mamie : à l'ancienne !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Telephone",
+        "tr": "le téléphone",
+        "image": "telephone"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On lui offre un ordinateur ? L'ordinateur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Computer",
+        "tr": "l’ordinateur (m)",
+        "image": "computer"
+      },
+      "say_en": "Computer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Computer ! Mamie touche l'écran avec son bec… ça ne marche pas !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Computer",
+        "tr": "l’ordinateur (m)",
+        "image": "computer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il faut aussi internet. Internet, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Internet",
+        "tr": "l’internet (m)",
+        "image": "internet"
+      },
+      "say_en": "Internet!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Internet ! Bienvenue sur internet, Mamie ! Le monde entier est là !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Internet",
+        "tr": "l’internet (m)",
+        "image": "internet"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Internet… c'est là qu'on trouve… des vidéos de chats qui dorment… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Internet",
+        "tr": "l’internet (m)",
+        "image": "internet"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Telephone, Computer, Internet… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

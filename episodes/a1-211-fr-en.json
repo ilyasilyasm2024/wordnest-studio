@@ -1,0 +1,215 @@
+{
+  "title": "Le nouvel oreiller",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "feelings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 211",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On achète un nouvel oreiller à Chirpy !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un nouvel oreiller ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il aime bien celui-ci ? Aimer bien, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Like",
+        "tr": "aimer bien",
+        "image": "like"
+      },
+      "say_en": "Like!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Like ? Chirpy, do you like it ? Non… il ne like pas…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Like",
+        "tr": "aimer bien",
+        "image": "like"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il préfère le bleu avec des étoiles. Préférer, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Prefer",
+        "tr": "préférer"
+      },
+      "say_en": "Prefer!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Prefer… il prefer son vieil oreiller… Je comprends…",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Prefer",
+        "tr": "préférer"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'était son oreiller préféré. Préféré, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Favourite",
+        "tr": "préféré",
+        "image": "favourite"
+      },
+      "say_en": "Favourite!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Favourite… attends ! Bleu avec des étoiles ? Je l'ai vu ! Dans la machine à hamburgers !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "shocked"
+      },
+      "card": {
+        "en": "Favourite",
+        "tr": "préféré",
+        "image": "favourite"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Euh… Ah oui… Je l'ai pris pour faire… un HAMBURGER moelleux… Oups !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Like, Prefer, Favourite… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

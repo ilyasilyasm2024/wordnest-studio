@@ -1,0 +1,223 @@
+{
+  "title": "L'anniversaire de Wordy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 17",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! C'est mon anniversaire aujourd'hui !",
+      "voice": {
+        "style": "excited"
+      },
+      "fx": "confetti",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "L'anniversaire de Wordy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Joyeux anniversaire ! L'anniversaire, c'est :",
+      "voice": {
+        "style": "joyful"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Birthday",
+        "tr": "l’anniversaire (m)",
+        "image": "birthday"
+      },
+      "say_en": "Birthday!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Birthday ! Et j'ai… euh… quel âge, déjà ?",
+      "voice": {
+        "style": "confused"
+      },
+      "act": {
+        "wordy": "tilt"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Birthday",
+        "tr": "l’anniversaire (m)",
+        "image": "birthday"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "L'âge, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Age",
+        "tr": "l’âge (m)",
+        "image": "age"
+      },
+      "say_en": "Age!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mon age ? Secret ! Mais je suis très, très jeune !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Age",
+        "tr": "l’âge (m)",
+        "image": "age"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Jeune, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Young",
+        "tr": "jeune",
+        "image": "young"
+      },
+      "say_en": "Young!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Young ! Young et super belle !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "dance"
+      },
+      "fx": "stars",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Young",
+        "tr": "jeune",
+        "image": "young"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Surprise ! Un gâteau d'anniversaire… en forme de HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "happy"
+      },
+      "fx": "confetti"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Birthday, age, young… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

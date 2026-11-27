@@ -1,0 +1,211 @@
+{
+  "title": "Les dents de Flashy",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "body",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 114",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Flashy est jaloux ! Il veut une bouche comme les humains !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Flashy veut des dents !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La bouche, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Mouth",
+        "tr": "la bouche",
+        "image": "mouth"
+      },
+      "say_en": "Mouth!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mouth… nous, on a un bec, pas une mouth !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Mouth",
+        "tr": "la bouche",
+        "image": "mouth"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il veut surtout des dents. Une dent, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Tooth",
+        "tr": "la dent",
+        "image": "tooth"
+      },
+      "say_en": "Tooth!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tooth ! Une tooth pour croquer ! Mais les oiseaux n'ont pas de dents !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Tooth",
+        "tr": "la dent",
+        "image": "tooth"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et des cheveux ! Les cheveux, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hair",
+        "tr": "les cheveux",
+        "image": "hair"
+      },
+      "say_en": "Hair!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hair ? On a des plumes, Flashy ! C'est mieux que des hair !",
+      "voice": {
+        "style": "joyful"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Hair",
+        "tr": "les cheveux",
+        "image": "hair"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Avec des dents, je pourrais croquer… des HAMBURGERS géants ! Et avec des cheveux… je serais beau !",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Mouth, tooth, hair… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

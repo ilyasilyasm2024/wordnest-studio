@@ -1,0 +1,220 @@
+{
+  "title": "La première nuit",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "home",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 107",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! C'est ma première nuit dans ma chambre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Première nuit !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "La chambre, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Bedroom",
+        "tr": "la chambre",
+        "image": "bedroom"
+      },
+      "say_en": "Bedroom!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Bedroom… bed, le lit, et room, la pièce ! La pièce du lit !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "think"
+      },
+      "card": {
+        "en": "Bedroom",
+        "tr": "la chambre",
+        "image": "bedroom"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Dormir, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Sleep",
+        "tr": "dormir",
+        "image": "sleep"
+      },
+      "say_en": "Sleep!",
+      "moods": {
+        "nesty": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Sleep… mais je n'arrive pas à sleep ! Trop excité !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Sleep",
+        "tr": "dormir",
+        "image": "sleep"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Demain, tu dois te réveiller tôt. Se réveiller, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Wake",
+        "tr": "se réveiller",
+        "image": "wake"
+      },
+      "say_en": "Wake!",
+      "moods": {
+        "nesty": "sleepy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wake… wake up ! Je me réveille… à midi ! Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Wake",
+        "tr": "se réveiller",
+        "image": "wake"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Dormir… se réveiller… dormir encore… C'est mon métier… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Wake",
+        "tr": "se réveiller",
+        "image": "wake"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Bedroom, sleep, wake… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

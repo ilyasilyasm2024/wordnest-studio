@@ -1,0 +1,221 @@
+{
+  "title": "Tout le monde est heureux",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "feelings",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 213",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy dort de nouveau ! On fait une petite fête pour lui !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "La fête de Chirpy !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est génial ! Génial, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Great",
+        "tr": "génial",
+        "image": "great"
+      },
+      "say_en": "Great!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Great ! A great day ! Une journée great !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Great",
+        "tr": "génial",
+        "image": "great"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Tout le monde est fantastique. Fantastique, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Fantastic",
+        "tr": "fantastique",
+        "image": "fantastic"
+      },
+      "say_en": "Fantastic!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Fantastic ! Une équipe fantastic ! Même Flashy !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Fantastic",
+        "tr": "fantastique",
+        "image": "fantastic"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et Chirpy porte des lunettes de soleil. Cool, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cool",
+        "tr": "cool",
+        "image": "cool"
+      },
+      "say_en": "Cool!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cool ! Chirpy est trop cool ! Il dort… avec style !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Cool",
+        "tr": "cool",
+        "image": "cool"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Pour fêter ça : des HAMBURGERS pour tout le monde ! Sauf pour l'oreiller !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Great, Fantastic, Cool… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

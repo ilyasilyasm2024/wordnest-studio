@@ -1,0 +1,202 @@
+{
+  "title": "Toolkit demo (not for publishing)",
+  "badge": "Studio-Test",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "sky",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "de-DE-ConradNeural",
+      "rate": "+8%",
+      "style": "cheerful",
+      "prosodyPitch": "+12%"
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "de-DE-GiselaNeural",
+      "rate": "+10%",
+      "prosodyPitch": "+5%"
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "de-DE-KillianNeural",
+      "rate": "+20%",
+      "prosodyPitch": "+35%"
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "nesty",
+      "text": "Hallo! Wo ist denn Wordy?",
+      "hook": "Toolkit-Demo",
+      "act": {
+        "nesty": "tilt"
+      },
+      "react": {
+        "nesty": "❓"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ich bin da! Ich bin da!",
+      "enter": {
+        "wordy": "fly"
+      },
+      "sfx": [
+        "whoosh",
+        "flap"
+      ],
+      "moods": {
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wir fliegen nach London!",
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "fx": "confetti",
+      "sfx": "boing",
+      "voice": {
+        "rate": "+22%",
+        "prosodyPitch": "+15%"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Na gut. Zum Flughafen!",
+      "scene": "airport",
+      "transition": "wipe",
+      "sfx": "whoosh",
+      "act": {
+        "nesty": "nod"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Oh nein… ich habe Angst vorm Fliegen!",
+      "camera": "zoom",
+      "act": {
+        "wordy": "shiver"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "react": {
+        "wordy": "💦"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wordy. Du bist ein Vogel.",
+      "camera": "punch",
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "shocked"
+      },
+      "at": "Vogel",
+      "sfxCue": "dun",
+      "react": {
+        "wordy": "❗"
+      },
+      "focus": "wordy"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Ach ja! Ich kann ja fliegen! Juhu!",
+      "scene": "city",
+      "transition": "iris",
+      "act": {
+        "wordy": "spin"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "fx": "stars",
+      "sfx": "ding"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Hamburger!",
+      "enter": {
+        "flashy": "drop"
+      },
+      "sfx": "boing",
+      "moods": {
+        "flashy": "happy",
+        "nesty": "sad"
+      },
+      "act": {
+        "nesty": "faint"
+      },
+      "interrupt": "fliegen"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Tanzen wir!",
+      "scene": "night",
+      "transition": "fade",
+      "act": {
+        "wordy": "dance",
+        "flashy": "dance"
+      },
+      "moods": {
+        "wordy": "happy",
+        "flashy": "laugh",
+        "nesty": "sleepy"
+      },
+      "fx": "sparkles"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Tschüss!",
+      "exit": {
+        "flashy": "fly"
+      },
+      "sfxEnd": "whoosh",
+      "moods": {
+        "flashy": "happy"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "… Endlich Ruhe.",
+      "scene": "park",
+      "transition": "flash",
+      "pos": {
+        "nesty": "center",
+        "wordy": "far-right"
+      },
+      "camera": "shake",
+      "moods": {
+        "nesty": "happy"
+      },
+      "react": {
+        "nesty": "😌"
+      },
+      "pause": 0.6
+    },
+    {
+      "speaker": "nesty",
+      "text": "Das war der Test.",
+      "end": true,
+      "endText": {
+        "line": "Studio-Test",
+        "pill": "WordNest",
+        "cta": "nicht veröffentlichen"
+      }
+    }
+  ]
+}

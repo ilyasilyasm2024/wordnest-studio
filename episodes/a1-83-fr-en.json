@@ -1,0 +1,211 @@
+{
+  "title": "Le train",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 83",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "city",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Ça y est, Nesty, on est arrivés ! Maintenant, on prend le train !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Tout le monde dans le train !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Arriver, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Arrive",
+        "tr": "arriver",
+        "image": "arrive"
+      },
+      "say_en": "Arrive!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "On arrive ! Le premier pays du tour du monde !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Arrive",
+        "tr": "arriver",
+        "image": "arrive"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On va à la gare. La gare, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Station",
+        "tr": "la gare",
+        "image": "station"
+      },
+      "say_en": "Station!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "La station ! Il y a plein de monde !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Station",
+        "tr": "la gare",
+        "image": "station"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et le train, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Train",
+        "tr": "le train",
+        "image": "train"
+      },
+      "say_en": "Train!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Train ! Comme en français ! Tchou tchou !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Train",
+        "tr": "le train",
+        "image": "train"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Le train, c'est super ! Il y a un wagon-restaurant… avec des HAMBURGERS ?",
+      "voice": {
+        "style": "joyful"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Arrive, station, train… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

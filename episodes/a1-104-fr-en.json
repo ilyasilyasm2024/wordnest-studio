@@ -1,0 +1,217 @@
+{
+  "title": "Le petit appartement",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "home",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 104",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Deuxième visite : un petit appartement en ville !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un appartement ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Un appartement, en anglais britannique, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Flat",
+        "tr": "l’appartement (m)",
+        "image": "flat"
+      },
+      "say_en": "Flat!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Flat ! Ça veut dire plat, aussi ! Mon appartement est plat ? Hihi !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Flat",
+        "tr": "l’appartement (m)",
+        "image": "flat"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il a une jolie fenêtre. La fenêtre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Window",
+        "tr": "la fenêtre",
+        "image": "window"
+      },
+      "say_en": "Window!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Window ! Avec une vue sur le parc ! J'adore !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "hop"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Window",
+        "tr": "la fenêtre",
+        "image": "window"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et les murs sont blancs. Un mur, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Wall",
+        "tr": "le mur",
+        "image": "wall"
+      },
+      "say_en": "Wall!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wall… je vais mettre mes photos du tour du monde sur le wall !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Wall",
+        "tr": "le mur",
+        "image": "wall"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Sur le mur, je mets un poster… de HAMBURGER ! Pour la déco !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Flat, window, wall… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

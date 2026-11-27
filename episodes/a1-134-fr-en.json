@@ -1,0 +1,214 @@
+{
+  "title": "Un cadeau pas cher",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "shopping",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 134",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "night",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Il me reste aussi une pièce de Londres !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un cadeau pas cher !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "C'est une livre anglaise. La livre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Pound",
+        "tr": "la livre",
+        "image": "pound"
+      },
+      "say_en": "Pound!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Pound ! Une pound ! On l'échange contre des euros !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Pound",
+        "tr": "la livre",
+        "image": "pound"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Attention, ne dépense pas tout ! Dépenser, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Spend",
+        "tr": "dépenser",
+        "image": "spend"
+      },
+      "say_en": "Spend!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Spend… trop tard ! J'ai tout spend en bonbons ! Oups !",
+      "voice": {
+        "style": "embarrassed"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "shocked",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Spend",
+        "tr": "dépenser",
+        "image": "spend"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Alors il faut un cadeau pas cher. Bon marché, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Cheap",
+        "tr": "bon marché",
+        "image": "cheap"
+      },
+      "say_en": "Cheap!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Cheap… un cadeau cheap pour Mamie ? Elle mérite le meilleur !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Cheap",
+        "tr": "bon marché",
+        "image": "cheap"
+      }
+    },
+    {
+      "speaker": "chirpy",
+      "text": "Le meilleur cadeau… c'est une sieste… et ça ne coûte rien… zzz…",
+      "enter": {
+        "chirpy": "pop"
+      },
+      "pos": {
+        "chirpy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "exit": {
+        "chirpy": "slide"
+      },
+      "moods": {
+        "chirpy": "sleepy",
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Cheap",
+        "tr": "bon marché",
+        "image": "cheap"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Pound, spend, cheap… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

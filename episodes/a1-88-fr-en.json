@@ -1,0 +1,215 @@
+{
+  "title": "Le tour du monde",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "travel",
+  "part": 2,
+  "badge": "Anglais A1 · Épisode 88",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "sky",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! On a fait tout le tour ! On a vu le monde entier !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Combien de kilomètres ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le monde, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "World",
+        "tr": "le monde",
+        "image": "world"
+      },
+      "say_en": "World!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "World ! Le world est grand !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "World",
+        "tr": "le monde",
+        "image": "world"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Quarante mille kilomètres ! Un kilomètre, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Kilometre",
+        "tr": "le kilomètre",
+        "image": "kilometre"
+      },
+      "say_en": "Kilometre!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Quarante mille kilometres ?! Mes ailes sont fatiguées !",
+      "voice": {
+        "style": "excited"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Kilometre",
+        "tr": "le kilomètre",
+        "image": "kilometre"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Les Anglais comptent en miles. Un mile, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Mile",
+        "tr": "le mile"
+      },
+      "say_en": "Mile!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Mile… un mile, c'est plus long qu'un kilometre ! Encore plus fatigué !",
+      "voice": {
+        "style": "sad"
+      },
+      "act": {
+        "wordy": "shake"
+      },
+      "moods": {
+        "wordy": "sad",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Mile",
+        "tr": "le mile"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Quarante mille kilomètres… et j'ai mangé un HAMBURGER par kilomètre !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "World, kilometre, mile… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

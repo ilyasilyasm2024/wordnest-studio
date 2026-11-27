@@ -1,0 +1,223 @@
+{
+  "title": "Un mariage à Londres",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "people",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 13",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "park",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Un mariage à Londres ! Avec des fleurs partout !",
+      "voice": {
+        "style": "excited"
+      },
+      "fx": "hearts",
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Un mariage à Londres !"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Marié, en anglais, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Married",
+        "tr": "marié",
+        "image": "married"
+      },
+      "say_en": "Married!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Married ! Ils sont married ! C'est trop beau !",
+      "voice": {
+        "style": "joyful"
+      },
+      "fx": "hearts",
+      "act": {
+        "wordy": "dance"
+      },
+      "moods": {
+        "wordy": "laugh"
+      },
+      "card": {
+        "en": "Married",
+        "tr": "marié",
+        "image": "married"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Le mari, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Husband",
+        "tr": "le mari",
+        "image": "husband"
+      },
+      "say_en": "Husband!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Husband ! Le husband pleure de joie… dans sa cravate !",
+      "voice": {
+        "style": "joyful"
+      },
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "laugh"
+      },
+      "card": {
+        "en": "Husband",
+        "tr": "le mari",
+        "image": "husband"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Et l'épouse, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Wife",
+        "tr": "la femme",
+        "image": "wife"
+      },
+      "say_en": "Wife!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Wife ! Et la wife… elle lance son bouquet !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "fx": "confetti",
+      "moods": {
+        "wordy": "happy"
+      },
+      "card": {
+        "en": "Wife",
+        "tr": "la femme",
+        "image": "wife"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je l'ai attrapé ! Je me marie… avec un HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Husband, wife, married… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}

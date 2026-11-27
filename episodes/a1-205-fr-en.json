@@ -1,0 +1,218 @@
+{
+  "title": "Chirpy est triste",
+  "lang": "fr",
+  "level": "A1",
+  "topic": "feelings",
+  "part": 1,
+  "badge": "Anglais A1 · Épisode 205",
+  "cast": [
+    "nesty"
+  ],
+  "scene": "studio",
+  "voices": {
+    "nesty": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "happy",
+      "cartoon": 1.12,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "wordy": {
+      "engine": "azure",
+      "voice": "fr-FR-Soleil:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.25,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "flashy": {
+      "engine": "azure",
+      "voice": "fr-FR-Marc:MAI-Voice-2",
+      "style": "excited",
+      "cartoon": 1.4,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "en": {
+      "engine": "azure",
+      "voice": "en-US-AnaNeural",
+      "rate": "-5%"
+    },
+    "voky": {
+      "engine": "azure",
+      "voice": "fr-FR-Harper:MAI-Voice-2.1",
+      "style": "educational",
+      "cartoon": 1.15,
+      "tempo": 1.2,
+      "maxPause": 0.28
+    },
+    "chirpy": {
+      "engine": "azure",
+      "voice": "fr-FR-Grant:MAI-Voice-2.1",
+      "cartoon": 1.2,
+      "tempo": 1.0,
+      "maxPause": 0.45
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy",
+    "voky": "Voky",
+    "chirpy": "Chirpy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty ! Chirpy ne dort plus ! Il pleure dans un coin !",
+      "voice": {
+        "style": "sad"
+      },
+      "enter": {
+        "wordy": "fly"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "wave": "wordy",
+      "hook": "Pourquoi Chirpy pleure ?"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Il a un gros sentiment de tristesse. Le sentiment, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Feeling",
+        "tr": "le sentiment",
+        "image": "feeling"
+      },
+      "say_en": "Feeling!",
+      "moods": {
+        "nesty": "sad"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Feeling… un mauvais feeling… Qu'est-ce qui se passe, Chirpy ?",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "sad"
+      },
+      "card": {
+        "en": "Feeling",
+        "tr": "le sentiment",
+        "image": "feeling"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Demande-lui ce qu'il ressent. Ressentir, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Feel",
+        "tr": "ressentir"
+      },
+      "say_en": "Feel!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Chirpy, how do you feel ? Il a perdu son oreiller préféré !",
+      "voice": {
+        "style": "sad"
+      },
+      "moods": {
+        "wordy": "shocked"
+      },
+      "card": {
+        "en": "Feel",
+        "tr": "ressentir"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "On va l'aider à être heureux. Heureux, c'est :",
+      "voice": {
+        "style": "happy"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Happy",
+        "tr": "heureux",
+        "image": "happy"
+      },
+      "say_en": "Happy!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Happy ! Mission : rendre Chirpy happy ! Tout le monde, au travail !",
+      "voice": {
+        "style": "excited"
+      },
+      "act": {
+        "wordy": "jump"
+      },
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Happy",
+        "tr": "heureux",
+        "image": "happy"
+      }
+    },
+    {
+      "speaker": "flashy",
+      "text": "Je sais ! Je lui prête mon oreiller… en forme de HAMBURGER !",
+      "voice": {
+        "style": "excited"
+      },
+      "enter": {
+        "flashy": "drop"
+      },
+      "pos": {
+        "flashy": "center",
+        "nesty": "far-left",
+        "wordy": "far-right"
+      },
+      "act": {
+        "flashy": "jump"
+      },
+      "react": {
+        "nesty": "🤦"
+      },
+      "beat": 1.0,
+      "moods": {
+        "flashy": "happy",
+        "nesty": "shocked",
+        "wordy": "laugh"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Feeling, Feel, Happy… et plein d'autres mots : WordNest ! Lien en bio !",
+      "voice": {
+        "style": "joyful"
+      },
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Apprendre l'anglais en images",
+        "badge": "gp-badge-fr.png",
+        "cta": "Gratuit · Lien en bio"
+      }
+    }
+  ]
+}
